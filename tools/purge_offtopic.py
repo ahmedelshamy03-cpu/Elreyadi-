@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import update_feeds as uf  # noqa: E402
 
 BASE = os.path.abspath(os.path.join(HERE, '..'))
-FEEDS = {name: sports_only for name, _url, sports_only in uf.FEEDS}
+FEEDS = {name: sports_only for name, _url, sports_only, _reg in uf.FEEDS}
 DROPPED = {'الإسماعيلي الرسمي', 'الاتحاد السعودي الرسمي'}
 
 

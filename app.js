@@ -35,7 +35,7 @@ function sourceRegion(src) {
 function sectionOf(item) {
   const t = (item.t || '') + ' ' + (item.s || '');
   const src = item.src || '';
-  const sr = sourceRegion(src);
+  const sr = item.reg || sourceRegion(src);
   if (RE_EGY.test(t)) return 'egypt';
   if (RE_AHLY.test(t)) {
     if (sr === 'arab' || sr === 'africa') return sr;
@@ -97,24 +97,6 @@ function filterList() {
   return ITEMS.filter(i =>
     (!activeSource || i.src === activeSource) && sectionOf(i) === activeSection
   );
-}
-
-/* spread the list across sources so one feed cannot flood the top */
-function interleave(list) {
-  const buckets = new Map();
-  for (const i of list) {
-    if (!buckets.has(i.src)) buckets.set(i.src, []);
-    buckets.get(i.src).push(i);
-  }
-  const merged = [];
-  let added = true;
-  while (added) {
-    added = false;
-    for (const b of buckets.values()) {
-      if (b.length) { merged.push(b.shift()); added = true; }
-    }
-  }
-  return merged;
 }
 
 function renderChips() {
@@ -252,7 +234,8 @@ emptyReset.onclick = () => {
 let renderToken = 0;
 
 function render() {
-  const list = interleave(filterList());
+  /* strictly newest-first: a story that just arrived sits at the top */
+  const list = filterList().slice().sort((a, b) => new Date(b.ts || 0) - new Date(a.ts || 0));
   const token = ++renderToken;
   listEl.innerHTML = '';
   showEmpty(list.length === 0);

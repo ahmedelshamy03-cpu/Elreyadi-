@@ -14,25 +14,47 @@ import xml.etree.ElementTree as ET
 
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; ElReyadiBot/0.1; +https://example.com)'}
 
-# name, url, is_sports_only (False = filter items by sports keywords)
+# name, url, sports_only (False = filter items by sports keywords), section region
 FEEDS = [
-    ("قروش الملاعب", "https://egsharks.com/feed", True),
-    ("سبورت 360 عربي", "https://arabic.sport360.com/feed", True),
-    ("الجزيرة نت - رياضة", "https://www.aljazeera.net/feed", False),
-    ("سكاي نيوز عربية - رياضة", "https://www.skynewsarabia.com/rss", False),
-    ("الرياضية السعودية", "https://arriyadiyah.com/rss", True),
-    ("استاد الدوحة", "https://www.staddoha.com/feed", True),
-    ("النهار اللبنانية", "https://www.annahar.com/rss", False),
-    ("النهار الجزائرية", "https://www.ennaharonline.com/feed", False),
-    ("الشروق الجزائرية", "https://www.echoroukonline.com/feed", False),
-    ("المنتخب المغربي", "https://almountakhab.com/feed", True),
-    ("هسبريس", "https://www.hespress.com/feed", False),
-    ("موزاييك تونس", "https://www.mosaiquefm.net/rss", False),
-    ("فيتو", "https://www.vetogate.com/rss", False),
-    ("الزمالك الرسمي", "https://el-zamalek.com/feed", True),
-    ("بيراميدز الرسمي", "https://pyramidsfc.com/feed", True),
-    ("The Guardian", "https://www.theguardian.com/rss", False),
-    ("90min", "https://www.90min.com/feed", True),
+    # ---- مصر
+    ("أهلي أونلاين", "https://ahly.online/feed", True, "egypt"),
+    ("كرة 180", "https://kora180.com/feed", True, "egypt"),
+    ("كون 24", "https://koon24.com/feed", True, "egypt"),
+    ("اليوم السابع رياضة", "https://www.youm7.com/rss/SectionRss?SectionID=298", True, "egypt"),
+    ("فيتو", "https://www.vetogate.com/rss", False, "egypt"),
+    ("الزمالك الرسمي", "https://el-zamalek.com/feed", True, "egypt"),
+    ("بيراميدز الرسمي", "https://pyramidsfc.com/feed", True, "egypt"),
+    ("قروش الملاعب", "https://egsharks.com/feed", True, "egypt"),
+    ("ثروة", "https://tharwa.news/feed", False, "egypt"),
+    # ---- عرب
+    ("الرياضية السعودية", "https://arriyadiyah.com/rss", True, "arab"),
+    ("سبورت 360 عربي", "https://arabic.sport360.com/feed", True, "arab"),
+    ("استاد الدوحة", "https://www.staddoha.com/feed", True, "arab"),
+    ("الجزيرة نت - رياضة", "https://www.aljazeera.net/feed", False, "arab"),
+    ("سكاي نيوز عربية - رياضة", "https://www.skynewsarabia.com/rss", False, "arab"),
+    ("النهار اللبنانية", "https://www.annahar.com/rss", False, "arab"),
+    ("العربي الجديد", "https://www.alaraby.co.uk/rss", False, "arab"),
+    ("الشرق الأوسط", "https://aawsat.com/feed", False, "arab"),
+    # ---- إفريقيا
+    ("المنتخب المغربي", "https://almountakhab.com/feed", True, "africa"),
+    ("هسبريس", "https://www.hespress.com/feed", False, "africa"),
+    ("موزاييك تونس", "https://www.mosaiquefm.net/rss", False, "africa"),
+    ("النهار الجزائرية", "https://www.ennaharonline.com/feed", False, "africa"),
+    ("الشروق الجزائرية", "https://www.echoroukonline.com/feed", False, "africa"),
+    ("DZfoot", "https://www.dzfoot.com/feed", True, "africa"),
+    ("Africa Top Sports", "https://www.africatopsports.com/feed", True, "africa"),
+    ("Ghana Soccer Net", "https://ghanasoccernet.com/feed", True, "africa"),
+    ("Complete Sports", "https://www.completesports.com/feed", True, "africa"),
+    ("Kick Off", "https://www.kickoff.com/rss", True, "africa"),
+    ("BBC Sport Africa", "https://feeds.bbci.co.uk/sport/africa/rss.xml", True, "africa"),
+    # ---- عالم
+    ("The Guardian Football", "https://www.theguardian.com/football/rss", True, "world"),
+    ("90min", "https://www.90min.com/feed", True, "world"),
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml", True, "world"),
+    ("Sky Sports", "https://www.skysports.com/rss/11095", True, "world"),
+    ("ESPN Soccer", "https://www.espn.com/espn/rss/soccer/news", True, "world"),
+    ("talkSPORT", "https://talksport.com/feed", True, "world"),
+    ("Football Italia", "https://www.football-italia.net/feed", True, "world"),
 ]
 
 SPORT_KW = re.compile(
@@ -51,11 +73,23 @@ POLITICS = re.compile(
     r'ترامب|بوتين|الاحتلال|مفاوضات|دبلوماسي|الخارجية|قضاء|المجلس العدلي|النيابة|عقوبات|اقتصاد|الدولار|'
     r'التضخم|الذكاء الاصطناعي|صحة|طقس|هجرة|شيعي|سنّي|سني|الحرس الثوري|حزب الله|الرئاسة|برلمان', re.I)
 GEN_SPORT = re.compile(
-    r'كرة|كورة|مباراة|مباريات|منتخب|الدوري|دوري أبطال|كأس|(?<![\u0621-\u064A])لاعب|(?<![\u0621-\u064A])لاعبين|مدرب|(?<![\u0621-\u064A])هدف|أهداف|هدفين|انتقال|ميركاتو|'
+    r'(?<![\u0621-\u064A])كرة|كورة|مباراة|مباريات|منتخب|الدوري|دوري أبطال|كأس|(?<![\u0621-\u064A])لاعب|(?<![\u0621-\u064A])لاعبين|مدرب|(?<![\u0621-\u064A])هدف|أهداف|هدفين|انتقال|ميركاتو|'
     r'إصابة|تشكيل|بطولة|تصفيات|أولمبي|فيفا|كاف|يويفا|football|soccer|match|league|cup|coach|player|transfer|sport|olympic', re.I)
 FOOTBALL_CORE = re.compile(r'كرة|مباراة|منتخب|الدوري|كأس|(?<![\u0621-\u064A])لاعب|مدرب|(?<![\u0621-\u064A])هدف', re.I)
 CULTURE = re.compile(r'كتاب|ديوان|رواية|شعر|معرض|ندوة|مهرجان|أمسية|مسرح|فيلم|مؤلف|يوقّع|يوقع|توقيع|سيرة ذاتية', re.I)
 # spam and non-sport noise that still slips through the sports word list
+MAX_AGE_DAYS = 14
+
+def too_old(ts):
+    try:
+        d = datetime.fromisoformat(ts)
+    except Exception:
+        return False
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    age = (datetime.now(timezone.utc) - d).days
+    return age > MAX_AGE_DAYS or age < -1
+
 SPAM = re.compile(
     r'[\u0E00-\u0E7F]|ufabet|ufa\d|สล็อต|คาสิโน|ทางเข้า|แทงบอล|บาคาร่า|pgslot|pg168|kingkong|casino|slot online|'
     r'(?<![\u0621-\u064A])(?:فلل|لياسة|دهان|ديكور|تشطيب|مقاولات|عقارات|رخام|واجهات)', re.I)
@@ -119,6 +153,30 @@ def parse_feed(raw):
                 items.append((title, link, desc, dt, img))
     return items
 
+def parse_items_regex(raw):
+    """Fallback for feeds whose XML is broken (stray </br>, extra roots)."""
+    txt = raw.decode('utf-8', 'ignore') if isinstance(raw, bytes) else raw
+    txt = txt.replace('</br>', '<br/>')
+    out = []
+    for block in re.findall(r'<item[^>]*>(.*?)</item>', txt, re.S):
+        def g(tag):
+            m = re.search(r'<%s[^>]*>(.*?)</%s>' % (tag, tag), block, re.S)
+            if not m:
+                return ''
+            v = m.group(1).strip()
+            v = re.sub(r'^<!\[CDATA\[|\]\]>$', '', v)
+            return v.strip()
+        title, link = g('title'), g('link')
+        desc = g('description') or g('summary')
+        dt = g('pubDate') or g('date')
+        img = ''
+        m = re.search(r'<img[^>]+src=["\'](http[^"\']+)["\']', desc or '', re.I)
+        if m:
+            img = m.group(1)
+        if title and link:
+            out.append((title, link, desc, dt, img))
+    return out
+
 MRSS = '{http://search.yahoo.com/mrss/}'
 def item_image(it, desc):
     for tag in (MRSS + 'content', MRSS + 'thumbnail'):
@@ -160,21 +218,29 @@ def norm_time(dt):
         d = d.replace(tzinfo=timezone.utc)
     return d.astimezone(timezone.utc).isoformat()
 
-def fetch(name, url, sports_only):
+def fetch(name, url, sports_only, region='world'):
     out = []
     try:
         req = urllib.request.Request(url, headers=UA)
         with urllib.request.urlopen(req, timeout=20) as r:
             raw = r.read(3_000_000)
-        for title, link, desc, dt, img in parse_feed(raw)[:40]:
+        try:
+            parsed = parse_feed(raw)
+        except ET.ParseError:
+            parsed = parse_items_regex(raw)
+        for title, link, desc, dt, img in parsed[:40]:
             if junk(title, desc, sports_only):
+                continue
+            ts = norm_time(dt) or datetime.now(timezone.utc).isoformat()
+            if too_old(ts):
                 continue
             out.append({
                 't': clean(title, 200),
                 'l': link,
                 's': clean(desc, 180),
                 'src': name,
-                'ts': norm_time(dt),
+                'reg': region,
+                'ts': ts,
                 'img': img,
             })
         print(f"OK   {name}: {len(out)}", file=sys.stderr)
@@ -184,11 +250,11 @@ def fetch(name, url, sports_only):
 
 def main():
     items = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         for res in pool.map(lambda f: fetch(*f), FEEDS):
             items.extend(res)
     items.sort(key=lambda x: x['ts'] or '', reverse=True)
-    items = items[:400]
+    items = items[:1500]
     missing = [i for i in items if not i.get('img')]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         list(pool.map(fill_og_image, missing))
