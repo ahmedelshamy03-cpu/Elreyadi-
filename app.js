@@ -224,7 +224,7 @@ function showEmpty(show) {
     const sec = currentSection();
     emptyTitle.textContent = `لا توجد أخبار في قسم ${sec.label} حالياً`;
     emptySub.textContent = activeSource
-      ? `المصدر «${activeSource}» ليس فيه أخبار في هذا القسم. جرّب كل المصادر.`
+      ? 'المصدر المختار ليس فيه أخبار في هذا القسم. جرّب «كل المصادر».'
       : 'نجمع أخبار هذا القسم باستمرار، وسيظهر هنا أول ما يوصل خبر جديد.';
     const other = SECTIONS.filter(x => x.id !== sec.id)
       .map(x => ({ id: x.id, n: ITEMS.filter(i => sectionOf(i) === x.id && (!activeSource || i.src === activeSource)).length }))

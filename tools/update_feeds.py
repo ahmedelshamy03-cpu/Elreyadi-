@@ -31,8 +31,6 @@ FEEDS = [
     ("فيتو", "https://www.vetogate.com/rss", False),
     ("الزمالك الرسمي", "https://el-zamalek.com/feed", True),
     ("بيراميدز الرسمي", "https://pyramidsfc.com/feed", True),
-    ("الإسماعيلي الرسمي", "https://www.ismaily-sc.com/rss", True),
-    ("الاتحاد السعودي الرسمي", "https://www.alittihad.sa/feed", True),
     ("The Guardian", "https://www.theguardian.com/rss", False),
     ("90min", "https://www.90min.com/feed", True),
 ]
@@ -57,6 +55,32 @@ GEN_SPORT = re.compile(
     r'إصابة|تشكيل|بطولة|تصفيات|أولمبي|فيفا|كاف|يويفا|football|soccer|match|league|cup|coach|player|transfer|sport|olympic', re.I)
 FOOTBALL_CORE = re.compile(r'كرة|مباراة|منتخب|الدوري|كأس|(?<![\u0621-\u064A])لاعب|مدرب|(?<![\u0621-\u064A])هدف', re.I)
 CULTURE = re.compile(r'كتاب|ديوان|رواية|شعر|معرض|ندوة|مهرجان|أمسية|مسرح|فيلم|مؤلف|يوقّع|يوقع|توقيع|سيرة ذاتية', re.I)
+# spam and non-sport noise that still slips through the sports word list
+SPAM = re.compile(
+    r'[\u0E00-\u0E7F]|ufabet|ufa\d|สล็อต|คาสิโน|ทางเข้า|แทงบอล|บาคาร่า|pgslot|pg168|kingkong|casino|slot online|'
+    r'(?<![\u0621-\u064A])(?:فلل|لياسة|دهان|ديكور|تشطيب|مقاولات|عقارات|رخام|واجهات)', re.I)
+NONSPORT_EVENT = re.compile(
+    r'تسرب|حريق|انفجار|حادث سير|حادث مروري|ضحايا|وفيات|أمطار|سيول|زلزال|انقطاع الكهرباء|مياه الشرب', re.I)
+
+def junk(title, desc, sports_only):
+    """True when an item should not reach the feed."""
+    t = title or ''
+    both = t + ' ' + (desc or '')
+    if SPAM.search(both):
+        return True
+    if NONSPORT_EVENT.search(t) and not FOOTBALL_CORE.search(both):
+        return True
+    if not sports_only:
+        if not GEN_SPORT.search(t):
+            return True
+        if (POLITICS.search(t) or CULTURE.search(t)) and not FOOTBALL_CORE.search(t):
+            return True
+    if ENTERTAIN.search(both) and not STRONG.search(both):
+        return True
+    if CRIME.search(clean(title) + ' ' + clean(desc)) and 'المحكمة الرياضية' not in both:
+        return True
+    return False
+
 STRONGEST = re.compile(r'كرة|كورة|مباراة|ماتش|هدف|أهداف|دوري|لاعب|حارس مرمى|football|soccer|match|goal|league', re.I)
 STRONG = re.compile(r'كرة|كورة|كوره|ماتش|مباراة|مباراه|هدف|أهداف|دوري|الدوري|لاعب|نادي|النادي|منتخب|ملعب|مدرب|حارس|كأس|football|soccer|match|goal|league|club|player|coach|cup', re.I)
 
@@ -143,14 +167,7 @@ def fetch(name, url, sports_only):
         with urllib.request.urlopen(req, timeout=20) as r:
             raw = r.read(3_000_000)
         for title, link, desc, dt, img in parse_feed(raw)[:40]:
-            if not sports_only:
-                if not GEN_SPORT.search(title):
-                    continue
-                if (POLITICS.search(title) or CULTURE.search(title)) and not FOOTBALL_CORE.search(title):
-                    continue
-            if ENTERTAIN.search(title + ' ' + desc) and not STRONG.search(title + ' ' + desc):
-                continue
-            if CRIME.search(clean(title) + ' ' + clean(desc)) and 'المحكمة الرياضية' not in (title + desc):
+            if junk(title, desc, sports_only):
                 continue
             out.append({
                 't': clean(title, 200),

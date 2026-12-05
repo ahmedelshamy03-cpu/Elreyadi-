@@ -11,19 +11,15 @@ sys.path.insert(0, HERE)
 import update_feeds as uf  # noqa: E402
 
 BASE = os.path.abspath(os.path.join(HERE, '..'))
-GENERAL = {name for name, _url, sports_only in uf.FEEDS if not sports_only}
-SPORTY = re.compile(r'كرة|مباراة|منتخب|الدوري|كأس|ملعب|لاعب|مدرب|هدف')
+FEEDS = {name: sports_only for name, _url, sports_only in uf.FEEDS}
+DROPPED = {'الإسماعيلي الرسمي', 'الاتحاد السعودي الرسمي'}
 
 
 def bad(it):
-    if it.get('src') not in GENERAL:
-        return False
-    title = it.get('t') or ''
-    if not uf.GEN_SPORT.search(title):
+    src = it.get('src') or ''
+    if src in DROPPED or src not in FEEDS:
         return True
-    if (uf.POLITICS.search(title) or uf.CULTURE.search(title)) and not uf.FOOTBALL_CORE.search(title):
-        return True
-    return False
+    return uf.junk(it.get('t') or '', it.get('s') or '', FEEDS[src])
 
 
 def main():
