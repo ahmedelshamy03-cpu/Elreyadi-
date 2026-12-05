@@ -250,6 +250,73 @@ def fetch(name, url, sports_only, region='world'):
         print(f"FAIL {name}: {ex}", file=sys.stderr)
     return out
 
+
+# ---------------------------------------------------------------- links
+# Some outlets hand out an app-install interstitial (Firebase dynamic links,
+# filgoal.page.link) instead of the article. Unwrap those and strip tracking
+# parameters so a tap in the app always lands on the publisher's own page.
+from urllib.parse import urlsplit, urlunsplit, parse_qs, urlencode
+
+DYN_HOSTS = ('page.link', 'goo.gl', 'bit.ly', 't.co', 'tinyurl.com', 'lnk.to')
+TRACK_PARAM = re.compile(r'^(utm_|fbclid$|gclid$|mc_|_ga$|yclid$|igshid$|spm$|ref$|ref_|source$|campaign$)', re.I)
+
+
+def unwrap_link(url, depth=0):
+    """Follow a dynamic/app link to the publisher URL. Returns the input when unsure."""
+    if not url or depth > 3:
+        return url
+    host = (urlsplit(url).hostname or '').lower()
+    if not any(host.endswith(h) for h in DYN_HOSTS):
+        return url
+    q = parse_qs(urlsplit(url).query)
+    for key in ('link', 'url', 'target', 'deep_link_value', 'af_dp'):
+        vals = q.get(key) or []
+        if vals and vals[0].startswith('http'):
+            return unwrap_link(vals[0], depth + 1)
+    try:
+        req = urllib.request.Request(url, headers=UA, method='GET')
+        with urllib.request.urlopen(req, timeout=8) as r:
+            final = r.geturl()
+        if final and final != url:
+            return unwrap_link(final, depth + 1)
+    except Exception:
+        pass
+    return url
+
+
+def clean_link(url):
+    """Unwrap app links, drop tracking parameters and the fragment."""
+    if not url:
+        return url
+    u = unwrap_link(url)
+    try:
+        parts = urlsplit(u)
+        if not parts.scheme:
+            return u
+        pairs = [(k, v) for k, vs in parse_qs(parts.query, keep_blank_values=True).items()
+                 if not TRACK_PARAM.match(k) for v in vs]
+        query = urlencode(pairs)
+        scheme = parts.scheme
+        if scheme == 'http':
+            # dynamic links often hand back http; keep the reader on https when it works
+            probe_url = 'https://%s%s' % (parts.netloc, urllib.parse.quote(parts.path or '/', safe="/%:@&=+$,;~()'!*"))
+            try:
+                probe = urllib.request.Request(probe_url, headers=UA)
+                with urllib.request.urlopen(probe, timeout=6) as r:
+                    if r.status < 400:
+                        scheme = 'https'
+            except urllib.error.HTTPError as he:
+                # a 403/404 still proves the host answers on https
+                if he.code < 500:
+                    scheme = 'https'
+            except Exception:
+                pass
+        # keep the stored link ASCII so any client (and any server) accepts it
+        path = urllib.parse.quote(parts.path, safe="/%:@&=+$,;~()'!*")
+        return urlunsplit((scheme, parts.netloc, path, query, ''))
+    except Exception:
+        return u
+
 def main():
     import os
     items = []
@@ -290,6 +357,10 @@ def main():
     for sec, c in secs.items():
         if c == 0:
             print('ALERT section empty: %s' % sec, file=sys.stderr)
+
+    # every adapter goes through the same link cleanup
+    for it in items:
+        it['l'] = clean_link(it.get('l') or '')
 
     items.sort(key=lambda x: x['ts'] or '', reverse=True)
     items = items[:1500]
