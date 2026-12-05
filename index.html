@@ -23,7 +23,10 @@
       <p class="tagline">كل أخبار الرياضة في مكان واحد</p>
     </div>
   </div>
-  <button id="themeBtn" class="icon-btn" title="الوضع الليلي" aria-label="تبديل الوضع الليلي">🌙</button>
+  <button id="themeBtn" class="icon-btn" title="الوضع الليلي" aria-label="تبديل الوضع الليلي">
+    <svg class="ic ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="ic ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.6M12 19v2.6M4.2 12H1.6M22.4 12h-2.6M6.5 6.5 4.6 4.6M19.4 19.4l-1.9-1.9M17.5 6.5l1.9-1.9M4.6 19.4l1.9-1.9"/></svg>
+  </button>
 </header>
 
 <div class="vtoggle" role="tablist">
@@ -31,19 +34,29 @@
   <button id="vMatches" class="vt" role="tab">المباريات</button>
 </div>
 
-<nav class="chips" id="chips"></nav>
+<nav class="chips" id="chips" aria-label="أقسام الأخبار"><div class="chips-track" id="chipsTrack"></div></nav>
 
 <div class="toolbar">
   <select id="srcSel" aria-label="اختر المصدر"><option value="">كل المصادر</option></select>
   <span id="updated" class="updated"></span>
 </div>
 
-<main id="feed" class="feed"></main>
+<main id="feed" class="feed">
+  <div id="leadWrap" class="lead-wrap" hidden>
+    <p class="sec-label" id="leadLabel">أهم الأخبار</p>
+    <a id="lead" class="lead" href="#"></a>
+  </div>
+  <div id="list" class="list"></div>
+</main>
 <main id="matches" class="matches" hidden></main>
 <div id="moreWrap" class="more-wrap" hidden>
   <button id="moreBtn" class="more-btn">تحميل أخبار أقدم</button>
 </div>
-<p id="empty" class="empty" hidden>لا توجد أخبار في هذا القسم حالياً.</p>
+<div id="empty" class="empty-state" hidden>
+  <p class="empty-title" id="emptyTitle">لا توجد أخبار في هذا القسم حالياً</p>
+  <p class="empty-sub" id="emptySub">نجمع أخبار هذا القسم باستمرار، وسيظهر هنا أول ما يوصل خبر جديد.</p>
+  <button id="emptyReset" class="more-btn">عرض كل الأخبار</button>
+</div>
 
 <button id="installBtn" class="install" hidden>⬇ تثبيت التطبيق على الموبايل</button>
 

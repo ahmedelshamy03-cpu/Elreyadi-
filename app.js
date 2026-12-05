@@ -1,25 +1,75 @@
 /* El Reyadi prototype - front end */
+/* four sections: مصر / إفريقيا / عرب / عالم */
 const SECTIONS = [
-  { id: 'all',     label: 'الكل',            kw: null },
-  { id: 'ahly',    label: 'الأهلي',          kw: /الأهلي|الاهلي|ahl(y|i)|al\s?ahly/i },
-  { id: 'zamalek', label: 'الزمالك',         kw: /الزمالك|zamalek/i },
-  { id: 'egypt',   label: 'منتخب مصر',       kw: /منتخب مصر|المنتخب المصري|الفراعنة|محمد صلاح|صلاح/i },
-  { id: 'africa',  label: 'أفريقيا',         kw: /أفريقيا|افريقيا|الكاف|دوري أبطال أفريقيا|كأس الأمم/i },
-  { id: 'world',   label: 'أوروبا والعالم',  kw: /دوري أبطال أوروبا|الدوري الإنجليزي|الدوري الإسباني|الدوري الإيطالي|الدوري الألماني|الدوري الفرنسي|ريال مدريد|برشلونة|ليفربول|مانشستر|باريس|بايرن|يوفنتوس|champions league|premier league|la liga|serie a|bundesliga/i },
+  { id: 'egypt',  label: 'مصر' },
+  { id: 'africa', label: 'إفريقيا' },
+  { id: 'arab',   label: 'عرب' },
+  { id: 'world',  label: 'عالم' },
 ];
 
+/* Egyptian clubs and Egyptian football terms: any hit means مصر */
+const RE_EGY = /الزمالك|بيراميدز|المصري البورسعيدي|الإسماعيلي|الاسماعيلي|الاتحاد السكندري|سموحة|مودرن سبورت|فيوتشر|الجونة|إنبي|فاركو|سيراميكا|حرس الحدود|طلائع الجيش|المقاولون|البنك الأهلي|بلدية المحلة|وادي دجلة|أسوان|غزل المحلة|النجوم|الداخلية|بتروجت|منتخب مصر|المنتخب المصري|الفراعنة|الدوري المصري|كأس مصر|السوبر المصري|الجبلاية|اتحاد الكرة|محمد صلاح|عمر مرموش|حمدي فتحي|تريزيجيه|حسام حسن|محمد الشناوي|إمام عاشور|كهربا|مصطفى محمد|محمد النني|أحمد حجازي|رمضان صبحي|الأهلي المصري|نادي الأهلي|القلعة الحمراء/;
+/* "الأهلي" alone can be the Egyptian or the Saudi club */
+const RE_AHLY = /الأهلي|الاهلي|أهلاوي|الأهلاوية/;
+/* continent: CAF competitions, African countries (Arab African countries included) */
+const RE_AFRICA = /الكاف|دوري أبطال أفريقيا|دوري أبطال افريقيا|كأس الكونفدرالية|الكونفدرالية|كأس الأمم الأفريقية|كأس الأمم الافريقية|أمم أفريقيا|أمم افريقيا|أفريقيا|افريقيا|الأفريقي|الإفريقي|السنغال|السنغالي|نيجيريا|غانا|الكاميرون|كوت ديفوار|مالي|غينيا|الكونغو|زامبيا|أنجولا|جنوب أفريقيا|إثيوبيا|كينيا|أوغندا|تنزانيا|بوركينا فاسو|النيجر|موزمبيق|مدغشقر|بنين|التوغو|الجابون|الرأس الأخضر|المغرب|المغربي|الوداد|الرجاء|الجيش الملكي|المغرب التطواني|الجزائر|الجزائري|مولودية|شباب بلوزداد|وفاق سطيف|التونسي|تونس|الترجي|النجم الساحلي|الصفاقسي|الليبي|ليبيا|الأهلي طرابلس|السودان|السوداني|المريخ|الهلال السوداني|موريتانيا|الصومال|جيبوتي|جزر القمر/;
+/* Arab world outside Africa: Gulf, Levant, Iraq, Yemen */
+const RE_ARAB = /السعودي|السعودية|الهلال|النصر|الاتفاق|الفتح|التعاون|ضمك|الخليج|القادسية|الشباب|دوري روشن|كأس الملك|الإمارات|الإماراتي|دوري أدنوك|العين|الوصل|شباب الأهلي|الجزيرة|الشارقة|الوحدة|بني ياس|قطر|القطري|الدحيل|السد|الريان|الغرافة|الوكرة|العربي|دوري نجوم|الكويت|الكويتي|العماني|البحرين|البحريني|الأردن|الأردني|الفيصلي|الوحدات|العراق|العراقي|الزوراء|القوة الجوية|الشرطة|سوريا|السوري|لبنان|اللبناني|النجمة|العهد|فلسطين|الفلسطيني|اليمن|اليمني|كأس الخليج|خليجي|كأس العرب|دوري أبطال العرب|البطولة العربية|المنتخب السعودي|المنتخب القطري|المنتخب الإماراتي|المنتخب العراقي|المنتخب الأردني|أسود الأطلس|نسور قرطاج|محاربو الصحراء/;
+const RE_WORLD = /أوروبا|الأوروبي|دوري أبطال أوروبا|الدوري الإنجليزي|البريميرليج|الدوري الإسباني|الليجا|الدوري الإيطالي|الكالتشيو|الدوري الألماني|البوندسليجا|الدوري الفرنسي|ريال مدريد|برشلونة|ليفربول|مانشستر|أرسنال|تشيلسي|توتنهام|نيوكاسل|بايرن|دورتموند|يوفنتوس|ميلان|إنتر|نابولي|روما|بولونيا|باريس سان جيرمان|مارسيليا|أتلتيكو|إشبيلية|فالنسيا|بنفيكا|بورتو|أياكس|رونالدو|ميسي|نيمار|مبابي|فيفا|كأس العالم|المونديال|اليورو|الأرجنتين|البرازيل|أوروجواي|كولومبيا|المكسيك|الولايات المتحدة|اليابان|كوريا|أستراليا|نيوزيلندا|التنس|أولمبياد|فورمولا|NBA|الدوري الأمريكي|إنتر ميامي|الهند|الصين|إنجلترا|إسبانيا|إيطاليا|ألمانيا|فرنسا|البرتغال|هولندا|بلجيكا|كرواتيا|صربيا|بولندا|السويد|النرويج|الدنمارك|سويسرا|النمسا|تركيا|روسيا|أوكرانيا|اليونان|اسكتلندا|أيرلندا|فنلندا|التشيك|المجر|رومانيا|بلغاريا|الكرة الذهبية|دوري الأمم|تصفيات كأس العالم|بطولة أوروبا|الدوري التركي|الدوري البرتغالي|الدوري الهولندي|premier league|champions league|la liga|serie a|bundesliga|ligue 1|world cup|european|guardian|90min/i;
+
+const AFRICAN_ARAB_SRC = /المغربي|هسبريس|الجزائر|الجزائري|التونسي|تونس|اللبناني|السودان|ليبيا|موريتانيا|النهار اللبنانية/;
+const ARAB_SRC = /السعودي|السعودية|عربي|عربية|الخليج|الإمارات|قطر|الكويت|العراق|الأردن|سوريا|فلسطين|اليمن|البحرين|عمان/;
+const EGY_SRC = /فيتو|اليوم السابع|يلا كورة|مصراوي|الوطن|الشروق|التحرير|صدى البلد|المصري اليوم|أخبار اليوم|الجمهورية|الأهرام|ملاعب|كورة|الميدان|مبتدا|بصراحة|الزمالك|بيراميدز|الإسماعيلي|الأهلي/;
+const WORLD_SRC = /Guardian|90min|BBC|ESPN|Sky Sports|Reuters|Goal|Marca/;
+
+function sourceRegion(src) {
+  if (AFRICAN_ARAB_SRC.test(src)) return 'africa';
+  if (ARAB_SRC.test(src)) return 'arab';
+  if (EGY_SRC.test(src)) return 'egypt';
+  if (WORLD_SRC.test(src)) return 'world';
+  return null;
+}
+
+/* Egypt first, then Africa, then the Arab world, then the rest.
+   Anything with no signal falls back to its source's region, then to مصر. */
+function sectionOf(item) {
+  const t = (item.t || '') + ' ' + (item.s || '');
+  const src = item.src || '';
+  const sr = sourceRegion(src);
+  if (RE_EGY.test(t)) return 'egypt';
+  if (RE_AHLY.test(t)) {
+    if (sr === 'arab' || sr === 'africa') return sr;
+    return 'egypt';
+  }
+  if (RE_AFRICA.test(t)) return 'africa';
+  if (RE_ARAB.test(t)) return 'arab';
+  if (RE_WORLD.test(t)) return 'world';
+  if (sr) return sr;
+  return t.indexOf('مصر') >= 0 ? 'egypt' : 'world';
+}
+
 let ITEMS = [];
-let activeSection = 'all';
+let activeSection = 'egypt';
 let activeSource = '';
 let LIMIT = 150;
 let ARCHIVE_DAYS = [];
 let archiveIdx = 0;
 
 const feedEl = document.getElementById('feed');
+const listEl = document.getElementById('list');
+const leadWrap = document.getElementById('leadWrap');
+const leadEl = document.getElementById('lead');
+const leadLabel = document.getElementById('leadLabel');
 const chipsEl = document.getElementById('chips');
+const chipsTrack = document.getElementById('chipsTrack');
 const srcSel = document.getElementById('srcSel');
 const updatedEl = document.getElementById('updated');
 const emptyEl = document.getElementById('empty');
+const emptyTitle = document.getElementById('emptyTitle');
+const emptySub = document.getElementById('emptySub');
+const emptyReset = document.getElementById('emptyReset');
+const moreWrap = document.getElementById('moreWrap');
+const moreBtn = document.getElementById('moreBtn');
 
 function relTime(iso) {
   if (!iso) return '';
@@ -33,14 +83,61 @@ function relTime(iso) {
   return `منذ ${days} يوم`;
 }
 
+function currentSection() {
+  return SECTIONS.find(s => s.id === activeSection) || SECTIONS[0];
+}
+
+function sectionLabel(id) {
+  const s = SECTIONS.find(x => x.id === id);
+  return s ? s.label : '';
+}
+
+/* every item that belongs in the active section + source filter */
+function filterList() {
+  return ITEMS.filter(i =>
+    (!activeSource || i.src === activeSource) && sectionOf(i) === activeSection
+  );
+}
+
+/* spread the list across sources so one feed cannot flood the top */
+function interleave(list) {
+  const buckets = new Map();
+  for (const i of list) {
+    if (!buckets.has(i.src)) buckets.set(i.src, []);
+    buckets.get(i.src).push(i);
+  }
+  const merged = [];
+  let added = true;
+  while (added) {
+    added = false;
+    for (const b of buckets.values()) {
+      if (b.length) { merged.push(b.shift()); added = true; }
+    }
+  }
+  return merged;
+}
+
 function renderChips() {
-  chipsEl.innerHTML = '';
+  chipsTrack.innerHTML = '';
   for (const s of SECTIONS) {
     const b = document.createElement('button');
     b.className = 'chip' + (s.id === activeSection ? ' on' : '');
+    b.type = 'button';
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-selected', s.id === activeSection ? 'true' : 'false');
     b.textContent = s.label;
-    b.onclick = () => { activeSection = s.id; renderChips(); render(); };
-    chipsEl.appendChild(b);
+    b.onclick = () => {
+      if (activeSection === s.id) return;
+      activeSection = s.id;
+      LIMIT = 150;
+      renderChips(); render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    chipsTrack.appendChild(b);
+  }
+  const on = chipsTrack.querySelector('.chip.on');
+  if (on && on.scrollIntoView) {
+    try { on.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); } catch (e) {}
   }
 }
 
@@ -56,51 +153,122 @@ function renderSources() {
   srcSel.onchange = () => { activeSource = srcSel.value; LIMIT = 150; render(); };
 }
 
+/* the big story on top: newest item whose picture actually loads, else the newest item */
+const AR_LETTER = /[\u0621-\u064A]/;
+
+function chooseLead(list, cb) {
+  /* Arabic headlines first, newest first inside that */
+  const sorted = list.slice().sort((a, b) => {
+    const ar = AR_LETTER.test(a.t || '') ? 1 : 0;
+    const br = AR_LETTER.test(b.t || '') ? 1 : 0;
+    if (ar !== br) return br - ar;
+    return new Date(b.ts) - new Date(a.ts);
+  });
+  const cands = sorted.filter(i => i.img);
+  let k = 0;
+  const next = () => {
+    if (k >= cands.length) { cb(sorted[0] || null); return; }
+    const c = cands[k++];
+    const probe = new Image();
+    probe.onload = () => cb(c);
+    probe.onerror = () => next();
+    probe.src = c.img;
+  };
+  next();
+}
+
+function cardEl(i) {
+  const a = document.createElement('a');
+  a.className = 'card';
+  a.href = i.l;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.innerHTML =
+    `<div class="thumb"><img loading="lazy" alt=""></div>` +
+    `<div class="body"><div class="meta"><span class="src"></span><span class="time"></span></div>` +
+    `<h2></h2><p></p><span class="read">اقرأ من المصدر ←</span></div>`;
+  const img = a.querySelector('img');
+  if (i.img) { img.src = i.img; } else { img.src = 'icon-192.png'; img.classList.add('ph'); }
+  img.onerror = () => { img.onerror = null; img.src = 'icon-192.png'; img.classList.add('ph'); };
+  a.querySelector('.src').textContent = i.src;
+  a.querySelector('.time').textContent = relTime(i.ts);
+  a.querySelector('h2').textContent = i.t;
+  a.querySelector('p').textContent = i.s;
+  return a;
+}
+
+function renderLead(i) {
+  if (!i) { leadWrap.hidden = true; return; }
+  const sec = currentSection();
+  leadLabel.textContent = 'أهم أخبار ' + sec.label;
+  leadEl.href = i.l;
+  leadEl.innerHTML =
+    `<div class="lead-img"><img alt=""></div>` +
+    `<div class="lead-body">` +
+      `<div class="meta"><span class="src"></span><span class="time"></span></div>` +
+      `<h2></h2><p></p><span class="read">اقرأ من المصدر ←</span>` +
+    `</div>`;
+  const img = leadEl.querySelector('img');
+  if (i.img) { img.src = i.img; } else { img.src = 'icon-header.png'; img.classList.add('ph'); }
+  img.onerror = () => { img.onerror = null; img.src = 'icon-header.png'; img.classList.add('ph'); };
+  leadEl.querySelector('.src').textContent = i.src;
+  leadEl.querySelector('.time').textContent = relTime(i.ts);
+  leadEl.querySelector('h2').textContent = i.t;
+  leadEl.querySelector('p').textContent = i.s;
+  leadWrap.hidden = false;
+}
+
+function showEmpty(show) {
+  emptyEl.hidden = !show;
+  if (show) {
+    const sec = currentSection();
+    emptyTitle.textContent = `لا توجد أخبار في قسم ${sec.label} حالياً`;
+    emptySub.textContent = activeSource
+      ? `المصدر «${activeSource}» ليس فيه أخبار في هذا القسم. جرّب كل المصادر.`
+      : 'نجمع أخبار هذا القسم باستمرار، وسيظهر هنا أول ما يوصل خبر جديد.';
+    const other = SECTIONS.filter(x => x.id !== sec.id)
+      .map(x => ({ id: x.id, n: ITEMS.filter(i => sectionOf(i) === x.id && (!activeSource || i.src === activeSource)).length }))
+      .sort((a, b) => b.n - a.n)[0];
+    if (other && other.n) {
+      emptyReset.hidden = false;
+      emptyReset.textContent = 'شاهد أخبار ' + sectionLabel(other.id);
+      emptyReset.dataset.target = other.id;
+    } else {
+      emptyReset.hidden = !activeSource;
+      emptyReset.textContent = 'عرض كل المصادر';
+      emptyReset.dataset.target = '';
+    }
+  }
+}
+
+emptyReset.onclick = () => {
+  const target = emptyReset.dataset.target;
+  if (target) activeSection = target;
+  if (!target) { activeSource = ''; srcSel.value = ''; }
+  LIMIT = 150;
+  renderChips(); render();
+};
+
+let renderToken = 0;
+
 function render() {
-  const sec = SECTIONS.find(s => s.id === activeSection);
-  let list = ITEMS.filter(i =>
-    (!activeSource || i.src === activeSource) &&
-    (!sec.kw || sec.kw.test(i.t + ' ' + i.s))
-  );
-  if (!activeSource) {
-    // round-robin across sources so no single source floods the top
-    const buckets = new Map();
-    for (const i of list) {
-      if (!buckets.has(i.src)) buckets.set(i.src, []);
-      buckets.get(i.src).push(i);
-    }
-    const merged = [];
-    let added = true;
-    while (added) {
-      added = false;
-      for (const b of buckets.values()) {
-        if (b.length) { merged.push(b.shift()); added = true; }
-      }
-    }
-    list = merged;
+  const list = interleave(filterList());
+  const token = ++renderToken;
+  listEl.innerHTML = '';
+  showEmpty(list.length === 0);
+  if (list.length === 0) {
+    leadWrap.hidden = true;
+    if (moreWrap) moreWrap.hidden = true;
+    return;
   }
-  feedEl.innerHTML = '';
-  emptyEl.hidden = list.length > 0;
-  for (const i of list.slice(0, LIMIT)) {
-    const a = document.createElement('a');
-    a.className = 'card';
-    a.href = i.l;
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
-    a.innerHTML =
-      `<div class="thumb"><img loading="lazy" alt=""></div>` +
-      `<div class="body"><div class="meta"><span class="src"></span><span class="time"></span></div>` +
-      `<h2></h2><p></p><span class="read">اقرأ من المصدر ←</span></div>`;
-    const img = a.querySelector('img');
-    if (i.img) { img.src = i.img; } else { img.src = 'icon-192.png'; img.classList.add('ph'); }
-    img.onerror = () => { img.onerror = null; img.src = 'icon-192.png'; img.classList.add('ph'); };
-    a.querySelector('.src').textContent = i.src;
-    a.querySelector('.time').textContent = relTime(i.ts);
-    a.querySelector('h2').textContent = i.t;
-    a.querySelector('p').textContent = i.s;
-    feedEl.appendChild(a);
-  }
-  if (moreWrap) moreWrap.hidden = !(list.length > LIMIT || archiveIdx < ARCHIVE_DAYS.length);
+  chooseLead(list, lead => {
+    if (token !== renderToken) return;
+    renderLead(lead);
+    const rest = list.filter(i => i !== lead);
+    listEl.innerHTML = '';
+    for (const i of rest.slice(0, Math.max(0, LIMIT - 1))) listEl.appendChild(cardEl(i));
+    if (moreWrap) moreWrap.hidden = !(list.length > LIMIT || archiveIdx < ARCHIVE_DAYS.length);
+  });
 }
 
 /* matches view */
@@ -116,8 +284,10 @@ function setView(v) {
   const news = v === 'news';
   chipsEl.style.display = news ? '' : 'none';
   document.querySelector('.toolbar').style.display = news ? '' : 'none';
-  feedEl.hidden = !news; emptyEl.hidden = true;
+  feedEl.hidden = !news;
+  if (!news) { emptyEl.hidden = true; if (moreWrap) moreWrap.hidden = true; }
   matchesEl.hidden = news;
+  if (news) render();
   if (!news) loadFixtures();
 }
 vNews.onclick = () => setView('news');
@@ -199,22 +369,16 @@ async function load() {
     updatedEl.textContent = 'آخر تحديث: ' + gen.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
     renderChips(); renderSources(); render();
   } catch (e) {
-    feedEl.innerHTML = '<p class="empty">تعذر تحميل الأخبار. تحقق من الاتصال.</p>';
+    listEl.innerHTML = '<p class="empty">تعذر تحميل الأخبار. تحقق من الاتصال.</p>';
   }
 }
 
 /* archive paging */
-const moreWrap = document.getElementById('moreWrap');
-const moreBtn = document.getElementById('moreBtn');
 if (moreBtn) {
   moreBtn.onclick = async () => {
     moreBtn.disabled = true;
     moreBtn.textContent = 'جاري التحميل…';
-    const sec = SECTIONS.find(s => s.id === activeSection);
-    const visible = ITEMS.filter(i =>
-      (!activeSource || i.src === activeSource) &&
-      (!sec.kw || sec.kw.test(i.t + ' ' + i.s))
-    );
+    const visible = filterList();
     if (visible.length > LIMIT) {
       LIMIT += 150;
     }
@@ -243,7 +407,7 @@ if (moreBtn) {
 const themeBtn = document.getElementById('themeBtn');
 function applyTheme(t) {
   document.body.classList.toggle('dark', t === 'dark');
-  themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+  themeBtn.setAttribute('aria-label', t === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي');
   localStorage.setItem('theme', t);
 }
 themeBtn.onclick = () => applyTheme(document.body.classList.contains('dark') ? 'light' : 'dark');

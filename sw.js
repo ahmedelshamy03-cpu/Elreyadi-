@@ -1,5 +1,5 @@
 /* El Reyadi service worker: cache the shell, network-first for data */
-const CACHE = 'elreyadi-v5';
+const CACHE = 'elreyadi-v7';
 const SHELL = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest',
                './icon-192.png', './icon-512.png', './icon-header.png'];
 
@@ -26,6 +26,21 @@ self.addEventListener('fetch', e => {
           return res;
         })
         .catch(() => caches.match(url.pathname.endsWith('fixtures.json') ? 'fixtures.json' : 'data.json'))
+    );
+    return;
+  }
+  // the shell goes network-first so a new design shows up on the next open,
+  // and falls back to the cache when the phone is offline
+  const shell = e.request.mode === 'navigate' || /\.(html|js|css|webmanifest)$/.test(url.pathname) || url.pathname === '/';
+  if (shell) {
+    e.respondWith(
+      fetch(e.request)
+        .then(res => {
+          const copy = res.clone();
+          caches.open(CACHE).then(c => c.put(e.request, copy));
+          return res;
+        })
+        .catch(() => caches.match(e.request).then(hit => hit || caches.match('./index.html')))
     );
     return;
   }
