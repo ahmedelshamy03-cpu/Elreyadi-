@@ -1,52 +1,57 @@
-name: Update feeds and deploy site
+name: Refresh feed and publish
 
 on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: refresh
+  cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  refresh:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Fetch latest sports headlines
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch news and fixtures
         run: |
           python3 tools/update_feeds.py
           python3 tools/update_fixtures.py
 
-      - name: Stage static site
+      - name: Commit the refreshed feed
+        run: |
+          git config user.name "elreyadi bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json fixtures.json archive
+          if git diff --staged --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "Refresh feed"
+            git push
+          fi
+
+      - name: Stage the site
         run: |
           mkdir -p _site
           cp index.html app.js style.css sw.js manifest.webmanifest data.json fixtures.json _site/
           cp icon-192.png icon-512.png icon-512-maskable.png icon-header.png _site/
+          cp -r archive _site/archive
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish to surge
+        env:
+          SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+        run: npx --yes surge _site elreyadi.surge.sh
