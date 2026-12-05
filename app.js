@@ -147,15 +147,18 @@ function chooseLead(list, cb) {
     return new Date(b.ts) - new Date(a.ts);
   });
   const cands = sorted.filter(i => i.img);
-  let k = 0;
+  let k = 0, done = false;
+  const finish = i => { if (done) return; done = true; cb(i); };
   const next = () => {
-    if (k >= cands.length) { cb(sorted[0] || null); return; }
+    if (k >= cands.length) { finish(sorted[0] || null); return; }
     const c = cands[k++];
     const probe = new Image();
-    probe.onload = () => cb(c);
+    probe.onload = () => finish(c);
     probe.onerror = () => next();
     probe.src = c.img;
   };
+  /* never wait long: the newest item is good enough if no picture answers */
+  setTimeout(() => finish(sorted[0] || null), 1200);
   next();
 }
 
@@ -342,19 +345,37 @@ async function loadFixtures() {
 
 if (location.search.indexOf('view=matches') >= 0) setView('matches');
 
+let lastGen = null;
+
+function applyData(data) {
+  ITEMS = data.items || [];
+  ARCHIVE_DAYS = data.archive || [];
+  lastGen = data.generated;
+  const gen = new Date(data.generated);
+  updatedEl.textContent = 'آخر تحديث: ' + gen.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
+}
+
 async function load() {
   try {
     const r = await fetch('data.json?ts=' + Date.now());
-    const data = await r.json();
-    ITEMS = data.items || [];
-    ARCHIVE_DAYS = data.archive || [];
-    const gen = new Date(data.generated);
-    updatedEl.textContent = 'آخر تحديث: ' + gen.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
+    applyData(await r.json());
     renderChips(); renderSources(); render();
   } catch (e) {
     listEl.innerHTML = '<p class="empty">تعذر تحميل الأخبار. تحقق من الاتصال.</p>';
   }
 }
+
+/* while the app is open, pick up new items within a minute without disturbing the reader */
+setInterval(async () => {
+  try {
+    const r = await fetch('data.json?ts=' + Date.now());
+    const data = await r.json();
+    if (data.generated === lastGen) return;
+    applyData(data);
+    renderSources();
+    if (window.scrollY < 240) render();
+  } catch (e) {}
+}, 60000);
 
 /* archive paging */
 if (moreBtn) {
