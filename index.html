@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الرياضي - كل أخبار الرياضة في مكان واحد</title>
+<meta name="description" content="الرياضي: تجميع عناوين الأخبار الرياضية من كبرى المواقع مع روابط المصدر الأصلي.">
+<meta name="theme-color" content="#1b5e20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الرياضي">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="icon-header.png" alt="" class="brand-logo">
+    <div>
+      <h1>الرياضي</h1>
+      <p class="tagline">كل أخبار الرياضة في مكان واحد</p>
+    </div>
+  </div>
+  <button id="themeBtn" class="icon-btn" title="الوضع الليلي" aria-label="تبديل الوضع الليلي">🌙</button>
+</header>
+
+<div class="vtoggle" role="tablist">
+  <button id="vNews" class="vt on" role="tab">الأخبار</button>
+  <button id="vMatches" class="vt" role="tab">المباريات</button>
+</div>
+
+<nav class="chips" id="chips"></nav>
+
+<div class="toolbar">
+  <select id="srcSel" aria-label="اختر المصدر"><option value="">كل المصادر</option></select>
+  <span id="updated" class="updated"></span>
+</div>
+
+<main id="feed" class="feed"></main>
+<main id="matches" class="matches" hidden></main>
+<div id="moreWrap" class="more-wrap" hidden>
+  <button id="moreBtn" class="more-btn">تحميل أخبار أقدم</button>
+</div>
+<p id="empty" class="empty" hidden>لا توجد أخبار في هذا القسم حالياً.</p>
+
+<button id="installBtn" class="install" hidden>⬇ تثبيت التطبيق على الموبايل</button>
+
+<footer class="foot">
+  <p>العناوين والملخصات من مصادرها الأصلية، والضغط على أي خبر يفتحه من موقع المصدر.</p>
+  <p>«الرياضي» - نسخة تجريبية أولى.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+name: Update feeds and deploy site
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest sports headlines
+        run: |
+          python3 tools/update_feeds.py
+          python3 tools/update_fixtures.py
+
+      - name: Stage static site
+        run: |
+          mkdir -p _site
+          cp index.html app.js style.css sw.js manifest.webmanifest data.json fixtures.json _site/
+          cp icon-192.png icon-512.png icon-512-maskable.png icon-header.png _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
