@@ -25,6 +25,7 @@ FEEDS = [
     ("الزمالك الرسمي", "https://el-zamalek.com/feed", True, "egypt"),
     ("بيراميدز الرسمي", "https://pyramidsfc.com/feed", True, "egypt"),
     ("قروش الملاعب", "https://egsharks.com/feed", True, "egypt"),
+    ("المصري اليوم", "https://www.almasryalyoum.com/rss/rssfeed?sectionId=0", False, "egypt"),
     ("ثروة", "https://tharwa.news/feed", False, "egypt"),
     # ---- عرب
     ("الرياضية السعودية", "https://arriyadiyah.com/rss", True, "arab"),
@@ -47,6 +48,7 @@ FEEDS = [
     ("Complete Sports", "https://www.completesports.com/feed", True, "africa"),
     ("Kick Off", "https://www.kickoff.com/rss", True, "africa"),
     ("BBC Sport Africa", "https://feeds.bbci.co.uk/sport/africa/rss.xml", True, "africa"),
+    ("Soccer Laduma", "https://www.soccerladuma.co.za/rss", True, "africa"),
     # ---- عالم
     ("The Guardian Football", "https://www.theguardian.com/football/rss", True, "world"),
     ("90min", "https://www.90min.com/feed", True, "world"),
@@ -237,7 +239,7 @@ def fetch(name, url, sports_only, region='world'):
             out.append({
                 't': clean(title, 200),
                 'l': link,
-                's': clean(desc, 180),
+                's': re.sub(r'\s*المصدر\s*:.*$', '', clean(desc, 180)).strip(),
                 'src': name,
                 'reg': region,
                 'ts': ts,
@@ -249,10 +251,46 @@ def fetch(name, url, sports_only, region='world'):
     return out
 
 def main():
+    import os
     items = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         for res in pool.map(lambda f: fetch(*f), FEEDS):
             items.extend(res)
+    # Outlets with no RSS: HTML adapters live in scrape.py, run only with SCRAPE=1,
+    # and stay fully guarded so a broken page can never break the RSS refresh.
+    scrape_names = []
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import scrape
+        if scrape.enabled():
+            extra = scrape.fetch_all()
+            scrape_names = list(scrape.ADAPTERS)
+            print('scrape added %d items' % len(extra), file=sys.stderr)
+            items.extend(extra)
+    except Exception as ex:
+        print('scrape skipped: %s' % ex, file=sys.stderr)
+
+    # ---- health: a source that returns nothing is loud, never silent
+    from collections import Counter
+    counts = Counter(i['src'] for i in items)
+    names = [f[0] for f in FEEDS] + scrape_names
+    zero = [n for n in names if counts.get(n, 0) == 0]
+    secs = Counter(i.get('reg') or '?' for i in items)
+    health = {
+        'at': datetime.now(timezone.utc).isoformat(),
+        'sources': len(names),
+        'items': len(items),
+        'sections': dict(secs),
+        'zero': zero,
+        'by_source': {n: counts.get(n, 0) for n in names},
+    }
+    print('HEALTH sources=%d items=%d sections=%s' % (len(names), len(items), dict(secs)), file=sys.stderr)
+    for n in zero:
+        print('ALERT zero items: %s' % n, file=sys.stderr)
+    for sec, c in secs.items():
+        if c == 0:
+            print('ALERT section empty: %s' % sec, file=sys.stderr)
+
     items.sort(key=lambda x: x['ts'] or '', reverse=True)
     items = items[:1500]
     missing = [i for i in items if not i.get('img')]
@@ -270,6 +308,15 @@ def main():
         print('RESULT=nochange')
         return
     keep, days, archived = split(items, base)
+    try:
+        hp = os.path.join(base, 'data.json')
+        with open(hp, encoding='utf-8') as fh:
+            d = json.load(fh)
+        d['health'] = health
+        with open(hp, 'w', encoding='utf-8') as fh:
+            json.dump(d, fh, ensure_ascii=False, separators=(',', ':'))
+    except Exception as ex:
+        print('health not written: %s' % ex, file=sys.stderr)
     print(f"wrote {keep} latest items -> data.json; archive days: {len(days)} (+{archived} new)", file=sys.stderr)
     print(f'RESULT=updated {len(fresh)}')
 

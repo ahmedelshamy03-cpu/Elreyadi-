@@ -1,5 +1,5 @@
 /* El Reyadi service worker: cache the shell, network-first for data */
-const CACHE = 'elreyadi-v7';
+const CACHE = 'elreyadi-v8';
 const SHELL = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest',
                './icon-192.png', './icon-512.png', './icon-header.png'];
 

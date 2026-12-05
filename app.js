@@ -57,6 +57,7 @@ let archiveIdx = 0;
 
 const feedEl = document.getElementById('feed');
 const listEl = document.getElementById('list');
+const scrollEl = document.getElementById('scroll');
 const leadWrap = document.getElementById('leadWrap');
 const leadEl = document.getElementById('lead');
 const leadLabel = document.getElementById('leadLabel');
@@ -113,7 +114,7 @@ function renderChips() {
       activeSection = s.id;
       LIMIT = 150;
       renderChips(); render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (scrollEl) scrollEl.scrollTo({ top: 0, behavior: 'smooth' });
     };
     chipsTrack.appendChild(b);
   }
@@ -373,7 +374,7 @@ setInterval(async () => {
     if (data.generated === lastGen) return;
     applyData(data);
     renderSources();
-    if (window.scrollY < 240) render();
+    if (!scrollEl || scrollEl.scrollTop < 240) render();
   } catch (e) {}
 }, 60000);
 
@@ -419,19 +420,36 @@ applyTheme(localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: 
 
 /* PWA install */
 let deferredPrompt = null;
+const INSTALL_OFF = 'installDismissed';
+const installBar = document.getElementById('installBar');
 const installBtn = document.getElementById('installBtn');
+const installClose = document.getElementById('installClose');
+
+function hideInstallBar(remember) {
+  installBar.hidden = true;
+  document.body.classList.remove('has-install-bar');
+  if (remember) { try { localStorage.setItem(INSTALL_OFF, '1'); } catch (e) {} }
+}
+
 window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault();
   deferredPrompt = e;
-  installBtn.hidden = false;
+  try { if (localStorage.getItem(INSTALL_OFF)) return; } catch (err) {}
+  installBar.hidden = false;
+  document.body.classList.add('has-install-bar');
 });
+
+installClose.onclick = () => hideInstallBar(true);
+
 installBtn.onclick = async () => {
-  if (!deferredPrompt) return;
+  if (!deferredPrompt) { hideInstallBar(true); return; }
   deferredPrompt.prompt();
   await deferredPrompt.userChoice;
   deferredPrompt = null;
-  installBtn.hidden = true;
+  hideInstallBar(true);
 };
+
+window.addEventListener('appinstalled', () => hideInstallBar(true));
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});

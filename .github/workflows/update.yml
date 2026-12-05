@@ -27,6 +27,8 @@ jobs:
           node-version: '20'
 
       - name: Fetch news and fixtures
+        env:
+          SCRAPE: '1'
         run: |
           python3 tools/update_feeds.py
           python3 tools/update_fixtures.py

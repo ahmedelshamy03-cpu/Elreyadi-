@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="scroll">
 <header class="top">
   <div class="brand">
     <img src="icon-header.png" alt="" class="brand-logo">
@@ -58,12 +59,16 @@
   <button id="emptyReset" class="more-btn">عرض كل الأخبار</button>
 </div>
 
-<button id="installBtn" class="install" hidden>⬇ تثبيت التطبيق على الموبايل</button>
-
 <footer class="foot">
   <p>العناوين والملخصات من مصادرها الأصلية، والضغط على أي خبر يفتحه من موقع المصدر.</p>
   <p>«الرياضي» - نسخة تجريبية أولى.</p>
 </footer>
+</div>
+
+<div id="installBar" class="install-bar" hidden>
+  <button id="installBtn" class="install-go">⬇ تثبيت التطبيق على الموبايل</button>
+  <button id="installClose" class="install-close" aria-label="إغلاق">✕</button>
+</div>
 
 <script src="app.js"></script>
 </body>
