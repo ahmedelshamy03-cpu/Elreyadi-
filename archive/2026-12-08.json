@@ -2,6 +2,627 @@
  "date": "2026-12-08",
  "items": [
   {
+   "t": "مدرب العين: مباراة الهلال سُرقت منا",
+   "l": "https://www.filgoal.com/articles/543603/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3-%D8%B1%D9%82%D8%AA-%D9%85%D9%86%D8%A7",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:23:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385692_0.jpg"
+  },
+  {
+   "t": "ميسي يتحدث عن مستقبله مع كرة القدم ويكشف كواليس أصعب فتراته",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=08122026&id=3c78c82c-f9d0-4954-bbe3-1cec59347251",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:22:03.327654+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/mess.jpg"
+  },
+  {
+   "t": "الصبروط يوضح ضوابط النصاب القانوني لعمومية الزمالك ومصير البنود حال عدم الاكتمال",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=08122026&id=ec87ff3e-e7c5-4233-91ee-04e156b1f51b",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:19:03.327677+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/347W77777_n.jpg"
+  },
+  {
+   "t": "Ligue des champions : où suivre Aston Villa – PSG en direct ?",
+   "l": "https://africatopsports.com/football/ligue-des-champions-ou-suivre-aston-villa-psg-en-direct/",
+   "s": "Le match entre Aston Villa et le Paris Saint-Germain, comptant pour la 6e journée de la phase de ligue de la Ligue des champions UEFA, sera retransmis en direct sur Canal+ Foot, Su…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T09:18:42+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/IMG_20261207_220418.jpg"
+  },
+  {
+   "t": "Sandpapergate may never be resolved - Cummins",
+   "l": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
+   "s": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renew…",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T09:17:03+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8416/live/74814120-f2e0-11f1-9540-23dedee026a3.jpg"
+  },
+  {
+   "t": "سيراميكا يواجه المقاولون العرب لمواصلة مطاردة المربع الذهبي بالدوري",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=08122026&id=0dfa5064-2b2f-4688-a876-2f849615ce2e",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:16:03.327698+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/ceramica-cleopatra-2027-1.jpg"
+  },
+  {
+   "t": "قناة الأهلي تهاجم أقطاي بسبب احتفاله بهدفه في أسكو دي كارا 02:02 ص",
+   "l": "https://www.yallakora.com/african-confederation-cup/3051/news/576946/%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%aa%d9%87%d8%a7%d8%ac%d9%85-%d8%a3%d9%82%d8%b7%d8%a7%d9%8a-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d9%87-%d8%a8%d9%87%d8%af%d9%81%d9%87-%d9%81%d9%8a-%d8%a3%d8%b3%d9%83%d9%88-%d8%af%d9%8a-%d9%83%d8%a7%d8%b1%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:13:03.216810+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/7/1-2026-12-07t160218-5982026_12_7_16_2.webp"
+  },
+  {
+   "t": "Ally McCoist fumes ‘give us our game back’ after VAR shambles in Hibernian vs Rangers clash",
+   "l": "https://talksport.com/football/4753453/ally-mccoist-var-hibernian-rangers-decisions/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-08T09:10:30+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/crop-4753502.jpg?strip=all&amp;quality=100&amp;w=1213&amp;h=808&amp;crop=1"
+  },
+  {
+   "t": "موعد والقناة الناقلة لمباراة برشلونة ومانشستر سيتي بدوري أبطال أوروبا 09:57 ص",
+   "l": "https://www.yallakora.com/uefa/3049/news/576950/%d9%85%d9%88%d8%b9%d8%af-%d9%88%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d9%82%d9%84%d8%a9-%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a-%d8%a8%d8%af%d9%88%d8%b1%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:10:03.216853+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/5/12026_12_5_23_53.webp"
+  },
+  {
+   "t": "أبرزهم اعتماد الميزانية وتعديل نسبة النادي في الشركة.. 9 نقاط في عمومية الزمالك",
+   "l": "https://www.filgoal.com/articles/543602/%D8%A3%D8%A8%D8%B1%D8%B2%D9%87%D9%85-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-9-%D9%86%D9%82%D8%A7%D8%B7-%D9%81%D9%8A-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:10:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385697_0.jpg"
+  },
+  {
+   "t": "أبرزهم اعتماد الميزانية وتعديل نسبة النادي في رأسمال الشركة.. 9 نقاط في عمومية الزمالك",
+   "l": "https://www.filgoal.com/articles/543602/%D8%A3%D8%A8%D8%B1%D8%B2%D9%87%D9%85-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-9-%D9%86%D9%82%D8%A7%D8%B7-%D9%81%D9%8A-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:10:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/"
+  },
+  {
+   "t": "Chiefs coach's birthday comes with impressive German machine",
+   "l": "https://www.kickoff.com/psl/lifestyle/kaizer-chiefs-coach-maluleke-shows-off-eye-catching-german-machine-at-birthday-celebration",
+   "s": "Kaizer Chiefs fitness coach Muzi Maluleke celebrated his 35th birthday in style, but a German machine also caught the eye during the celebrations. Check it out!",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-08T09:08:26+00:00",
+   "img": "https://cdn.kickoff.com/News/531681/3/cfc8cca9-5b99-44eb-af5a-19a1dde92a8b.jpg"
+  },
+  {
+   "t": "Ligue des champions UEFA : Viking – Feyenoord : deux équipes en quête de points pour relancer leur campagne",
+   "l": "https://africatopsports.com/football-europe/ligue-des-champions-uefa-viking-feyenoord-deux-equipes-en-quete-de-points-pour-relancer-leur-campagne/",
+   "s": "La sixième journée de la phase de ligue de la Ligue des champions UEFA propose une confrontation entre Viking et Feyenoord, ce mardi 8 décembre 2026, au Viking Stadion de Stavanger…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T09:08:25+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/viking-2.jpg"
+  },
+  {
+   "t": "ميسي: أفكر في مستقبلي \"عاما بعد عام\" حتى أستعيد متعة اللعب 09:59 ص",
+   "l": "https://www.yallakora.com/friendly-matches-club/2541/news/576952/%d9%85%d9%8a%d8%b3%d9%8a-%d8%a3%d9%81%d9%83%d8%b1-%d9%81%d9%8a-%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84%d9%8a-%d8%b9%d8%a7%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%b9%d8%a7%d9%85-%d8%ad%d8%aa%d9%89-%d8%a3%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d9%85%d8%aa%d8%b9%d8%a9-%d8%a7%d9%84%d9%84%d8%b9%d8%a8",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:07:03.216901+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/28/f2a7aa5a63df8c62a78e83cea04be8ee-1-hi2026_11_28_10_29.webp"
+  },
+  {
+   "t": "بطولة النخبة الوطنية لكرة اليد:برنامج مباريات الجولة الرابعة عشرة",
+   "l": "https://www.mosaiquefm.net/ar/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF/1539655/%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9",
+   "s": "بطولة النخبة الوطنية لكرة اليد:برنامج مباريات الجولة الرابعة عشرة",
+   "src": "موزاييك تونس",
+   "reg": "africa",
+   "ts": "2026-12-08T09:07:00+00:00",
+   "img": "https://content.mosaiquefm.net/uploads/content/large/1796721009.webp"
+  },
+  {
+   "t": "مواعيد مباريات الثلاثاء 8 ديسمبر - مانشستر سيتي ضد برشلونة.. والدوري المصري",
+   "l": "https://www.filgoal.com/articles/543601/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D8%B6%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:06:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385580_0.jpg"
+  },
+  {
+   "t": "Elkann admits: ‘Difficult’ Juventus year but I see ‘great potential’",
+   "l": "https://football-italia.net/elkann-difficult-juventus-year-great-potential/",
+   "s": "Juventus owner John Elkann addressed the team and coaching staff at Christmas dinner last night:...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-08T09:05:26+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2024/11/f1-grand-prix-of-belgium-john-elkann.jpg"
+  },
+  {
+   "t": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+   "l": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "s": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "src": "BBC Sport Africa",
+   "reg": "africa",
+   "ts": "2026-12-08T09:05:02+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+  },
+  {
+   "t": "Ethiopian athlete Gesese found dead at 20",
+   "l": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "s": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T09:05:02+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+  },
+  {
+   "t": "Watch: Rangers go top by beating Hibs amid controversy",
+   "l": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+   "s": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T09:04:50+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "t": "قد يستعيد حريته في 2032.. روبينيو يغادر السجن مؤقتا 09:54 ص",
+   "l": "https://www.yallakora.com/friendly-matches-club/2541/news/576949/%d9%82%d8%af-%d9%8a%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%ad%d8%b1%d9%8a%d8%aa%d9%87-%d9%81%d9%8a-2032-%d8%b1%d9%88%d8%a8%d9%8a%d9%86%d9%8a%d9%88-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-%d8%a7%d9%84%d8%b3%d8%ac%d9%86-%d9%85%d8%a4%d9%82%d8%aa%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:04:03.216943+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/8/dims-apnews2026_12_8_9_52.webp"
+  },
+  {
+   "t": "قبل انطلاق الجولة السادسة.. ريال مدريد وحيدًا في قائمة المتأهلين بدوري أبطال أوروبا 10:50 م",
+   "l": "https://www.yallakora.com/uefa/3049/news/576926/%d9%82%d8%a8%d9%84-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3%d8%a9-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d9%88%d8%ad%d9%8a%d8%af-%d8%a7-%d9%81%d9%8a-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%a3%d9%87%d9%84%d9%8a%d9%86-%d8%a8%d8%af%d9%88%d8%b1%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T09:01:03.216989+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/7/gettyimages-2306211230-612x612-easy-resize-com2026_12_7_22_45.webp"
+  },
+  {
+   "t": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+   "l": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+   "s": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T08:59:42+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee8d/live/b85a6c20-ef28-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "t": "يناير لا يرحم اليونايتد.. تقارير: ثلاثي أوروبي يفرض تحديًا جديدًا على بوتشيتينو 12:11 ص",
+   "l": "https://www.yallakora.com/epl/3033/news/576940/%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%84%d8%a7-%d9%8a%d8%b1%d8%ad%d9%85-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af-%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%81%d8%b1%d8%b6-%d8%aa%d8%ad%d8%af%d9%8a-%d8%a7-%d8%ac%d8%af%d9%8a%d8%af-%d8%a7-%d8%b9%d9%84%d9%89-%d8%a8%d9%88%d8%aa%d8%b4%d9%8a%d8%aa%d9%8a%d9%86%d9%88",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:58:03.217032+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/29/images-4-2026_11_29_23_14.webp"
+  },
+  {
+   "t": "رافينيا يطارد هدفه الأول أمام مانشستر سيتي.. وشباك دوناروما تعرفه",
+   "l": "https://www.alaraby.co.uk/sport/%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7-%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D9%87%D8%AF%D9%81%D9%87-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D8%B4%D8%A8%D8%A7%D9%83-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81%D9%87",
+   "s": "يسعى البرازيلي رافينيا (29 سنة)، هداف برشلونة، إلى هزّ شباك فريق مانشستر سيتي الإنكليزي لأول مرة، وذلك خلال القمة المرتقبة التي ستجمع الفريقين مساء الثلاثاء.",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-08T08:56:38+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/GettyImages-2308448093.jpg?h=9eb0d413&itok=BXyKGm6K"
+  },
+  {
+   "t": "Silva's record under threat abroad after new milestone",
+   "l": "https://www.kickoff.com/world-news/around-the-world/kaizer-chiefs-striker-flavio-silva-s-record-under-threat-in-indonesia",
+   "s": "Kaizer Chiefs striker Flávio Silva could soon see an impressive personal record at his former club in Indonesia come under threat following a recent development.",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-08T08:56:12+00:00",
+   "img": "https://cdn.kickoff.com/News/531680/3/f1757a49-17f2-411f-b21f-3da0377f784e.jpg"
+  },
+  {
+   "t": "\"لم يصدقوا أعينهم\".. مشجعو طرابزون سبور الصغار يحيطون بصلاح في لفتة رائعة (فيديو) 12:04 ص",
+   "l": "https://www.yallakora.com/turkish-super-lig/3039/news/576938/-%d9%84%d9%85-%d9%8a%d8%b5%d8%af%d9%82%d9%88%d8%a7-%d8%a3%d8%b9%d9%8a%d9%86%d9%87%d9%85-%d9%85%d8%b4%d8%ac%d8%b9%d9%88-%d8%b7%d8%b1%d8%a7%d8%a8%d8%b2%d9%88%d9%86-%d8%b3%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d8%b5%d8%ba%d8%a7%d8%b1-%d9%8a%d8%ad%d9%8a%d8%b7%d9%88%d9%86-%d8%a8%d8%b5%d9%84%d8%a7%d8%ad-%d9%81%d9%8a-%d9%84%d9%81%d8%aa%d8%a9-%d8%b1%d8%a7%d8%a6%d8%b9%d8%a9-%d9%81%d9%8a%d8%af%d9%8a%d9%88-",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:55:03.217077+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/21/محمد-صلاح2026_11_21_16_4.webp"
+  },
+  {
+   "t": "إن بي إيه: مالك نيكس يُقدم خاتم البطولة لترمب... وتوجه لمقاطعة من اللاعبين",
+   "l": "https://aawsat.com/node/5350374",
+   "s": "قدّم مالك نيويورك نيكس، جيمس دولان، خاتم بطولة دوري كرة السلة (إن بي إيه) للرئيس الأميركي دونالد ترمب، الاثنين.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-08T08:54:35+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1905662.jpeg.webp?VersionId=yYVxUfhywtdZGlCHYqWzGT7_5IUPlV6x"
+  },
+  {
+   "t": "Laura Rutledge has Marcus Spears worried about being ‘canceled’ after suffering another food malfunction",
+   "l": "https://talksport.com/nfl/4740181/laura-rutledge-marcus-spears-espn-food-malfunction-chocolate-mnf/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-08T08:53:01+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/crop-4753484.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "جدول ترتيب الدوري الإسباني بعد نهاية الجولة الـ15 12:02 ص",
+   "l": "https://www.yallakora.com/la-liga/3034/news/576937/%d8%ac%d8%af%d9%88%d9%84-%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d8%a8%d8%b9%d8%af-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d9%8015",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:52:03.217119+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/7/gettyimages-2308729494-612x6122026_12_7_23_59.webp"
+  },
+  {
+   "t": "Ivorian defender Cheick Comara set for PSL move?",
+   "l": "https://www.kickoff.com/news/local/cheick-comara-psl-move-ex-wydad-defender-set-for-kzn",
+   "s": "Free agent Cheick Comara is reportedly heading to a KwaZulu-Natal PSL club. Here's what we know about the ex-Wydad defender's move.",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-08T08:51:55+00:00",
+   "img": "https://cdn.kickoff.com/News/531685/3/209a5aae-5560-4de6-9947-04f46b691a45.jpg"
+  },
+  {
+   "t": "خبر في الجول - مصاريف قضية جروس تتسبب في إيقاف قيد جديد لـ الزمالك",
+   "l": "https://www.filgoal.com/articles/543600/%D8%AE%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%85%D8%B5%D8%A7%D8%B1%D9%8A%D9%81-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AC%D8%B1%D9%88%D8%B3-%D8%AA%D8%AA%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%82%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%80-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:50:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/355017_0.JPG"
+  },
+  {
+   "t": "Alex Kotey compares young referee Angelous Akurugu Adongo to Italian legend Pierluigi Collina after Super Clash appointment",
+   "l": "https://ghanasoccernet.com/alex-kotey-compares-young-referee-angelous-akurugu-adongo-to-italian-legend-pierluigi-collina-after-super-clash-appointment",
+   "s": "Ghana Football Association (GFA) Referees Manager Alexander Neequaye Kotey has compared emerging referee Angelous Akurugu Adongo to legendary Italian official Pierluigi Collina fol…",
+   "src": "Ghana Soccer Net",
+   "reg": "africa",
+   "ts": "2026-12-08T08:46:56+00:00",
+   "img": "https://cdn.ghanasoccernet.com/2026/12/WhatsApp-Image-2026-12-07-at-13.00.09-696x696-1.jpeg"
+  },
+  {
+   "t": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+   "l": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+   "s": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T08:46:12+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/8b0222e0-f2ed-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "t": "Euromatch NPFL: Ogunmodede Cautions Unbeaten Pillars Against Complacency",
+   "l": "https://www.completesports.com/euromatch-npfl-ogunmodede-cautions-pillars-against-complacency-despite-unbeaten-run/",
+   "s": "Kano Pillars technical adviser Daniel Ogunmodede has urged his players to remain focused and avoid complacency despite their impressive recent form. The Sai Masu Gida secured a nar…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T08:44:39+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/HMTRB7GWQAAQNDO.jpg"
+  },
+  {
+   "t": "Euromatch NPFL: Ogunmodede Cautions Pillars Against Complacency Despite Unbeaten Run",
+   "l": "https://www.completesports.com/euromatch-npfl-ogunmodede-cautions-pillars-against-complacency-despite-unbeaten-run/",
+   "s": "Kano Pillars technical adviser Daniel Ogunmodede has urged his players to remain focused and avoid complacency despite their impressive recent form. The Sai Masu Gida secured a nar…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T08:44:39+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/HMTRB7GWQAAQNDO.jpg"
+  },
+  {
+   "t": "Where Percy Tau Fits Into Sundowns’ Plans",
+   "l": "https://www.soccerladuma.co.za/psl/mamelodi-sundowns/percy-tau-s-potential-role-at-masandawana-where-the-lion-of-judah-could-fit",
+   "s": "Percy Tau’s anticipated return to Mamelodi Sundowns presents coach Miguel Cardoso with an interesting selection dilemma, but the attacker’s playing style could make him a natural f…",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-08T08:43:43+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/531676/3/9707fc3f-5bf7-4174-8fb2-3553eeaf992c.jpg"
+  },
+  {
+   "t": "Today’s Papers – Allegri against everything, Italy’s U17 World Cup dream",
+   "l": "https://football-italia.net/todays-papers-allegri-everyone-italy-u17-dream/",
+   "s": "La Gazzetta dello Sport Champions: Napoli-Brugge, a win might not be enough for Max Allegri...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-08T08:41:09+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Screenshot-2026-12-08-093754.jpg"
+  },
+  {
+   "t": "Da Cruz’s opportunity to emulate seven previous Chiefs coaches",
+   "l": "https://www.kickoff.com/psl/kaizer-chiefs/carling-knockout-cup-final-build-up",
+   "s": "The Carling Knockout Cup final will offer Fernando da Cruz the chance to join seven former Kaizer Chiefs coaches on a special table.",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-08T08:38:41+00:00",
+   "img": "https://cdn.kickoff.com/News/531684/3/59855c1c-8408-4cd8-afdf-480d73631630.jpg"
+  },
+  {
+   "t": "رسالة خاصة من الجهاز الفني للزمالك إلى أحمد صفوت",
+   "l": "https://el-zamalek.com/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%ae%d8%a7%d8%b5%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d9%87%d8%a7%d8%b2-%d8%a7%d9%84%d9%81%d9%86%d9%8a-%d9%84%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d8%a5%d9%84%d9%89/",
+   "s": "كشف الإعلامي خالد الغندور عن رسالة الدعم والثقة التي وجهها الجهاز الفني للزمالك إلى الموهبة الشابة أحمد صفوت، في إطار خطة النادي للاعتماد على العناصر الواعدة خلال الفترة المقبلة. و…",
+   "src": "الزمالك الرسمي",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:30:36+00:00",
+   "img": "https://el-zamalek.com/wp-content/uploads/2026/12/1adca311-1c6a-4844-a07b-eafc68af257e.jpg"
+  },
+  {
+   "t": "أجواء إيجابية في الزمالك.. محمد السيد يعود للمران ويحظى باستقبال خاص",
+   "l": "https://el-zamalek.com/%d8%a3%d8%ac%d9%88%d8%a7%d8%a1-%d8%a5%d9%8a%d8%ac%d8%a7%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b3%d9%8a%d8%af-%d9%8a%d8%b9/",
+   "s": "كشف الإعلامي خالد الغندور عن الأجواء الإيجابية التي شهدها مران الزمالك مساء أمس، بالتزامن مع عودة لاعب الوسط محمد السيد للمشاركة بالكرة في التدريبات الجماعية بعد فترة غياب طويلة بس…",
+   "src": "الزمالك الرسمي",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:28:49+00:00",
+   "img": "https://el-zamalek.com/wp-content/uploads/2026/12/Zamalek-1-1.jpg"
+  },
+  {
+   "t": "Ligue des champions UEFA : Diallo, Mbeumo, El Aynaoui, les compositions probables de Manchester United vs RB Leipzig",
+   "l": "https://africatopsports.com/football-europe/ligue-des-champions-uefa/ligue-des-champions-uefa-diallo-mbeumo-el-aynaoui-les-compositions-probables-de-manchester-united-vs-rb-leipzig/",
+   "s": "La 6è journée de la Ligue des champions UEFA offre un duel décisif à Old Trafford. Manchester United, décimé par des absences et incertitudes, reçoit le RB Leipzig fébrile défensiv…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T08:27:36+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/fbl-eur-c1-man_utd-training.webp"
+  },
+  {
+   "t": "ميدو يهاجم إدارة الزمالك ويشيد بدور قادة الفريق",
+   "l": "https://el-zamalek.com/%d9%85%d9%8a%d8%af%d9%88-%d9%8a%d9%87%d8%a7%d8%ac%d9%85-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%88%d9%8a%d8%b4%d9%8a%d8%af-%d8%a8%d8%af%d9%88%d8%b1-%d9%82%d8%a7/",
+   "s": "واصل أحمد حسام ميدو، نجم الزمالك السابق، انتقاداته لإدارة النادي، معبرًا عن رفضه لما تردد بشأن تسريب أخبار تتعلق بصرف مكافآت استثنائية للاعبي الفريق قبل مواجهة مولودية الجزائر في د…",
+   "src": "الزمالك الرسمي",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:27:27+00:00",
+   "img": "https://el-zamalek.com/wp-content/uploads/2026/03/mido.jpg"
+  },
+  {
+   "t": "مواعيد مباريات اليوم الثلاثاء فى الجولة العاشرة بالدوري المصري",
+   "l": "https://www.youm7.com/story/2026/12/8/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D9%81%D9%89-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7645795",
+   "s": "تنطلق منافسات الجولة العاشرة من بطولة الدوري المصري الممتاز، اليوم الثلاثاء، بإقامة 4 مباريات قوية..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.059103+00:00",
+   "img": "https://img.youm7.com/xlarge/202611121038543854_300.jpg"
+  },
+  {
+   "t": "اليوم.. ذكرى 42 عامًا على أول أميرة أفريقية فى دولاب بطولات الزمالك",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B0%D9%83%D8%B1%D9%89-42-%D8%B9%D8%A7%D9%85%D9%8B%D8%A7-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D8%A9-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%81%D9%89-%D8%AF%D9%88%D9%84%D8%A7%D8%A8/7644681",
+   "s": "تحل اليوم ذكرى واحدة من أبرز المحطات التاريخية في مسيرة نادي الزمالك، ففي 8 ديسمبر عام 1984، نجح الفريق الأبيض في التتويج بلقب دوري أبطال أفريقيا للمرة الأولى في تاريخه",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058972+00:00",
+   "img": "https://img.youm7.com/xlarge/201709200851445144.jpg"
+  },
+  {
+   "t": "محمود ممدوح يتصدر ترتيب هدافي الدوري المصري قبل انطلاق الجولة العاشرة",
+   "l": "https://www.youm7.com/story/2026/12/8/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%85%D9%85%D8%AF%D9%88%D8%AD-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%87%D8%AF%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9/7645412",
+   "s": "اشتعلت المنافسة على لقب هداف الدوري المصري الممتاز موسم 2026-2027، قبل انطلاق منافسات الجولة العاشرة، بعدما واصل محمود ممدوح، مهاجم مودرن سبورت",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058801+00:00",
+   "img": "https://img.youm7.com/xlarge/20250216094404444.jpg"
+  },
+  {
+   "t": "البنك الأهلي يستضيف الجونة فى الدوري المصري",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7645781",
+   "s": "يستضيف استاد السويس مواجهة البنك الأهلي والجونة، في الخامسة مساءً، ضمن منافسات الدوري المصري الممتاز، في لقاء يسعى خلاله أصحاب الأرض لاستغلال عامل الملعب وتحقيق الفوز",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058645+00:00",
+   "img": "https://img.youm7.com/xlarge/2025120112020424.jpg"
+  },
+  {
+   "t": "القيد الشتوي 2027 فى الدوري المصري.. اعرف موعد فتح وغلق باب الانتقالات",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A-2027-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D8%B9%D8%B1%D9%81-%D9%85%D9%88%D8%B9%D8%AF-%D9%81%D8%AA%D8%AD-%D9%88%D8%BA%D9%84%D9%82/7645836",
+   "s": "تترقب أندية الدوري المصري الممتاز انطلاق فترة الانتقالات الشتوية لموسم 2026-2027، من أجل تدعيم صفوفها بصفقات جديدة خلال النصف الثاني من الموسم",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058516+00:00",
+   "img": "https://img.youm7.com/xlarge/202606010112371237_394.jpg"
+  },
+  {
+   "t": "طلائع الجيش يواجه وادي دجلة فى افتتاح مباريات الجولة العاشرة بالدوري",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%B7%D9%84%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%88%D8%A7%D8%AF%D9%8A-%D8%AF%D8%AC%D9%84%D8%A9-%D9%81%D9%89-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9/7645780",
+   "s": "يستضيف استاد جهاز الرياضة مواجهة طلائع الجيش ووادي دجلة ، في الخامسة مساء الثلاثاء، ضمن منافسات الجولة العاشرة من بطولة الدوري المصري الممتاز..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058375+00:00",
+   "img": "https://img.youm7.com/xlarge/202608240242574257_12610.jpg"
+  },
+  {
+   "t": "نبيل الكوكي يضع اللمسات الأخيرة على خطة المصري لمواجهة الزمالك",
+   "l": "https://www.youm7.com/story/2026/12/8/%D9%86%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%83%D9%8A-%D9%8A%D8%B6%D8%B9-%D8%A7%D9%84%D9%84%D9%85%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83/7645799",
+   "s": "يختتم الفريق الأول لكرة القدم بالنادي المصري ، بقيادة التونسي نبيل الكوكي، استعداداته اليوم الثلاثاء، لمواجهة الزمالك المرتقبة..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058235+00:00",
+   "img": "https://img.youm7.com/xlarge/202611230210561056_12610.jpg"
+  },
+  {
+   "t": "الشرقية إنبي ضيفاً على الاتحاد السكندري فى الدوري.. الليلة",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D9%8A%D9%81%D8%A7%D9%8B-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/7645787",
+   "s": "يستضيف استاد الإسكندرية مواجهة الاتحاد السكندري وإنبي، فى الثامنة مساء اليوم، ضمن منافسات الجولة العاشرة من بطولة الدوري المصري الممتاز..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.058105+00:00",
+   "img": "https://img.youm7.com/xlarge/202609171037283728_394.jpg"
+  },
+  {
+   "t": "الزمالك يختتم استعداداته اليوم لمواجهة المصري البورسعيدي فى الدوري",
+   "l": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%AE%D8%AA%D8%AA%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/7645894",
+   "s": "يختتم الفريق الأول لكرة القدم بنادي الزمالك استعداداته اليوم، الثلاثاء، لمواجهة المصري البورسعيدي، المقرر إقامتها غدًا الأربعاء..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:25:06.057973+00:00",
+   "img": "https://img.youm7.com/xlarge/202611061031193119_101.jpg"
+  },
+  {
+   "t": "Speed merchant Mbaye only getting started at Villa",
+   "l": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+   "s": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday…",
+   "src": "BBC Sport Africa",
+   "reg": "africa",
+   "ts": "2026-12-08T08:22:28+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7085/live/26e8fa10-f264-11f1-96a0-edd3735fea89.jpg"
+  },
+  {
+   "t": "Ligue des champions : les compositions probables d’Aston Villa et du PSG",
+   "l": "https://africatopsports.com/football/ligue-des-champions-les-compositions-probables-daston-villa-et-du-psg/",
+   "s": "À quelques heures de leur confrontation comptant pour la 6e journée de la phase de ligue de la Ligue des champions UEFA, Aston Villa et le Paris Saint-Germain se préparent à livrer…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T08:22:22+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/IMG_20261207_220455.jpg"
+  },
+  {
+   "t": "القضايا وصلت إلى 5.. فيفا يعلن إيقاف قيد جديدًا للزمالك",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/576951/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d9%8a%d8%a7-%d9%88%d8%b5%d9%84%d8%aa-%d8%a5%d9%84%d9%89-5-%d9%81%d9%8a%d9%81%d8%a7-%d9%8a%d8%b9%d9%84%d9%86-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d9%82%d9%8a%d8%af-%d8%ac%d8%af%d9%8a%d8%af-%d8%a7-%d9%84%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:22:13.042769+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/4/الزمالكس2026_12_4_23_32.webp"
+  },
+  {
+   "t": "Ouaddou Fires Back At 'Lucky Coach' Claims",
+   "l": "https://www.soccerladuma.co.za/psl/orlando-pirates/abdeslam-ouaddou-responds-to-suggestions-he-is-a-lucky-coach-ahead-of-chiefs-final",
+   "s": "Orlando Pirates coach Abdeslam Ouaddou has hit back at suggestions that he is a lucky coach, challenging an unnamed former player to step into the technical area and experience the…",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-08T08:17:04+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/531677/3/db826d52-4842-4dae-bea1-2679a101c689.jpg"
+  },
+  {
+   "t": "صباحك أوروبي.. يناير لا يرحم اليونايتد.. شكوك حول مورينيو.. وعقوبة باركولا",
+   "l": "https://www.yallakora.com/epl/3033/news/576947/%d8%b5%d8%a8%d8%a7%d8%ad%d9%83-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1-%d9%84%d8%a7-%d9%8a%d8%b1%d8%ad%d9%85-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af-%d8%b4%d9%83%d9%88%d9%83-%d8%ad%d9%88%d9%84-%d9%85%d9%88%d8%b1%d9%8a%d9%86%d9%8a%d9%88-%d9%88%d8%b9%d9%82%d9%88%d8%a8%d8%a9-%d8%a8%d8%a7%d8%b1%d9%83%d9%88%d9%84%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:16:13.042920+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/29/images-4-2026_11_29_23_14.webp"
+  },
+  {
+   "t": "مواعيد مباريات اليوم الثلاثاء.. برشلونة ومانشستر سيتي بدوري الأبطال.. وعودة الدوري المصري",
+   "l": "https://www.yallakora.com/uefa/3049/news/576948/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d8%a7%d8%a1-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a-%d8%a8%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d9%88%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:13:13.042982+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/10/15/gettyimages-2291717673-612x6122026_10_15_14_56.webp"
+  },
+  {
+   "t": "Ligue des champions UEFA : le PSG retrouve Aston Villa, les deux champions d’Europe face à face",
+   "l": "https://africatopsports.com/football/ligue-des-champions-uefa-le-psg-retrouve-aston-villa-les-deux-champions-deurope-face-a-face/",
+   "s": "Le Paris Saint-Germain se déplace à Birmingham ce mardi 8 décembre 2026 pour affronter Aston Villa, à l’occasion de la 6e journée de la phase de ligue de la Ligue des champions UEF…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-08T08:12:59+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/IMG-20261207-WA0046-1.jpg"
+  },
+  {
+   "t": "Arsenal midfielder Rice commits to new long-term contract",
+   "l": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+   "s": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T08:11:06+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
+  },
+  {
+   "t": "قناة الأهلي تهاجم أقطاي بسبب احتفاله بهدفه في أسكو دي كارا",
+   "l": "https://www.yallakora.com/african-confederation-cup/3051/news/576946/%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%aa%d9%87%d8%a7%d8%ac%d9%85-%d8%a3%d9%82%d8%b7%d8%a7%d9%8a-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84%d9%87-%d8%a8%d9%87%d8%af%d9%81%d9%87-%d9%81%d9%8a-%d8%a3%d8%b3%d9%83%d9%88-%d8%af%d9%8a-%d9%83%d8%a7%d8%b1%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:10:13.043042+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/7/1-2026-12-07t160218-5982026_12_7_16_2.webp"
+  },
+  {
+   "t": "Crucial update on Foster's future in the United States",
+   "l": "https://www.kickoff.com/psl/sa-players-abroad/bafana-bafana-striker-lyle-foster-receives-fresh-update-on-houston-dynamo-future",
+   "s": "Bafana Bafana striker Lyle Foster has received an interesting indication of his future at Major League Soccer side Houston Dynamo, following the club's latest squad announcement ah…",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-08T08:08:44+00:00",
+   "img": "https://cdn.kickoff.com/News/531678/3/8bedb572-86ca-45d0-b203-8df919575ab9.jpg"
+  },
+  {
+   "t": "Can Man City appeal an unsuccessful appeal verdict? Club’s case labelled ‘nigh on impossible’",
+   "l": "https://talksport.com/football/4753119/man-city-ffp-appeal-hearing-guilty-verdict/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-08T08:07:31+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/general-view-city-manchester-stadium-1128220456.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "'Fury's biggest fight was overcoming his demons' - Warren",
+   "l": "https://www.bbc.co.uk/sport/boxing/articles/c51k9vvdj98mo?at_medium=RSS&at_campaign=rss",
+   "s": "In his BBC Sport column, promoter Frank Warren reflects on his journey with Tyson Fury - from his 2018 comeback to his long-awaited fight with Anthony Joshua.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-08T08:04:51+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c942/live/afacd150-e729-11f1-914b-6d226d813a52.jpg"
+  },
+  {
+   "t": "البنك الأهلي يبحث عن استعادة الانتصارات أمام الجونة في الدوري",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=08122026&id=3fbde062-4c9b-4b86-bbef-87513bccdad8",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:04:13.320948+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/Screenshot 2026-11-12 175243.jpg"
+  },
+  {
+   "t": "برشلونة ومانشستر سيتي والدوري المصري.. أبرز مباريات اليوم والقنوات الناقلة",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=08122026&id=1e38c532-d257-4b2b-8fd4-cab5f74b66e6",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-08T08:01:13.320974+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/barcelona-fc-2027.jpg"
+  },
+  {
+   "t": "‘Defending our city’: Marseille fans in focus amid horrendous violence and anti-racism march",
+   "l": "https://www.theguardian.com/football/2026/dec/08/marseille-ultras-anti-racism-violence-levski-sofia",
+   "s": "Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s dramatic late w…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-08T08:00:55+00:00",
+   "img": "https://i.guim.co.uk/img/media/63b7c3babe52899a679a887b758b161608c3305f/95_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=50f6f864146d2721ef0b1ec0a5680d41"
+  },
+  {
+   "t": "The 100 best female footballers in the world 2026 – Nos 100-71",
+   "l": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+   "s": "Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 Subscri…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-08T08:00:54+00:00",
+   "img": "https://i.guim.co.uk/img/media/096fb01a1ebc71cc36602a29616ecc877e817d36/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=b400970a22951021e52d0f98b9d93f3e"
+  },
+  {
+   "t": "A damning body of evidence, a ruling without precedent, yet City fight to the death | David Conn",
+   "l": "https://www.theguardian.com/football/2026/dec/08/defiant-manchester-city-defence-financial-charges-crown-prince-abu-dhabi",
+   "s": "Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that process, it…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-08T08:00:54+00:00",
+   "img": "https://i.guim.co.uk/img/media/a0999a27c9e6255e4b49f4d729e2af6fc9eea71b/446_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c76834990e6f4ef1469cf5f6ace0130b"
+  },
+  {
    "t": "Merson: Arsenal attack isn't scary - even Man Utd's is more ruthless!",
    "l": "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
    "s": "In his latest Sky Sports column, Paul Merson has his say on Arsenal's misfiring attack after five consecutive draws across all competitions.",
@@ -12,6 +633,15 @@
   },
   {
    "t": "Champions League Matchday 5 betting odds and preview: Arsenal and Man City face El Clasico duo",
+   "l": "https://talksport.com/betting/4752433/champions-league-preview-betting-offer-bet365/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-08T08:00:00+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/10/DD-12-10-bet365-account-offer_COMP.jpg?strip=all&amp;quality=100&amp;w=1500&amp;h=1000&amp;crop=1"
+  },
+  {
+   "t": "Champions League Matchday 6 betting odds and preview: Arsenal and Man City face El Clasico duo",
    "l": "https://talksport.com/betting/4752433/champions-league-preview-betting-offer-bet365/",
    "s": "",
    "src": "talkSPORT",
