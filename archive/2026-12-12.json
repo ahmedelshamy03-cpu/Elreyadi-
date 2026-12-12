@@ -2,6 +2,825 @@
  "date": "2026-12-12",
  "items": [
   {
+   "t": "7 أخبار رياضية لا تفوتك اليوم",
+   "l": "https://www.youm7.com/story/2026/12/12/7-%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D9%81%D9%88%D8%AA%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85/7652184",
+   "s": "شهد اليوم السبت، 12 - 12 - 2026، العديد من الأحداث الرياضية المهمة وأبرزها، الأهلي يغلق أبواب الرحيل فى وجه أشرف داري خلال انتقالات يناير...",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.094509+00:00",
+   "img": "https://img.youm7.com/xlarge/202611230637543754_341.jpg"
+  },
+  {
+   "t": "حكاية سامى قمصان مع الأهلي.. من المدرب المؤقت إلى الرجل الأول",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%B3%D8%A7%D9%85%D9%89-%D9%82%D9%85%D8%B5%D8%A7%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%AC%D9%84/7652124",
+   "s": "انتقل سامي قمصان إلى مرحلة جديدة في علاقته بالأهلي، بعدما قررت الإدارة منحه الثقة للاستمرار مديراً فنياً للفريق الأول حتى نهاية الموسم الحالي، ليحصل على فرصة مختلفة لإثبات قدراته ا…",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.094391+00:00",
+   "img": "https://img.youm7.com/xlarge/20261202120845845_394.jpg"
+  },
+  {
+   "t": "الإسماعيلي يتلقى ضربة جديدة أمام الكهرباء.. 3 مؤشرات تكشف أزمة الدراويش",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-3-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%AA%D9%83%D8%B4%D9%81-%D8%A3%D8%B2%D9%85%D8%A9/7652112",
+   "s": "كشفت نتيجة مواجهة الإسماعيلي وكهرباء الإسماعيلية عن اتساع الفجوة بين طموحات الدراويش وواقعهم في دوري المحترفين، بعدما انتهت المباراة بخسارة أصحاب الأرض بهدفين مقابل هدف",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.094242+00:00",
+   "img": "https://img.youm7.com/xlarge/202610090546114611_300.jpg"
+  },
+  {
+   "t": "وزير الرياضة يطمئن على الخطيب ويتمني له الشفاء قبل رحلته العلاجية بألمانيا",
+   "l": "https://www.youm7.com/story/2026/12/12/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%8A%D8%B7%D9%85%D8%A6%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8-%D9%88%D9%8A%D8%AA%D9%85%D9%86%D9%8A-%D9%84%D9%87-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1-%D9%82%D8%A8%D9%84-%D8%B1%D8%AD%D9%84%D8%AA%D9%87/7652764",
+   "s": "أجرى جوهر نبيل ، وزير الشباب والرياضة، اتصالا هاتفيا مع محمود الخطيب رئيس مجلس إدارة النادي الأهلي؛ للاطمئنان على حالته الصحية قبيل سفره صباح غدٍ الأحد إلى ألمانيا..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.094075+00:00",
+   "img": "https://img.youm7.com/xlarge/202611261140264026_396.jpg"
+  },
+  {
+   "t": "كواليس جلسة معتمد جمال مع شباب الزمالك.. رسالة مهمة بشأن المشاركة",
+   "l": "https://www.youm7.com/story/2026/12/12/%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%B9%D8%AA%D9%85%D8%AF-%D8%AC%D9%85%D8%A7%D9%84-%D9%85%D8%B9-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D9%87%D9%85%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86/7652221",
+   "s": "حرص معتمد جمال، المدير الفني لفريق الزمالك، على عقد جلسة مع اللاعبين الشباب بالفريق، تحدث خلالها عن فرص مشاركتهم في المباريات المقبلة",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093929+00:00",
+   "img": "https://img.youm7.com/xlarge/202609051213131313_12610.jpg"
+  },
+  {
+   "t": "9 ميداليات و 6 ألقاب.. منتخبات الكرة الطائرة تكتب حصادًا ذهبيًا فى 2026",
+   "l": "https://www.youm7.com/story/2026/12/12/9-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%88-6-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D9%85%D9%86%D8%AA%D8%AE%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%AA%D9%83%D8%AA%D8%A8-%D8%AD%D8%B5%D8%A7%D8%AF%D9%8B%D8%A7/7652405",
+   "s": "لم يكن عام 2026 عامًا عاديًا في مسيرة الكرة الطائرة المصرية، بعدما نجحت المنتخبات الوطنية بمختلف مراحلها السنية، في تقديم موسم حافل بالإنجازات",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093792+00:00",
+   "img": "https://img.youm7.com/xlarge/20261212120034034_395.jpg"
+  },
+  {
+   "t": "3 ملفات شائكة تنتظر الحسم فى الأهلي بعد استمرار سامى قمصان",
+   "l": "https://www.youm7.com/story/2026/12/12/3-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%B4%D8%A7%D8%A6%D9%83%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%A7%D9%84%D8%AD%D8%B3%D9%85-%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B3%D8%A7%D9%85%D9%89/7652119",
+   "s": "فرض قرار استمرار سامي قمصان على رأس القيادة الفنية للأهلي حتى نهاية الموسم حالة من الوضوح بشأن مستقبل الجهاز الفني خلال الفترة الحالية...",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093652+00:00",
+   "img": "https://img.youm7.com/xlarge/20261202120845845_394.jpg"
+  },
+  {
+   "t": "منع جماهير الزمالك من حضور مباراة وغرامة 150 ألف جنيه بعد أحداث لقاء المصرى",
+   "l": "https://www.youm7.com/story/2026/12/12/%D9%85%D9%86%D8%B9-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%85%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%88%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-150-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87/7652799",
+   "s": "أعلنت رابطة الأندية المصرية المحترفة توقيع عقوبات على خلفية الأحداث التي شهدتها المباريات الأخيرة، حيث تقرر منع المتواجدين من جماهير نادي الزمالك من حضور مباراة واحدة",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093513+00:00",
+   "img": "https://img.youm7.com/xlarge/2026091209020626_358.jpg"
+  },
+  {
+   "t": "إيقاف مدافع المحلة 3 مباريات ومنع الجمهور من حضور مباراة..وتغريم الأهلى 100 ألف",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D9%85%D8%AF%D8%A7%D9%81%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-3-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%85%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/7652796",
+   "s": "أعلنت رابطة الأندية المصرية المحترفة عقوبات الأسبوع العاشر من عمر الدورى المصرى الممتاز بعد مراجعة تقارير الحكام والمراقبين...",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093359+00:00",
+   "img": "https://img.youm7.com/xlarge/20261210093408348_420.jpg"
+  },
+  {
+   "t": "تعرف على عقوبات رابطة الأندية بالجولة الـ10 للدورى الممتاز",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8010-%D9%84%D9%84%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2/7652807",
+   "s": "أصدرت رابطة الأندية المصرية المحترفة عقوبات الجولة العاشرة من المرحلة الأولى لبطولة الدوري المصري الممتاز، وذلك طبقًا للائحة المسابقات ولائحة المخالفات والعقوبات ونظام ضبط الجودة ل…",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093207+00:00",
+   "img": "https://img.youm7.com/xlarge/202611261141394139_300.jpg"
+  },
+  {
+   "t": "مسار فى الصدارة.. ترتيب دورى المحترفين بعد نهاية الجولة الـ16",
+   "l": "https://www.youm7.com/story/2026/12/12/%D9%85%D8%B3%D8%A7%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8016/7652530",
+   "s": "انتهت مباريات الجولة السادسة عشر من دورى المحترفين والتي أسفرت عن فوز حرس الحدود على الترسانة بهدف مقابل للاشئ ، وبروكسى على ميجا سبورت بثلاثة أهداف لهدف",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.093035+00:00",
+   "img": "https://img.youm7.com/xlarge/202608210920592059_300.jpg"
+  },
+  {
+   "t": "الزمالك يحدد موعد صرف جزء من مستحقات اللاعبين المتأخرة",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D8%B5%D8%B1%D9%81-%D8%AC%D8%B2%D8%A1-%D9%85%D9%86-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A9/7652222",
+   "s": "حدد مسؤولو نادي الزمالك نهاية شهر ديسمبر الجاري موعدًا لصرف جزء من المستحقات المالية المتأخرة للاعبي الفريق الأول لكرة القدم...",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.092889+00:00",
+   "img": "https://img.youm7.com/xlarge/20261204110417417_400.jpg"
+  },
+  {
+   "t": "شوقى غريب يفتتح دبلومة الرخصة A12 بمشاركة 25 مدرباً",
+   "l": "https://www.youm7.com/story/2026/12/12/%D8%B4%D9%88%D9%82%D9%89-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9-A12-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-25-%D9%85%D8%AF%D8%B1%D8%A8%D8%A7%D9%8B/7652810",
+   "s": "افتتح شوقي غريب، المدير الفني للاتحاد المصري لكرة القدم، والدكتور جمال محمد علي، مدير إدارة المدربين بالاتحاد، اليوم السبت، فعاليات دبلومة التدريب الأفريقية للحصول على الرخصة A12.…",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:52:24.092728+00:00",
+   "img": "https://img.youm7.com/xlarge/202608040330193019_390.jpg"
+  },
+  {
+   "t": "Serie A | Cagliari 0-0 Venezia: Heroic Stankovic saves earn precious point",
+   "l": "https://football-italia.net/serie-a-cagliari-0-0-venezia-heroic-stankovic/",
+   "s": "Filip Stankovic single-handedly earned Venezia a precious point away to Cagliari with three massive saves...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-12T15:49:13+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Filip-Stankovic-save.jpg"
+  },
+  {
+   "t": "بحضور آل الشيخ.. جوشوا يهزم فيوري",
+   "l": "https://arriyadiyah.com/906951",
+   "s": "بحضور المستشار تركي آل الشيخ، رئيس مجلس إدارة الهيئة العامة للترفيه «GEA» ورئيس الاتحاد السعودي للملاكمة، تُوِّج الملاكم البريطاني أنتوني جوشوا بلقب الرابطة العالمية للملاكمة «WBA»…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:49:01+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/7a/6e/800_2ec0143c66.png"
+  },
+  {
+   "t": "تجريبيّا.. أخضر اليد يتغلب على قطر",
+   "l": "https://arriyadiyah.com/906950",
+   "s": "فاز المنتخب السعودي الأول لكرة اليد، السبت، على نظيره القطري بنتيجة «25ـ23»، في المواجهة التجريبية التي جمعتهما في صالة نادي القادسية بالخبر، ضمن المعسكر الإعدادي الداخلي الذي ينظم…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:46:56+00:00",
+   "img": ""
+  },
+  {
+   "t": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+   "l": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
+   "s": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-12T15:45:29+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ea/live/12c0ac00-f641-11f1-a177-cdd300155b36.jpg"
+  },
+  {
+   "t": "ليفانتي يهدر تقدمه بثلاثية ويتعادل 3-3 مع ألافيس في الدوري الإسباني",
+   "l": "https://www.ahly.online/96905",
+   "s": "ليفانتي يهدر تقدمه بثلاثية ويتعادل 3-3 مع ألافيس في الدوري الإسباني تعادل ليفانتي مع ضيفه ألافيس 3-3 في الجولة السادسة عشرة من الدوري الإسباني يوم السبت. وكان ليفانتي متقدما بثلاثي…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:45:00+00:00",
+   "img": "http://media.ahly.online/img/26/12/12/96905_L.webp"
+  },
+  {
+   "t": "Ipswich fans boo as they equal unwanted Premier League record with horror start",
+   "l": "https://talksport.com/football/4764537/ipswich-fans-boo-unwanted-history-newcastle/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-12T15:42:05+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/crop-4764565.jpg?strip=all&amp;quality=100&amp;w=1438&amp;h=958&amp;crop=1"
+  },
+  {
+   "t": "ميدو: تركي آل الشيخ الوحيد القادر على إنقاذ الإسماعيلي.. لكن تحقيق الحلم مستحيل",
+   "l": "https://www.filgoal.com/articles/543957/%D9%85%D9%8A%D8%AF%D9%88-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A2%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1-%D8%B9%D9%84%D9%89-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A-%D9%84%D9%83%D9%86-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A7%D9%84%D8%AD%D9%84%D9%85-%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:41:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/311994_0.jpg"
+  },
+  {
+   "t": "موسيماني يكشف ليلا كورة.. حقيقة اتفاقه مع الخطيب لمساعدة الناشئين بالأهلي",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/577571/%d9%85%d9%88%d8%b3%d9%8a%d9%85%d8%a7%d9%86%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d9%84%d9%8a%d9%84%d8%a7-%d9%83%d9%88%d8%b1%d8%a9-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%87-%d9%85%d8%b9-%d8%a7%d9%84%d8%ae%d8%b7%d9%8a%d8%a8-%d9%84%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b4%d8%a6%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:40:31.154700+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/7442026_12_12_15_8.webp"
+  },
+  {
+   "t": "رازوفيتش: عانينا من الإرهاق ونحتاج انتصارين",
+   "l": "https://arriyadiyah.com/906949",
+   "s": "كشف الصربي فوك رازوفيتش، مدرب فريق التعاون الأول لكرة القدم، عن تأثر لاعبيه بالإرهاق بعد خوض مباراة في الدوحة قبل يومين، مشيرًا إلى أنَّ مواجهة نيوم، التي انتهت بالتعادل السلبي 0ـ0…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:39:11+00:00",
+   "img": ""
+  },
+  {
+   "t": "الدولي سلمان فلاحي حكما للمباراة النهائية في كأس قطر 2026 بين السد والريان",
+   "l": "https://staddoha.com/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d8%b3%d9%84%d9%85%d8%a7%d9%86-%d9%81%d9%84%d8%a7%d8%ad%d9%8a-%d8%ad%d9%83%d9%85%d8%a7-%d9%84%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d9%86%d9%87/",
+   "s": "أعلنت إدارة التحكيم بالاتحاد القطري لكرة القدم عن تعيين الطاقم التحكيمي المكلف بإدارة المباراة النهائية لبطولة كأس قطر 2026، التي تقام يوم الاثنين المقبل على استاد خليفة الدولي، في…",
+   "src": "استاد الدوحة",
+   "reg": "arab",
+   "ts": "2026-12-12T15:38:50+00:00",
+   "img": ""
+  },
+  {
+   "t": "بعد 3 أعوام.. الاتفاق يهزم الحزم",
+   "l": "https://arriyadiyah.com/906953",
+   "s": "حقق فريق الاتفاق الأول لكرة القدم انتصاره الأول على الحزم منذ ثلاثة أعوامٍ بتفوقه عليه 2ـ1 في المواجهة التي احتضنها ملعب الأمير محمد بن فهد في الدمام، السبت، ضمن الجولة الـ 15 من د…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:34:30+00:00",
+   "img": ""
+  },
+  {
+   "t": "Ospreys edge out Harlequins to boost knockout hopes",
+   "l": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo?at_medium=RSS&at_campaign=rss",
+   "s": "Ospreys edge Harlequins in a gritty Anglo-Welsh encounter to boost their Challenge Cup knockout hopes.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-12T15:34:19+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/feaa/live/fd8e73e0-f63f-11f1-bbc1-63997c6f5d9c.jpg"
+  },
+  {
+   "t": "Zirkzee eager for Serie A return and report Man Utd set €30m asking price",
+   "l": "https://football-italia.net/zirkzee-eager-for-serie-a-return-man-utd-30m/",
+   "s": "There are reports that Joshua Zirkzee has decided to leave Manchester United in January and...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-12T15:33:12+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2025/12/manchester-united-v-west-ham-uni-1.jpg"
+  },
+  {
+   "t": "شاهد، محمد صلاح يتوجه لإسطنبول مع طرابزون استعدادا لمواجهة فنربخشة بالدوري التركي",
+   "l": "https://www.vetogate.com/5789777",
+   "s": "توجه محمد صلاح لاعب طرابزون سبور، مع فريقه إلى إسطنبول استعدادا لمواجهة فنربخشة في الدوري التركي...",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:32:08+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/600/6/800x450o/783.webp"
+  },
+  {
+   "t": "Chelsea lead at Man City as Colwill makes pressure count LIVE!",
+   "l": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T15:30:00+00:00",
+   "img": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-chelsea_7431485.jpg?20261212174240"
+  },
+  {
+   "t": "Fernandez starts for Man City vs Chelsea LIVE!",
+   "l": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T15:30:00+00:00",
+   "img": "https://e0.365dm.com/26/09/1920x1080/skysports-enzo-fernandez-man-city_7341920.jpg?20260905151558"
+  },
+  {
+   "t": "Man City vs Chelsea build-up LIVE on Sky!",
+   "l": "https://www.skysports.com/football/manchester-city-vs-chelsea/live/559592",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T15:30:00+00:00",
+   "img": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7426818.jpg?20261207090220"
+  },
+  {
+   "t": "بارتي يقلص هجوم الشباب أمام النصر",
+   "l": "https://arriyadiyah.com/906948",
+   "s": "قلّص الألماني توماس ليتش، مدرب فريق الشباب الأول لكرة القدم، خطه الأمامي، معيدًا الغاني توماس بارتي، لاعب الوسط، إلى التشكيل الأساسي في مواجهة النصر، السبت، ضمن الجولة الـ 15 من دو…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:29:42+00:00",
+   "img": ""
+  },
+  {
+   "t": "Chelsea's five-star statement win against London City",
+   "l": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
+   "s": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-12T15:28:40+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/770d/live/34c2cbf0-f63f-11f1-8195-9b194497d3ab.jpg"
+  },
+  {
+   "t": "«روح الفانلة الحمراء.. لا نفقدها أبدا».. رسالة خاصة من الأهلي بعد موقعة المحلة",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=691fb999-9cce-416f-9be2-bc1fa0851514",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:28:31.460397+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/بنم.jpg"
+  },
+  {
+   "t": "رغم الإصابة، محمد صلاح يتصدر قائمة طرابزون أمام فنربخشة بالدوري التركي",
+   "l": "https://www.vetogate.com/5789760",
+   "s": "أعلن نادي طرابزون سبور قائمته الرسمية لمواجهة فنربخشة في الدوري التركي، والتي شهدت تواجد النجم المصري محمد صلاح، رغم الشكوك الكبيرة التي أحاطت بجاهزيته للمباراة.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:27:18+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/603/2/800x450o/557.webp"
+  },
+  {
+   "t": "الأهلي يخسر أمام إنبي في بطولة الجمهورية للناشئين",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=f5177351-b0a7-4061-a689-f26c69347e0b",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:25:31.460425+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/ahly-enppi-2009teams-.jpg"
+  },
+  {
+   "t": "بمشاركة 25 مدربا.. اتحاد الكرة يفتتح دبلومة الرخصة A12",
+   "l": "https://www.filgoal.com/articles/543956/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-25-%D9%85%D8%AF%D8%B1%D8%A8%D8%A7-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9-A12",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:24:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385895_0.jpg"
+  },
+  {
+   "t": "Cameron Menzies apologises to crowd midway through defeat to Ally Pally debutant",
+   "l": "https://talksport.com/darts/4764520/cameron-menzies-jack-drayton-world-darts-championship/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-12T15:23:50+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/11/crop-4452758.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "PDC World Championship 2027 radio commentary: How to listen to darts on talkSPORT",
+   "l": "https://talksport.com/darts/4743653/pdc-world-championship-2027-radio-commentary-listen-darts-talksport/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-12T15:23:48+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2025/12/sid-waddell-trophy-pdc-world-961295515.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "مصرع شاب وإصابة آخر في حادث انقلاب دراجة نارية على الطريق بالتجمع",
+   "l": "https://www.vetogate.com/5789784",
+   "s": "لقي شاب مصرعـه وأصيب آخر إثر انقلاب دراجة نارية بشارع التسعين بمنطقة التجمع الأول، وتم نقل الجثة والمصاب إلى المستشفى والمشرحة وتحرَّر المحضر اللازم.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:17:12+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/565/6/800x450o/955.webp"
+  },
+  {
+   "t": "قبل سفره إلى ألمانيا.. وزير الرياضة يطمئن على الحالة الصحية للخطيب 04:14 م",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/577583/%d9%82%d8%a8%d9%84-%d8%b3%d9%81%d8%b1%d9%87-%d8%a5%d9%84%d9%89-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d9%8a%d8%b7%d9%85%d8%a6%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a%d8%a9-%d9%84%d9%84%d8%ae%d8%b7%d9%8a%d8%a8",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:16:31.155167+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/جوهر-نبيل-والخطيب2026_12_12_16_12.webp"
+  },
+  {
+   "t": "النصر.. عودة عواد وراكان وأنجيلو إلى التشكيل",
+   "l": "https://arriyadiyah.com/906946",
+   "s": "أعاد الأسترالي آنج بوستيكوجلو، مدرب فريق النصر الأول لكرة القدم، الاعتماد على التشكيل ذاته الذي اختاره أمام القادسية في المباراة الماضية ضمن دوري روشن السعودي، وزجَّ به مجددًا في م…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:15:03+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/5a/d8/800_6069cf1fd8.png"
+  },
+  {
+   "t": "الاتحاد التونسي يعلن.. تأجيل مباراة السوبر بين الترجي والأفريقي لأجل غير مسمى 04:09 م",
+   "l": "https://www.yallakora.com/friendly-matches-club/2541/news/577581/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a-%d9%8a%d8%b9%d9%84%d9%86-%d8%aa%d8%a3%d8%ac%d9%8a%d9%84-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%a8%d8%b1-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%8a-%d9%88%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%84%d8%a3%d8%ac%d9%84-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b3%d9%85%d9%89",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:13:31.155224+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/3/14/الترجي-easy-resize-com2026_3_14_16_39.webp"
+  },
+  {
+   "t": "الدوري السعودي: التعادل السلبي يحسم مواجهة نيوم والتعاون",
+   "l": "https://aawsat.com/node/5351948",
+   "s": "اقتنص فريق التعاون المتعثر في الدوري السعودي للمحترفين لكرة القدم، نقطة صعبة، من مضيفه نيوم، بالتعادل صفر / صفر، اليوم السبت، لحساب الجولة الخامسة عشرة.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-12T15:12:32+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1910599.jpeg.webp?VersionId=Z680Bg7ab1W3TgA4kLtFjdnM5iMSGYpx"
+  },
+  {
+   "t": "'We're going all out': Morena sends strong message ahead of Palmeiras clash",
+   "l": "https://www.kickoff.com/psl/mamelodi-sundowns/thapelo-morena-reveals-sundowns-mood-ahead-of-palmeiras-clash",
+   "s": "Thapelo Morena discusses Sundowns' fighting spirit, CAF heartbreak, Percy Tau's return and their motivation ahead of the FIFA Challenger Cup against Palmeiras",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-12T15:11:21+00:00",
+   "img": "https://cdn.kickoff.com/News/531967/3/a0d8252a-502b-42f3-8868-6d647425dbd0.jpg"
+  },
+  {
+   "t": "بث مباشر لمباراة مانشستر سيتي ضد تشيلسي في الدوري الإنكليزي",
+   "l": "https://www.annahar.com/sports/374826/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D8%B6%D8%AF-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A",
+   "s": "بإمكان مانشستر سيتي، زيادة الضغط، ولو ليوم واحد، على أرسنال، إذا فاز على تشيلسي في قمة مباريات المرحلة الخامسة عشرة من الدوري الإنكليزي لكرة القدم.ويحتل مانشستر سيتي المركز الثاني…",
+   "src": "النهار اللبنانية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:11:00+00:00",
+   "img": "https://www.annahar.com/Assets/ContentPhotos/Photos/AFP__20261202__D9BD9LF__v1__MidRes__FblEngPrManCityLeeds_162057.webp?width=1416&height=805&mode=crop&scale=both"
+  },
+  {
+   "t": "مشاركة مضمونة وفلسفة مشتركة.. 6 عوامل تجعل من أياكس وجهة مثالية لحمزة عبد الكريم 01:25 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/577560/%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d9%85%d8%b6%d9%85%d9%88%d9%86%d8%a9-%d9%88%d9%81%d9%84%d8%b3%d9%81%d8%a9-%d9%85%d8%b4%d8%aa%d8%b1%d9%83%d8%a9-6-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%aa%d8%ac%d8%b9%d9%84-%d9%85%d9%86-%d8%a3%d9%8a%d8%a7%d9%83%d8%b3-%d9%88%d8%ac%d9%87%d8%a9-%d9%85%d8%ab%d8%a7%d9%84%d9%8a%d8%a9-%d9%84%d8%ad%d9%85%d8%b2%d8%a9-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:10:31.155279+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/image-2026-12-12t131414-1782026_12_12_13_13.webp"
+  },
+  {
+   "t": "Where to watch 2026/27 PDC World Championship as Littler eyes history",
+   "l": "https://talksport.com/darts/4726211/where-to-watch-pdc-world-championship/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-12T15:10:25+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/01/luke-littler-england-lifts-sid-1049212431.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "نجم الهلال السعودي على أعتاب العودة من الإصابة 04:07 م",
+   "l": "https://www.yallakora.com/ksa-league/3040/news/577579/%d9%86%d8%ac%d9%85-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%b9%d9%84%d9%89-%d8%a3%d8%b9%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d9%88%d8%af%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:07:31.155329+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/8/14/gettyimages-2274588645-612x6122026_8_14_23_8.webp"
+  },
+  {
+   "t": "Madara beats Meetmebythesea in December Gold Cup",
+   "l": "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o?at_medium=RSS&at_campaign=rss",
+   "s": "Dan Skelton-trained Madara wins the December Gold Cup, denying favourite Meetmebythesea the chance to complete a rare double at Cheltenham.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-12T15:05:02+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb81/live/b4c392f0-f63d-11f1-bbc1-63997c6f5d9c.jpg"
+  },
+  {
+   "t": "بث مباشر لمباراة النصر ضد الشباب في دوري روشن السعودي",
+   "l": "https://www.annahar.com/sports/374829/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+   "s": "يستضيف النصر على ملعبه الأول بارك نظيره الشباب، في ختام منافسات المرحلة الخامسة عشرة من دوري روشن السعودي لكرة القدم.ويحتل النصر المركز الثاني في جدول ترتيب دوري روشن برصيد 34 نقطة…",
+   "src": "النهار اللبنانية",
+   "reg": "arab",
+   "ts": "2026-12-12T15:05:00+00:00",
+   "img": "https://www.annahar.com/Assets/ContentPhotos/Photos/HYdQib2XgAAgPWq_163740.webp?width=1416&height=805&mode=crop&scale=both"
+  },
+  {
+   "t": "إنذاران دون طرد.. خطأ تحكيمي غير متوقع في فرنسا 04:02 م",
+   "l": "https://www.yallakora.com/ligue1/3037/news/577578/%d8%a5%d9%86%d8%b0%d8%a7%d8%b1%d8%a7%d9%86-%d8%af%d9%88%d9%86-%d8%b7%d8%b1%d8%af-%d8%ae%d8%b7%d8%a3-%d8%aa%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9-%d9%81%d9%8a-%d9%81%d8%b1%d9%86%d8%b3%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T15:04:31.155377+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/0-7-2026_12_12_15_57.webp"
+  },
+  {
+   "t": "Chelsea thrash London City to go five points clear at top of WSL",
+   "l": "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834",
+   "s": "Unbeaten Chelsea thrashed London City Lionesses 5-1 in a dominant display at Stamford Bridge to move five points clear at the top of the WSL.",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T15:00:00+00:00",
+   "img": "https://e1.365dm.com/26/12/1920x1080/skysports-wieke-kaptein-chelsea_7431132.jpg?20261212131149"
+  },
+  {
+   "t": "Report De Winter targeted by Liverpool and Tottenham Hotspur with €40m price tag",
+   "l": "https://football-italia.net/report-de-winter-targeted-liverpool-tottenham/",
+   "s": "Belgian reports claim Milan defender Koni De Winter is being targeted by Liverpool and Tottenham...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-12T14:58:37+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/De-Winter-Sunderland.jpg"
+  },
+  {
+   "t": "أم صلال يفوز على الخريطيات بهدف واحد مقابل لاشيء ويعتلي مؤقتاً صدارة دوري جيتور",
+   "l": "https://staddoha.com/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%a3%d9%85-%d8%b5%d9%84%d8%a7%d9%84-%d9%8a%d9%81%d9%88%d8%b2-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ae%d8%b1%d9%8a%d8%b7%d9%8a%d8%a7%d8%aa-%d8%a8%d9%87%d8%af%d9%81-%d9%88%d8%a7%d8%ad%d8%af-%d9%85%d9%82/",
+   "s": "ارتقى فريق أم صلال مؤقتاً لصدارة دوري جيتور لكرة القدم وذلك عقب فوزه على الخريطيات بهدف ثمين مقابل لاشيء في المباراة التي جرت بينهما مساء اليوم على استاد سحيم بن … The post أم صلال…",
+   "src": "استاد الدوحة",
+   "reg": "arab",
+   "ts": "2026-12-12T14:57:56+00:00",
+   "img": ""
+  },
+  {
+   "t": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+   "l": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
+   "s": "Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed London Cit…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-12T14:55:38+00:00",
+   "img": "https://i.guim.co.uk/img/media/8f309ac1a680c513a4ae8f101482256be418e3db/655_169_4145_3317/master/4145.jpg?width=140&quality=85&auto=format&fit=max&s=b5ebe208ddb16976f8def364ddcd2cad"
+  },
+  {
+   "t": "Championship roundup: Middlesbrough go top; Galbraith strikes as Stoke beat West Brom",
+   "l": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
+   "s": "Boro win 3-1 at Preston; Stoke 1-0 West Brom QPR hit late winner in 3-2 victory over Watford Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale,…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-12T14:52:02+00:00",
+   "img": "https://i.guim.co.uk/img/media/1c28c631a013288ee6adfc150e74cf584a3125c6/345_0_4496_3597/master/4496.jpg?width=140&quality=85&auto=format&fit=max&s=c729676c40c46cf65ff5169fa47a4e10"
+  },
+  {
+   "t": "مصدر من كاف لـ في الجول: لا تغيير في نظام تصفيات كأس العالم 2030 لقارة إفريقيا",
+   "l": "https://www.filgoal.com/articles/543955/%D9%85%D8%B5%D8%AF%D8%B1-%D9%85%D9%86-%D9%83%D8%A7%D9%81-%D9%84%D9%80-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%84%D8%A7-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D9%81%D9%8A-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%B5%D9%81%D9%8A%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030-%D9%84%D9%82%D8%A7%D8%B1%D8%A9-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:52:00+00:00",
+   "img": "/assets/imgs/types/3.png"
+  },
+  {
+   "t": "Pays Bas : Bentoumi double passeur et homme du match ! (vidéo)",
+   "l": "https://www.dzfoot.com/verts-deurope/pays-bas-bentoumi-double-passeur-et-homme-du-match-video-303442.html",
+   "s": "Mokhtar Bentoumi est en pleine forme avec Roda JC depuis qu'il a pris une place de titulaire ! The post Pays Bas : Bentoumi double passeur et homme du match ! (vidéo) appeared firs…",
+   "src": "DZfoot",
+   "reg": "africa",
+   "ts": "2026-12-12T14:51:36+00:00",
+   "img": "https://www.dzfoot.com/wp-content/uploads/2026/12/photo_bentoumi_121126.png"
+  },
+  {
+   "t": "الأهلي يوجه رسالة لأشرف بنشرقي بعد دفاعه عن الجماهير",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/577594/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%8a%d9%88%d8%ac%d9%87-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%84%d8%a3%d8%b4%d8%b1%d9%81-%d8%a8%d9%86%d8%b4%d8%b1%d9%82%d9%8a-%d8%a8%d8%b9%d8%af-%d8%af%d9%81%d8%a7%d8%b9%d9%87-%d8%b9%d9%86-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:50:39.037952+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/10/new-project-10-2026_12_10_23_31.webp"
+  },
+  {
+   "t": "Anthony Joshua and Eddie Hearn have contrasting views on Tyson Fury rematch",
+   "l": "https://talksport.com/boxing/4764491/anthony-joshua-eddie-hearn-clash-tyson-fury-rematch/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-12T14:49:31+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/crop-4764514.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "زيادة في عدد المقاعد .. فيفا يعتمد قوائم الحكام الدوليين المصريين لعام 2027",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/577575/%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d9%81%d9%8a-%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%b9%d8%af-%d9%81%d9%8a%d9%81%d8%a7-%d9%8a%d8%b9%d8%aa%d9%85%d8%af-%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%ad%d9%83%d8%a7%d9%85-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d9%8a%d9%86-%d9%84%d8%b9%d8%a7%d9%85-2027-",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:47:39.038006+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/images2026_12_12_15_47.webp"
+  },
+  {
+   "t": "بعد حادث السير.. إنتر يعاقب بيسيك",
+   "l": "https://arriyadiyah.com/906945",
+   "s": "عاقب نادي إنتر ميلان الإيطالي الألماني يان بيسيك، مدافع الفريق الأول لكرة القدم، السبت، باستبعاده من قائمة اللاعبين المستدعين لمواجهة تورينو، الأحد، في الجولة الـ15 من الدوري الإيط…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T14:42:28+00:00",
+   "img": ""
+  },
+  {
+   "t": "Chelsea 5-1 London City Lionesses: Women’s Super League – live",
+   "l": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+   "s": "Women’s Super League updates, 12.45pm GMT kick-off Live scores | Table | Follow us on TikTok | Mail Dominic We are finally under way. Been looking forward to this one. The players…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-12T14:42:20+00:00",
+   "img": "https://i.guim.co.uk/img/media/d4ef07b81d61c72b1592708e8cba01276b78b20e/1313_295_3691_2951/master/3691.jpg?width=140&quality=85&auto=format&fit=max&s=dc86e59b607a59cdac1909e87ac55ac4"
+  },
+  {
+   "t": "انتهت الدوري الإنجليزي - ليفربول (0)-(0) ليدز.. تعادل خامس",
+   "l": "https://www.filgoal.com/articles/543954/%D8%A7%D9%86%D8%AA%D9%87%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-0-0-%D9%84%D9%8A%D8%AF%D8%B2-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%AE%D8%A7%D9%85%D8%B3",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:41:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385274_0.jpg"
+  },
+  {
+   "t": "مباشر الدوري الإنجليزي - ليفربول (0)-(0) ليدز.. فريمبونج يهدر",
+   "l": "https://www.filgoal.com/articles/543954/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-0-0-%D9%84%D9%8A%D8%AF%D8%B2-%D9%81%D8%B1%D9%8A%D9%85%D8%A8%D9%88%D9%86%D8%AC-%D9%8A%D9%87%D8%AF%D8%B1",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:41:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385274_0.jpg"
+  },
+  {
+   "t": "استراحة الدوري الإنجليزي - ليفربول (0)-(0) ليدز.. نهاية الشوط الأول",
+   "l": "https://www.filgoal.com/articles/543954/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-0-0-%D9%84%D9%8A%D8%AF%D8%B2-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:41:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385274_0.jpg"
+  },
+  {
+   "t": "مباشر الدوري الإنجليزي - ليفربول ضد ليدز.. بداية المباراة بعد قليل",
+   "l": "https://www.filgoal.com/articles/543954/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B6%D8%AF-%D9%84%D9%8A%D8%AF%D8%B2-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%82%D9%84%D9%8A%D9%84",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:41:00+00:00",
+   "img": "/assets/imgs/types/1.png"
+  },
+  {
+   "t": "رابطة الأندية تمنع جماهير الزمالك من مباراة وتغرم النادي 150 ألف جنيه",
+   "l": "https://www.ahly.online/96904",
+   "s": "رابطة الأندية تمنع جماهير الزمالك من مباراة وتغرم النادي 150 ألف جنيه أصدرت رابطة الأندية المصرية المحترفة عقوبات الجولة العاشرة من الدوري المصري الممتاز، طبقًا للائحة المسابقات ول…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:40:04+00:00",
+   "img": "http://media.ahly.online/img/26/12/12/96904_L.webp"
+  },
+  {
+   "t": "مؤشرات إيجابية وتقدم ملحوظ في التدريبات التأهيلية لصيباري",
+   "l": "https://www.almountakhab.com/node/13233982",
+   "s": "يواصل إسماعيل صيباري، لاعب وسط",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-12T14:39:12+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/11/img-17935318543j.jpg"
+  },
+  {
+   "t": "فيفا يعتمد قوائم الحكام الدوليين المصريين لعام 2027 بزيادة في المقاعد",
+   "l": "https://www.ahly.online/96903",
+   "s": "فيفا يعتمد قوائم الحكام الدوليين المصريين لعام 2027 بزيادة في المقاعد تلقى الاتحاد المصري لكرة القدم خطابًا رسميًا من الاتحاد الدولي لكرة القدم يفيد باعتماد قوائم الحكام الدوليين ا…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:39:03+00:00",
+   "img": "http://media.ahly.online/img/26/12/12/96903_L.webp"
+  },
+  {
+   "t": "نيوم والتعاون.. التعادلات مستمرة",
+   "l": "https://arriyadiyah.com/906947",
+   "s": "استمرّ مسلسل التعادلات بين فريق نيوم الأول لكرة القدم ونظيره التعاون للمباراة الثالثة على التوالي، وسقطا في فخ السلبية في المواجهة التي جمعتهما، السبت، على ملعب مدينة الملك خالد ال…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-12T14:38:38+00:00",
+   "img": ""
+  },
+  {
+   "t": "Report De Bruyne closer than ever to PSV after increased €3m offer",
+   "l": "https://football-italia.net/report-de-bruyne-closer-than-ever-to-psv/",
+   "s": "Multiple sources including Voetbal International and Fabrizio Romano report that PSV Eindhoven and Napoli are...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-12T14:38:32+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/De-Bruyne-celebrate.jpg"
+  },
+  {
+   "t": "حرمان الجماهير وغرامة مالية..رابطة الأندية تعلن عقوبات مباراة الزمالك والمصري",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=fa094fc7-f662-4d96-837b-6bce714658f4",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:32:39.383792+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/zamalek-masry-2027.jpg"
+  },
+  {
+   "t": "عقوبات الجولة 10 - إيقاف العش 3 مباريات.. وإيقاف جماهير الزمالك والغزل ولفت نظر الأهلي والاتحاد",
+   "l": "https://www.filgoal.com/articles/543953/%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-10-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%B9%D8%B4-3-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D8%BA%D8%B2%D9%84-%D9%88%D9%84%D9%81%D8%AA-%D9%86%D8%B8%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:32:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385894_0.jpg"
+  },
+  {
+   "t": "بعد 53 مشاركة متتالية.. فان دايك يغيب عن ليفربول أمام ليدز للإصابة",
+   "l": "https://www.filgoal.com/articles/543952/%D8%A8%D8%B9%D8%AF-53-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%AA%D8%AA%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D8%A7%D9%86-%D8%AF%D8%A7%D9%8A%D9%83-%D9%8A%D8%BA%D9%8A%D8%A8-%D8%B9%D9%86-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D9%84%D9%8A%D8%AF%D8%B2-%D9%84%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:31:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/383756_0.jpg"
+  },
+  {
+   "t": "Stoke battle past West Brom",
+   "l": "https://www.skysports.com/football/stoke-city-vs-west-bromwich-albion/report/560747",
+   "s": "Ethan Galbraith scored the only goal of the game as Stoke returned to winning ways with a 1-0 Sky Bet Championship victory over West Brom.",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T14:30:00+00:00",
+   "img": "https://e2.365dm.com/26/12/1920x1080/skysports-stoke-cityu-city_7431121.jpg?20261212125332"
+  },
+  {
+   "t": "Middlesbrough see off Preston",
+   "l": "https://www.skysports.com/football/preston-north-end-vs-middlesbrough/report/560744",
+   "s": "Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale.",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T14:30:00+00:00",
+   "img": "https://e0.365dm.com/26/12/1920x1080/skysports-middlesbrough-fc_7431146.jpg?20261212134122"
+  },
+  {
+   "t": "QPR strike in stoppage-time to see off Watford",
+   "l": "https://www.skysports.com/football/queens-park-rangers-vs-watford/report/560745",
+   "s": "Harvey Vale's superb stoppage-time strike earned QPR a 3-2 victory at home to Watford after the visitors had hit back from two goals down.",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T14:30:00+00:00",
+   "img": "https://e1.365dm.com/26/12/1920x1080/skysports-qpr-harvey-vale_7431172.jpg?20261212142545"
+  },
+  {
+   "t": "رابطة الأندية تفرض 3 عقوبات على الأهلي وغزل المحلة في الدوري",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=23729d41-7e04-4c11-9728-7424aa76029b",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:29:39.383814+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/Screenshot 2026-12-10 215248.jpg"
+  },
+  {
+   "t": "إيزاك يقود هجوم ليفربول أمام ليدز يونايتد في الدوري الإنجليزي",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=12122026&id=9bd8a1cc-2dff-4b48-8eca-747d1fdb4d79",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:26:39.383836+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/isak-2026-4.jpg"
+  },
+  {
+   "t": "Gattuso: ‘I want Lazio to enjoy the derby, I’ll be worst enemy if there’s a red card’",
+   "l": "https://football-italia.net/gattuso-i-want-lazio-to-enjoy-the-derby-red/",
+   "s": "Gennaro Gattuso wants Lazio to ‘enjoy’ the derby with Roma rather than ‘carry a load...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-12T14:25:00+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Gennaro-Gattuso-hugged.jpg"
+  },
+  {
+   "t": "وزير الرياضة يطمئن على الخطيب قبل رحلته العلاجية إلى ألمانيا",
+   "l": "https://www.filgoal.com/articles/543951/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%8A%D8%B7%D9%85%D8%A6%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8-%D9%82%D8%A8%D9%84-%D8%B1%D8%AD%D9%84%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:23:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385893_0.jpg"
+  },
+  {
+   "t": "غونسالفيس يحدث انقساماً داخل \"العساكر\"",
+   "l": "https://www.almountakhab.com/node/13233981",
+   "s": "يتواصل الانقسام داخل محيط الجيش",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-12T14:21:01+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17970853983w.jpg"
+  },
+  {
+   "t": "HT: Pirates 1-1 Chiefs",
+   "l": "https://www.kickoff.com/psl/carling-knockout/carling-knockout-final-match-report-orlando-pirates-v-kaizer-chiefs-12-december-2026",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-12T14:11:22+00:00",
+   "img": "https://cdn.kickoff.com/News/531961/3/20d18c1e-f8d7-4292-825b-4598145601ca.jpg"
+  },
+  {
+   "t": "Starting XIs: Pirates v Chiefs",
+   "l": "https://www.kickoff.com/psl/carling-knockout/carling-knockout-final-match-report-orlando-pirates-v-kaizer-chiefs-12-december-2026",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-12T14:11:22+00:00",
+   "img": "https://cdn.kickoff.com/News/531961/3/955fc1a8-f984-4365-b845-a10305e47db8.jpg"
+  },
+  {
+   "t": "Carling Knockout Final XI: Pirates v Chiefs",
+   "l": "https://www.soccerladuma.co.za/psl/starting-xi-previews/carling-knockout-final-starting-xi-orlando-pirates-v-kaizer-chiefs-12-december-2026",
+   "s": "",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-12T14:11:19+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/531939/3/4c70f5ce-10fa-4fdf-ae16-d377110729d0.jpg"
+  },
+  {
+   "t": "إصابة 10 أشخاص في حادث انقلاب ميكروباص على الطريق الغربي بالفيوم",
+   "l": "https://www.vetogate.com/5789726",
+   "s": "شددت الإدارة العامة للمرور على أهمية توخي الحذر والالتزام بالتعليمات المرورية، خاصة خلال الساعات التي تشهد انخفاضًا في مستوى الرؤية",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:11:08+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/604/5/800x450o/708.webp"
+  },
+  {
+   "t": "الحارس هوغو لوريس يعتزل ميادين كرة القدم",
+   "l": "https://www.echoroukonline.com/%d8%a7%d9%84%d8%ad%d8%a7%d8%b1%d8%b3-%d9%87%d9%88%d8%ba%d9%88-%d9%84%d9%88%d8%b1%d9%8a%d8%b3-%d9%8a%d8%b9%d8%aa%d8%b2%d9%84-%d9%85%d9%8a%d8%a7%d8%af%d9%8a%d9%86-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82",
+   "s": "أعلن الحارس الفرنسي هوغو لوريس اعتزال كرة القدم في سن التاسعة والثلاثين، بعد مسيرة دامت 21 عاماً. وقال حارس نادي لوس أنجليس إف سي الأميركي: “بعد ثلاثة مواسم رائعة في لوس أنجليس، قر…",
+   "src": "الشروق الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-12T14:10:07+00:00",
+   "img": "https://www.echoroukonline.com/wp-content/uploads/2026/12/loriss.png"
+  },
+  {
+   "t": "بعد حادث السير.. إنتر ميلان يستبعد بيسيك من قائمة مباراة تورينو 04:10 م",
+   "l": "https://www.yallakora.com/serie-a/3035/news/577582/%d8%a8%d8%b9%d8%af-%d8%ad%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b3%d9%8a%d8%b1-%d8%a5%d9%86%d8%aa%d8%b1-%d9%85%d9%8a%d9%84%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d8%a8%d8%b9%d8%af-%d8%a8%d9%8a%d8%b3%d9%8a%d9%83-%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%aa%d9%88%d8%b1%d9%8a%d9%86%d9%88",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:08:39.038622+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/gettyimages-2308547800-612x6122026_12_12_16_7.webp"
+  },
+  {
+   "t": "قبل صدام الأهلي.. إحالة لاعب الرجاء المغربي إلى التحقيق التأديبي 03:56 م",
+   "l": "https://www.yallakora.com/african-confederation-cup/3051/news/577576/%d9%82%d8%a8%d9%84-%d8%b5%d8%af%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a5%d8%ad%d8%a7%d9%84%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d8%a7%d9%84%d8%aa%d8%a3%d8%af%d9%8a%d8%a8%d9%8a",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-12T14:05:39.038666+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/12/image-2026-12-12t155324-3002026_12_12_15_52.webp"
+  },
+  {
+   "t": "Joshua Taken To Hospital With Suspected Broken Jaw After Win Over Fury",
+   "l": "https://www.completesports.com/joshua-taken-to-hospital-with-suspected-broken-jaw-after-win-over-fury/",
+   "s": "Anthony Joshua has been taken to hospital with a suspected broken jaw after his victory over Tyson Fury. Joshua coasted to a majority decision over 12 boring rounds as one of the b…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-12T14:04:40+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/7A36F5A6-2C97-4C2C-A78C-2F892B7C468D.jpeg"
+  },
+  {
    "t": "Euromatch NPFL: Biffo Charges Enyimba Fans Ahead Rangers Derby",
    "l": "https://www.completesports.com/euromatch-npfl-biffo-charges-enyimba-fans-ahead-rangers-derby/",
    "s": "Enyimba technical adviser Abdullahi Biffo has called on the club’s supporters to turn out in large numbers and rally behind the team ahead of their Oriental derby clash against Ran…",
@@ -1262,6 +2081,15 @@
    "img": "https://e2.365dm.com/26/12/1920x1080/skysports-mukasa-west-ham_7431397.jpg?20261212163906"
   },
   {
+   "t": "Boro go top after Wolves held; Cardiff thrash Southampton - EFL highlights",
+   "l": "https://www.skysports.com/football/live-blog/11095/13622874/stoke-vs-west-brom-live-championship-match-updates-score-stream-and-free-highlights",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-12T12:00:00+00:00",
+   "img": "https://e2.365dm.com/26/12/1920x1080/skysports-middlesbrough-fc_7431392.jpg?20261212162732"
+  },
+  {
    "t": "خالد الغندور: الجمهور الحقيقي يساند ناديه وقت الأزمات",
    "l": "https://el-zamalek.com/%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d8%ba%d9%86%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d9%85%d9%87%d9%88%d8%b1-%d8%a7%d9%84%d8%ad%d9%82%d9%8a%d9%82%d9%8a-%d9%8a%d8%b3%d8%a7%d9%86%d8%af-%d9%86%d8%a7/",
    "s": "أعاد الإعلامي خالد الغندور التأكيد على أهمية دور الجماهير في دعم أنديتها خلال فترات التراجع، معتبرًا أن الانتماء الحقيقي لا يقاس فقط بالاحتفال بالانتصارات، بل بالوقوف خلف الفريق في…",
@@ -1782,6 +2610,24 @@
    "reg": "world",
    "ts": "2026-12-12T10:53:32+00:00",
    "img": "https://icdn.football-italia.net/wp-content/uploads/2026/10/Cesc-Fabregas-Nico-Paz.jpg"
+  },
+  {
+   "t": "رحيل شاهدة على أكثر من قرن.. وفاة أكبر معمرة في العالم عن 117 عامًا",
+   "l": "https://www.koon24.com/29208",
+   "s": "توفيت البريطانية إثيل كاترهام، أكبر معمرة في العالم، يوم الخميس 10 ديسمبر 2026، عن عمر ناهز 117 عامًا و111 يومًا، أثناء نومها في إحدى دور رعاية المسنين بمقاطعة ساري في إنجلترا، لتط…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-12T10:52:09+00:00",
+   "img": "http://media.koon24.com/img/26/12/12/29208_L.webp"
+  },
+  {
+   "t": "الرياض تتوج نجوم الموضة والإبداع في جوائز مرسيدس-بنز للأزياء السعودية 2026",
+   "l": "https://www.koon24.com/29207",
+   "s": "في ليلة جمعت بين الفخامة والأناقة والإبداع، شهدت العاصمة السعودية الرياض، مساء الجمعة 11 ديسمبر 2026، حفل «جوائز مرسيدس-بنز للأزياء السعودية»، الذي نظمته هيئة الأزياء بالتعاون مع ش…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-12T10:52:09+00:00",
+   "img": "http://media.koon24.com/img/26/12/12/29207_L.webp"
   },
   {
    "t": "مورينيو: فينيسيوس سيلعب ضد أوساسونا.. وهناك أرقام لا تُصدق إطلاقا تحكيميا",
