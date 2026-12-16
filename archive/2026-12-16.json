@@ -2,6 +2,519 @@
  "date": "2026-12-16",
  "items": [
   {
+   "t": "Pirates' First Blank In The League: 'We Played Against Wall'",
+   "l": "https://www.soccerladuma.co.za/psl/orlando-pirates/abdeslam-ouaddou-has-no-complaints-after-stalemate-against-richards-bay",
+   "s": "",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-16T19:14:44+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/532195/3/c28981a8-bfe1-451e-a1a4-dce57c144160.jpg"
+  },
+  {
+   "t": "كارت أحمر يقلب المباراة، مودرن سبورت يهزم المقاولون بثلاثية في الدوري المصري",
+   "l": "https://www.vetogate.com/5792799",
+   "s": "انتهت المباراة التي تقام بين المقاولون العرب ومودرن سبورت بانتصار مودرن 3-1، ضمن مباريات الجولة الـ11 من الدوري المصري الممتاز.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:14:28+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/580/9/800x450o/92.webp"
+  },
+  {
+   "t": "مدرب الشباب: سجلنا هدف الشهر في شباك نيوم 08:15 م",
+   "l": "https://www.yallakora.com/ksa-league/3040/news/578219/%d9%85%d8%af%d8%b1%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%b3%d8%ac%d9%84%d9%86%d8%a7-%d9%87%d8%af%d9%81-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%81%d9%8a-%d8%b4%d8%a8%d8%a7%d9%83-%d9%86%d9%8a%d9%88%d9%85",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:12:58.638156+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2025/6/26/gettyimages-2222165143-612x6122025_6_26_4_34.webp"
+  },
+  {
+   "t": "Lutte sénégalaise : Siteu et Sa Thiès se provoquent avant leur combat du 3 janvier",
+   "l": "https://africatopsports.com/afrique-football/senegal/lutte-senegalaise-siteu-et-sa-thies-se-provoquent-avant-leur-combat-du-3-janvier/",
+   "s": "À quelques semaines de leur affrontement prévu le 3 janvier prochain, Siteu et Sa Thiès ont affiché leurs ambitions sur Canal+. Les deux lutteurs sénégalais ont profité de cette so…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T19:12:25+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/IMG_20261216_190917.jpg"
+  },
+  {
+   "t": "PSG Beat Sundowns 2-0 To Claim 2026 FIFA Intercontinental Cup",
+   "l": "https://www.completesports.com/psg-beat-sundowns-2-0-to-claim-fifa-intercontinental-cup/",
+   "s": "European champions Paris St-Germain (PSG) added yet another trophy to their collection by lifting the Fifa Intercontinental Cup as goals from Ferran Torres and Quentin Ndjantou saw…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T19:12:05+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/B7B10ABB-C25B-4724-A53F-C6C2A4678E30-scaled.jpeg"
+  },
+  {
+   "t": "PSG Beat Sundowns 2-0 To Claim FIFA Intercontinental Cup",
+   "l": "https://www.completesports.com/psg-beat-sundowns-2-0-to-claim-fifa-intercontinental-cup/",
+   "s": "European champions Paris St-Germain (PSG) added yet another trophy to their collection by lifting the Fifa Intercontinental Cup as goals from Ferran Torres and Quentin Ndjantou saw…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T19:12:05+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/B7B10ABB-C25B-4724-A53F-C6C2A4678E30-scaled.jpeg"
+  },
+  {
+   "t": "جامعة بنها تكرم فريق العاملين بعد التتويج بكأس دوري المصالح الحكومية بالقليوبية",
+   "l": "https://www.vetogate.com/5792753",
+   "s": "شهد الدكتور ناصر الجيزاوي، رئيس جامعة بنها، والدكتورة إيمان رمضان، وكيل وزارة الشباب والرياضة بالقليوبية، حفل التكريم الذي أُقيم احتفاءً بفريق كرة القدم بنادي العاملين بالجامعة...",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:10:54+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/305.webp"
+  },
+  {
+   "t": "ورشة في معرض الرياض للكتاب تشرح تحويل النص إلى تجربة بودكاست",
+   "l": "https://www.koon24.com/29883",
+   "s": "استعرض المستشار الإعلامي ومدرّب الهوية الصوتية عبدالله زرزور أساليب إنتاج المحتوى الصوتي وكيفية معالجة الموضوعات بقوالب سردية وحوارية متنوعة، خلال ورشة عمل بعنوان «كيف نحوّل النص إ…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:10:49+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29883_L.webp"
+  },
+  {
+   "t": "نجم ريال مدريد يروي كواليس خلافه مع ميسي في نهائي كأس العالم",
+   "l": "https://www.alaraby.co.uk/sport/%D9%86%D8%AC%D9%85-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%B1%D9%88%D9%8A-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AE%D9%84%D8%A7%D9%81%D9%87-%D9%85%D8%B9-%D9%85%D9%8A%D8%B3%D9%8A-%D9%81%D9%8A-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+   "s": "كشف مارك كوكوريلا (28 عاماً) لاعب ريال مدريد، ما قاله بالتحديد للأسطورة ليونيل ميسي (39 عاماً)، خلال نهائي كأس العالم الأخير.",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-16T19:10:07+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2287872935.jpeg?h=d7e5095c&itok=xLEyDSIc"
+  },
+  {
+   "t": "برشلونة يتوصل لاتفاق بشأن تمديد عقد بيرنال 08:23 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/578220/%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d9%8a%d8%aa%d9%88%d8%b5%d9%84-%d9%84%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a8%d8%b4%d8%a3%d9%86-%d8%aa%d9%85%d8%af%d9%8a%d8%af-%d8%b9%d9%82%d8%af-%d8%a8%d9%8a%d8%b1%d9%86%d8%a7%d9%84",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:09:58.638180+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/3/18/capture2026_3_18_20_10.webp"
+  },
+  {
+   "t": "جلسة في معرض الرياض للكتاب تناقش تحويل الحكايات المحلية إلى محتوى عالمي عبر المنصات الرقمية",
+   "l": "https://www.koon24.com/29881",
+   "s": "ناقشت جلسة حوارية بعنوان «حكايات محلية بأثر عالمي: كيف تستثمر المنصات الرقمية؟» ضمن فعاليات معرض الرياض الدولي للكتاب 2026 فرص انتشار المحتوى العربي عالميًا، وآليات توظيف المنصات ا…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:09:36+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29881_L.webp"
+  },
+  {
+   "t": "قبل تغيير الشريحة.. كيف تحول رقمك المصري إلى eSIM وتفعّله على آيفون أو جالاكسي؟",
+   "l": "https://www.koon24.com/29882",
+   "s": "إذا أردت الاستغناء عن الشريحة البلاستيكية من دون تغيير رقمك المصري، يمكنك طلب تحويل الخط إلى شريحة إلكترونية eSIM، بشرط أن يدعمها هاتفك ومشغّل الخط. وهناك فرق بين طلب تحويل الرقم ل…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:08:31+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29882_L.webp"
+  },
+  {
+   "t": "تشكيل ليفربول - باركولا يقود الهجوم أمام بورنموث.. ومونيوز أساسي",
+   "l": "https://www.filgoal.com/articles/544276/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D9%84%D8%A7-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D9%88%D9%85%D9%88%D9%86%D9%8A%D9%88%D8%B2-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:08:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385494_0.jpg"
+  },
+  {
+   "t": "الشباب يفوز على نيوم 4-2 في الدوري السعودي",
+   "l": "https://www.vetogate.com/5792798",
+   "s": "حقق الشباب الفوز على نيوم بنتيجة 4-2 في الجولة السادسة عشرة من دوري روشن السعودي، ليحصد ثلاث نقاط مهمة في مشواره بالمسابقة، بينما يسعى نيوم لتعويض الخسارة.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:07:55+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/373.webp"
+  },
+  {
+   "t": "«المحمل الشامي» في معرض الرياض للكتاب يستحضر ذاكرة قوافل الحج بين دمشق والحجاز",
+   "l": "https://www.koon24.com/29880",
+   "s": "يختزل مجسّم «المحمل الشامي» في تفاصيله المطرّزة وزخارفه الإسلامية بمعرض الرياض الدولي للكتاب 2026 قرونًا من تاريخ قوافل الحج بين دمشق والحجاز، مستحضرًا ذاكرة حضارية مشتركة بين الجز…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:07:10+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29880_L.webp"
+  },
+  {
+   "t": "الثاني تواليا.. باريس سان جيرمان بطلا لكأس إنتركونتيننتال على حساب صنداونز",
+   "l": "https://www.yallakora.com/fifa-intercontinental-cup/3059/news/578216/%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%aa%d9%88%d8%a7%d9%84%d9%8a%d8%a7-%d8%a8%d8%a7%d8%b1%d9%8a%d8%b3-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86-%d8%a8%d8%b7%d9%84%d8%a7-%d9%84%d9%83%d8%a3%d8%b3-%d8%a5%d9%86%d8%aa%d8%b1%d9%83%d9%88%d9%86%d8%aa%d9%8a%d9%86%d9%86%d8%aa%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ad%d8%b3%d8%a7%d8%a8-%d8%b5%d9%86%d8%af%d8%a7%d9%88%d9%86%d8%b2",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:06:28.100167+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/16/12026_12_16_19_52.webp"
+  },
+  {
+   "t": "كاريلي: نتطور بعيدًا عن النتائج",
+   "l": "https://arriyadiyah.com/907270",
+   "s": "أبدى البرازيلي فابيو كاريلي، مدرب فريق الفيحاء الأول لكرة القدم، رضاه عن الأداء، على الرغم من الخسارة 2ـ4 أمام النصر، الأربعاء في المجمعة، ضمن الجولة الـ 16 من دوري روشن السعودي. و…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-16T19:06:27+00:00",
+   "img": ""
+  },
+  {
+   "t": "Sanusi Opens Up On Farioli’s Role In Decision To Stay At Porto",
+   "l": "https://www.completesports.com/sanusi-opens-up-on-fariolis-role-in-decision-to-stay-at-porto/",
+   "s": "Super Eagles defender Zaidu Sanusi has disclosed how FC Porto head coach Francesco Farioli influenced his decision to extend his contract with the Portuguese club. Porto confirmed…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T19:06:01+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/Zaidu-new-deal_1797369020_0-800.webp"
+  },
+  {
+   "t": "آبل تبدأ تجميع Mac mini في هيوستن وتضاعف مساحة موقعها التصنيعي",
+   "l": "https://www.koon24.com/29879",
+   "s": "بدأت شركة آبل تجميع حاسوب Mac mini النهائي في منشأتها بمدينة هيوستن الأمريكية، على أن تصل أولى الوحدات إلى العملاء في الولايات المتحدة الأسبوع المقبل، في أول مرة يخرج فيها الجهاز م…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:05:45+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29879_L.webp"
+  },
+  {
+   "t": "بوستيكوغلو: رونالدو متعطش للأهداف",
+   "l": "https://aawsat.com/node/5353552",
+   "s": "أبدى الأسترالي بوستيكوغلو، مدرب النصر، سعادته بالانتصار الذي حققه فريقه أمام الفيحاء، ضمن منافسات الدوري السعودي للمحترفين، مشيراً إلى أهمية حصد النقاط الثلاث.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-16T19:05:43+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1915331.jpeg.webp?VersionId=6xZ5qCmFx5aDNZqgMzaX9As6vg3m8C9b"
+  },
+  {
+   "t": "قوافل تعليمية للشباب والرياضة تصل الإسكندرية",
+   "l": "https://www.koon24.com/29878",
+   "s": "أعلنت وزارة الشباب والرياضة، اليوم الأربعاء 16 ديسمبر، أن قوافلها التعليمية وصلت إلى محافظة الإسكندرية لتقديم الدعم التعليمي والتوعوي لطلاب الشهادة الإعدادية والثانوية العامة والبك…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:04:13+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29878_L.webp"
+  },
+  {
+   "t": "القمة الأولمبية تطالب باحترام استقلالية الرياضة وحيادها السياسي",
+   "l": "https://aawsat.com/node/5353550",
+   "s": "جدد كبار ممثلي الحركة الأولمبية، الأربعاء، دعوتهم إلى احترام استقلالية الرياضة وحيادها السياسي، في أعقاب إقرار الاتحاد الأوروبي حزمة جديدة من العقوبات ضد روسيا.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-16T19:04:02+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1915324.jpeg.webp?VersionId=zl8RfnFndlSbowScTwVfdM2iYiHt1mZX"
+  },
+  {
+   "t": "بعد اقترابه أكثر من الهدف رقم 1000.. رونالدو: لا أتوقف ولن أتوقف",
+   "l": "https://www.filgoal.com/articles/544275/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8%D9%87-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%B1%D9%82%D9%85-1000-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%84%D8%A7-%D8%A3%D8%AA%D9%88%D9%82%D9%81-%D9%88%D9%84%D9%86-%D8%A3%D8%AA%D9%88%D9%82%D9%81",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:04:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/384069_0.jpg"
+  },
+  {
+   "t": "Flick: Jesus' biggest problem at Barcelona is Raphinha",
+   "l": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
+   "s": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey…",
+   "src": "ESPN Soccer",
+   "reg": "world",
+   "ts": "2026-12-16T19:03:48+00:00",
+   "img": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760630_1296x729_16%2D9.jpg"
+  },
+  {
+   "t": "وزارة البترول تبحث مع شل تعزيز الاستثمارات وإنتاج الغاز",
+   "l": "https://www.koon24.com/29877",
+   "s": "بحثت وزارة البترول والثروة المعدنية مع شركة شل تعزيز الاستثمارات وتسريع إنتاج الغاز الطبيعي، على هامش حوار وندسور لخفض الميثان في لندن، في وقت دخل فيه حقل غرب مينا الإنتاج بنحو 160…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:03:29+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29877_L.webp"
+  },
+  {
+   "t": "الهدف الـ991.. رونالدو يسجل هدفين للنصر أمام ألفيحاء في الدوري السعودي",
+   "l": "https://www.yallakora.com/ksa-league/3040/news/578214/%d8%a7%d9%84%d9%87%d8%af%d9%81-%d8%a7%d9%84%d9%80991-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d9%8a%d8%b3%d8%ac%d9%84-%d9%87%d8%af%d9%81%d9%8a%d9%86-%d9%84%d9%84%d9%86%d8%b5%d8%b1-%d8%a3%d9%85%d8%a7%d9%85-%d8%a3%d9%84%d9%81%d9%8a%d8%ad%d8%a7%d8%a1-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:03:28.100197+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/16/12026_12_16_19_41.webp"
+  },
+  {
+   "t": "غزل المحلة ينهي الشوط الأول متقدما بهدفين على المصري",
+   "l": "https://kora180.com/news/ghazl-mahalla-masry-ht-2-0-round11",
+   "s": "أنهى غزل المحلة الشوط الأول متقدمًا بهدفين دون رد على المصري البورسعيدي، في المباراة الجارية بين الفريقين مساء الأربعاء على استاد السويس الجديد، ضمن الجولة الحادية عشرة من الدوري ا…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-16T19:01:54+00:00",
+   "img": "https://www.kora180.com/img/0dde683122a5?v=0dde683122a5"
+  },
+  {
+   "t": "روني ينفجر في وجه نجوم مانشستر يونايتد ويطالب بطرد 4 لاعبين فورًا",
+   "l": "https://www.almountakhab.com/node/13234158",
+   "s": "طالب واين روني، الهداف التاريخي",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-16T19:01:54+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17974477143n.jpg"
+  },
+  {
+   "t": "Coppa Italia R16 line-ups: Napoli vs. Fiorentina",
+   "l": "https://football-italia.net/coppa-italia-r16-line-ups-napoli-vs-fiorentina/",
+   "s": "Napoli give Lorenzo Lucca a chance with Alisson Santos and Stanislav Lobotka in the Coppa...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-16T19:01:43+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Stanislav-Lobotka-celebrate.jpg"
+  },
+  {
+   "t": "Scottie Scheffler ties Tiger Woods record that stood for 23 years with PGA Tour prize",
+   "l": "https://talksport.com/golf/4772799/scottie-scheffler-tiger-woods-record-pga-tour-prize/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-16T19:00:40+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/tiger-woods-united-states-scottie-1128020369.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "WCL LIVE! Arsenal 4-0 up, Chelsea and Man City winning and heading to knockouts",
+   "l": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T19:00:00+00:00",
+   "img": "https://e2.365dm.com/26/12/1920x1080/skysports-frida-maanum-taylor-hinds_7434945.jpg?20261216204549"
+  },
+  {
+   "t": "WCL LIVE! Arsenal make it three, Chelsea and Man City ahead",
+   "l": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T19:00:00+00:00",
+   "img": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+  },
+  {
+   "t": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
+   "l": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T19:00:00+00:00",
+   "img": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312"
+  },
+  {
+   "t": "كوبارسي: برشلونة لا يحتاج إلى هالاند",
+   "l": "https://www.filgoal.com/articles/544274/%D9%83%D9%88%D8%A8%D8%A7%D8%B1%D8%B3%D9%8A-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%A7-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%A5%D9%84%D9%89-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:58:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/383878_0.jpg"
+  },
+  {
+   "t": "الزي التراثي السوري حاضر في جناح «ضيف الشرف» بمعرض الرياض الدولي للكتاب",
+   "l": "https://www.koon24.com/29876",
+   "s": "يشكّل الزي التراثي السوري حضورًا بارزًا في جناح «ضيف الشرف» بمعرض الرياض الدولي للكتاب 2026، من خلال عرض مجموعة من الأزياء التقليدية التي تعكس تنوع الموروث الثقافي في المناطق السور…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:57:29+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29876_L.webp"
+  },
+  {
+   "t": "نهائي كأس إنتركونتيننتال، باريس سان جيرمان يتقدم على صن داونز بهدف في الشوط الأول",
+   "l": "https://www.vetogate.com/5792790",
+   "s": "باريس سان جيرمان يتقدم على ماميلودي صن داونز بهدف دون رد في الشوط الأول من نهائي كأس إنتركونتيننتال 2026، سجله فيران توريس بالدقيقة 44، بعد خروج بيرسي تاو للإصابة.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:57:11+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/365.webp"
+  },
+  {
+   "t": "المجلس الدولي للتمور يبحث مع «الكودكس» و«الفاو» مواصفات دولية جديدة للتمور",
+   "l": "https://www.koon24.com/29875",
+   "s": "بحث المجلس الدولي للتمور مع أمانة هيئة الدستور الغذائي الدولية «الكودكس» ومنظمة الأغذية والزراعة للأمم المتحدة «الفاو» سبل التعاون في تطوير المواصفات والمعايير الدولية للتمور ومنتج…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:56:21+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29875_L.webp"
+  },
+  {
+   "t": "الشوط الأول، النصر يتقدم على الفيحاء 1/2 في الدوري السعودي",
+   "l": "https://www.vetogate.com/5792771",
+   "s": "انتهى الشوط الأول من مباراة الفيحاء ضد النصر، في المباراة التي تجمع بينهما، مساء اليوم الأربعاء، على ملعب مدينة المجمعة الرياضية.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:56:20+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/361.webp"
+  },
+  {
+   "t": "سكوت باركر يراهن على الاستقرار لإعادة وست هام إلى الدوري الإنجليزي الممتاز",
+   "l": "https://www.vetogate.com/5792763",
+   "s": "لم تكن بداية سكوت باركر مع وست هام يونايتد مثالية منذ توليه المسؤولية في نوفمبر الماضي خلفًا لنونو إسبيريتو سانتو، إذ يحتل الفريق المركز العاشر في دوري الدرجة الأولى الإنجليزي تشام…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:55:31+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/528/4/800x450o/421.webp"
+  },
+  {
+   "t": "زمالك 2009 يفوز على زد ويواصل تصدر الدوري",
+   "l": "https://kora180.com/news/zmalk-2009-yfwz-ala-zd-wywasl-tsdr-aldwry",
+   "s": "أعلن نادي الزمالك، اليوم الأربعاء ١٦ ديسمبر، أن فريق كرة القدم مواليد ٢٠٠٩ فاز على نظيره زد بهدف دون مقابل، في المباراة التي جمعتهما على ملعب زد بمدينة السادس من أكتوبر، ضمن منافسا…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:55:12+00:00",
+   "img": "https://www.kora180.com/img/5a06d478b517?v=5a06d478b517"
+  },
+  {
+   "t": "«إلهام سعودي» تستعرض ثلاث تجارب ثقافية في معرض الرياض الدولي للكتاب",
+   "l": "https://www.koon24.com/29874",
+   "s": "استعرضت مبادرة «إلهام سعودي – InspireS» في نسختها الأولى، التي يقدمها مركز التواصل الحكومي بوزارة الإعلام، ثلاث تجارب ثقافية عبر عروض إثرائية، وذلك بالتزامن مع معرض الرياض الدولي ل…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:54:58+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29874_L.webp"
+  },
+  {
+   "t": "مدرب طرابزون: سنلعب للمرة الأولى دون محمد صلاح.. ولا داعي للحديث عن مستواه",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=a81ece8c-9c7b-49ce-b25a-2267863055b2",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:54:28.632443+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/salah-trabzonspor-2027-12.jpg"
+  },
+  {
+   "t": "«نحييه ونحيّيه» تفتتح محطتها الأخيرة في جدة التاريخية حتى 19 ديسمبر",
+   "l": "https://www.koon24.com/29873",
+   "s": "انطلقت في ساحة باب جديد بجدة التاريخية عروض حملة «نحييه ونحيّيه» التي تنظمها هيئة المسرح والفنون الأدائية، وتستمر حتى السبت 19 ديسمبر 2026، في المحطة السادسة والأخيرة من جولتها بال…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:53:01+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29873_L.webp"
+  },
+  {
+   "t": "مصطفى أوفا يمنح غزل المحلة التقدم على المصري في السويس",
+   "l": "https://kora180.com/news/mstfa-awfa-ymnh-ghzl-almhla-altkdm-ala-almsry-fy-alswys",
+   "s": "افتتح غزل المحلة التسجيل في شباك المصري البورسعيدي عن طريق مصطفى أوفا في الدقيقة 23، في المباراة الجارية بين الفريقين مساء الأربعاء على استاد السويس الجديد، ضمن الجولة الحادية عشرة…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:52:37+00:00",
+   "img": "https://www.kora180.com/img/69427c8404dc?v=69427c8404dc"
+  },
+  {
+   "t": "بوستيكوجلو: انتزعنا انتصارا مهما",
+   "l": "https://arriyadiyah.com/907269",
+   "s": "شدّد الأسترالي آنج بوستيكوجلو، مدرب فريق النصر الأول لكرة القدم، على أهمية بطولة كأس السوبر السعودي، وذكر أن لاعبيه تجاوزوا، أمام الفيحاء مساء الأربعاء، صعوبات الفترة الحالية، المت…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-16T18:51:37+00:00",
+   "img": ""
+  },
+  {
+   "t": "رونالدو يقترب من حلم الـ1000 بفوز كبير للنصر على الفيحاء",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=16122026&id=e1b5ff4f-597f-48f7-acc0-066cf09a5dd2",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:51:28.632462+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/Screenshot_20260130-214724_Chrome.jpg"
+  },
+  {
+   "t": "انطلاقة ذهبية لأبطال مصر بالعين.. 8 ميداليات في أول أيام نهائيات الألعاب الإقليمية للأولمبياد الخاص",
+   "l": "https://www.koon24.com/29872",
+   "s": "د.محمد مختار أبو دياب حقق أبطال الأولمبياد الخاص المصري انطلاقة قوية ومميزة في نتائج اليوم الأول للمنافسات الرسمية للألعاب الإقليمية العاشرة للأولمبياد الخاص لمنطقة الشرق الأوسط وش…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:50:41+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29872_L.webp"
+  },
+  {
+   "t": "HT Report: PSG 1-0 Sundowns, Injury Blow For Tau!",
+   "l": "https://www.soccerladuma.co.za/psl/mamelodi-sundowns/fifa-intercontinental-cup-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026",
+   "s": "",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-16T18:50:11+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/532194/3/3d9ba3b7-e185-4a9f-a159-8a8f0b61f363.jpg"
+  },
+  {
+   "t": "الكونفدرالية - قمصان وحسين الشحات في المؤتمر الصحفي للأهلي قبل مواجهة الرجاء",
+   "l": "https://www.filgoal.com/articles/544273/%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D9%82%D9%85%D8%B5%D8%A7%D9%86-%D9%88%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%AD%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A-%D9%84%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:49:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385642_0.jpg"
+  },
+  {
+   "t": "الخلود يقلب الطاولة على الفتح ويفوز 2-1 في الدوري السعودي",
+   "l": "https://www.vetogate.com/5792779",
+   "s": "حقق فريق الخلود فوزا هاما على حساب نظيره الفتح بنتيجة 2-1، في المباراة التي جمعت الفريقين",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:48:15+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/352.webp"
+  },
+  {
+   "t": "السلامي: لاعبونا لا يواكبون متطلباتنا الفنية",
+   "l": "https://arriyadiyah.com/907268",
+   "s": "أرجع المغربي جمال السلامي، مدرب فريق الفتح الأول لكرة القدم، خسارة فريقه أمام الخلود 1ـ2، الأربعاء، ضمن الجولة الـ16 من دوري روشن السعودي، إلى استمرار الأخطاء، وعدم قدرة العناصر ال…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-16T18:47:31+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/0f/67/800_bdec726506.png"
+  },
+  {
+   "t": "Lewis Slams Judging Controversy After Joshua’s Triumph Over Fury",
+   "l": "https://www.completesports.com/lewis-slams-judging-controversy-after-joshuas-triumph-over-fury/",
+   "s": "Former undisputed heavyweight champion Lennox Lewis has shared his verdict on the controversial judging following Anthony Joshua’s victory over Tyson Fury at Cardiff’s Principality…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T18:47:11+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/images-27-2.jpg"
+  },
+  {
+   "t": "توريس ونجانتو يقودان باريس للاحتفاظ بلقب كأس القارات 2-0",
+   "l": "https://kora180.com/news/twrys-wngantw-ykwdan-barys-llahtfaz-blkb-kas-alkarat-2-0",
+   "s": "حسم باريس سان جيرمان لقب كأس القارات للأندية للمرة الثانية على التوالي، بعد فوزه على ماميلودي صن داونز بهدفين دون رد، مساء الأربعاء، على ملعب أحمد بن علي في الدوحة. هدف قبل نهاية ا…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:46:29+00:00",
+   "img": "https://www.kora180.com/img/ac0d2b0f33c7?v=ac0d2b0f33c7"
+  },
+  {
+   "t": "Report Francisco Conceicao given €60m asking price by Juventus",
+   "l": "https://football-italia.net/francisco-conceicao-60m-asking-price-juventus/",
+   "s": "Juventus met with Francisco Conceicao’s agent, and both reportedly agreed to listen if offers came...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-16T18:46:19+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Francisco-Conceicao-smile.jpg"
+  },
+  {
+   "t": "باريس سان جيرمان يحصد كأس القارات FIFA بفوز 2-0 على صنداونز ويحقق لقبه الثاني توالياً",
+   "l": "https://www.koon24.com/29870",
+   "s": "حصد باريس سان جيرمان لقب كأس القارات FIFA للمرة الثانية على التوالي، بعد فوزه 2-0 على ماميلودي صنداونز الجنوب أفريقي مساء الأربعاء على ملعب أحمد بن علي، في ختام «الطريق إلى النهائي…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:45:34+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29870_L.webp"
+  },
+  {
+   "t": "كوبارسي: هالاند سيكون مناسبًا لبرشلونة 08:39 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/578222/%d9%83%d9%88%d8%a8%d8%a7%d8%b1%d8%b3%d9%8a-%d9%87%d8%a7%d9%84%d8%a7%d9%86%d8%af-%d8%b3%d9%8a%d9%83%d9%88%d9%86-%d9%85%d9%86%d8%a7%d8%b3%d8%a8-%d8%a7-%d9%84%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:45:28.100387+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/14/كوبارسي2026_12_14_23_15.webp"
+  },
+  {
+   "t": "«نما» لنهوض المرأة تخرّج 65 امرأة من برنامج الأعمال الزراعية والزراعة المائية في الشارقة",
+   "l": "https://www.koon24.com/29869",
+   "s": "اختتمت مؤسسة «نما» لنهوض المرأة برنامج الأعمال الزراعية لعام 2026 في الشارقة، بعد أربعة أشهر من التدريب العملي والنظري، خرّجت خلالها 65 امرأة في مستويين: 32 امرأة في تطوير أفكار ال…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-16T18:45:08+00:00",
+   "img": "http://media.koon24.com/img/26/12/16/29869_L.webp"
+  },
+  {
    "t": "«أرامكو» يطلق أول تجربة في الملاعب السعودية",
    "l": "https://arriyadiyah.com/907265",
    "s": "أعلن ملعب أرامكو في المنطقة الشرقية عن إطلاق أول تجربة لتناول الطعام الاجتماعي «Social Dining» في الملاعب السعودية، وذلك عقب توقيع اتفاقية شراكة مع إحدى الشركات المتخصصة في قطاع ال…",
@@ -488,6 +1001,15 @@
    "img": "https://www.annahar.com/Assets/ContentPhotos/Photos/HZrgwc3XEAAoDZ3_201616.webp?width=1416&height=805&mode=crop&scale=both"
   },
   {
+   "t": "كم هدفاً يحتاج رونالدو لبلوغ الألف بعد ثنائيته في مرمى الفيحاء؟",
+   "l": "https://www.annahar.com/sports/375971/%D9%83%D9%85-%D9%87%D8%AF%D9%81%D8%A7-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%84%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D8%A3%D9%84%D9%81-%D8%A8%D8%B9%D8%AF-%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%AA%D9%87-%D9%81%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7",
+   "s": "بدأ العدّ التنازلي لوصول قائد النصرالسعودي كريستيانو رونالدو إلى الهدف الرقم 1000 في مسيرته الاحترافية، بعدما سجل النجم البرتغالي هدفين بطريقة مميزة في مواجهة الفيحاء ضمن دوري روشن…",
+   "src": "النهار اللبنانية",
+   "reg": "arab",
+   "ts": "2026-12-16T18:21:00+00:00",
+   "img": "https://www.annahar.com/Assets/ContentPhotos/Photos/HZrgwc3XEAAoDZ3_201616.webp?width=1416&height=805&mode=crop&scale=both"
+  },
+  {
    "t": "رئيس غزل المحلة يجتمع باللاعبين والجهاز الفني قبل مواجهة المصري بالدوري",
    "l": "https://www.vetogate.com/5792742",
    "s": "عقد وليد خليل، رئيس مجلس إدارة شركة غزل المحلة لكرة القدم، اجتماعًا مع لاعبي الفريق الأول والجهاز الفني بقيادة الكابتن خالد جلال، قبل مواجهة المصري البورسعيدي...",
@@ -801,6 +1323,15 @@
    "reg": "africa",
    "ts": "2026-12-16T17:57:44+00:00",
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg"
+  },
+  {
+   "t": "المركزي يلزم البنوك بمراجعة سياسات مكافحة الاحتيال",
+   "l": "https://www.tharwa.news/10478",
+   "s": "ألزم البنك المركزي المصري البنوك بمراجعة سياساتها وإجراءاتها في مكافحة الاحتيال وتحديثها عند الحاجة، بعد أن رصد عدم اتساق بعض هذه السياسات لدى عدد من البنوك مع تعليماته الصادرة في…",
+   "src": "ثروة",
+   "reg": "egypt",
+   "ts": "2026-12-16T17:57:20+00:00",
+   "img": "http://media.tharwa.news/img/26/12/16/10478_L.webp"
   },
   {
    "t": "Some football clubs have looked to profit from associated charities, report claims",
@@ -1134,6 +1665,15 @@
    "reg": "egypt",
    "ts": "2026-12-16T17:32:00+00:00",
    "img": "https://media.filgoal.com/news/verylarge/372573_0.png"
+  },
+  {
+   "t": "أين يوجد «النسنوس» في المطية؟ «الرياضية» تسأل في الصياهد",
+   "l": "https://arriyadiyah.com/907254",
+   "s": "",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-16T17:31:55+00:00",
+   "img": ""
   },
   {
    "t": "After slow revolution, England run the Bullring",
@@ -6354,6 +6894,15 @@
    "reg": "world",
    "ts": "2026-12-16T09:31:00+00:00",
    "img": "https://e2.365dm.com/26/12/1920x1080/skysports-tyler-adams-bournemouth_7434925.jpg?20261216202058"
+  },
+  {
+   "t": "Munoz scores his second as Liverpool go three up on Bournemouth LIVE!",
+   "l": "https://www.skysports.com/football/liverpool-vs-bournemouth/live/579050",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T09:31:00+00:00",
+   "img": "https://e2.365dm.com/26/12/1920x1080/skysports-james-mcconnell-liverpool_7434946.jpg?20261216204739"
   },
   {
    "t": "كأس الإنتركونتيننتال.. إنريكي يحلم باللقب الرابع عشر مع باريس أمام صن داونز",
