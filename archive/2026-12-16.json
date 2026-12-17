@@ -2,6 +2,78 @@
  "date": "2026-12-16",
  "items": [
   {
+   "t": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
+   "l": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T21:40:00+00:00",
+   "img": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402"
+  },
+  {
+   "t": "Lutte sénégalaise : Diop 2 adresse un message de respect à Gris Bordeaux après leur combat",
+   "l": "https://africatopsports.com/afrique-football/burkina-faso/lutte-senegalaise-diop-2-adresse-un-message-de-respect-a-gris-bordeaux-apres-leur-combat/",
+   "s": "Trois jours après sa victoire face à Gris Bordeaux, Diop 2 a posé un geste empreint de respect envers son adversaire. Le lutteur a révélé avoir eu un échange téléphonique avec son…",
+   "src": "Africa Top Sports",
+   "reg": "africa",
+   "ts": "2026-12-16T21:36:31+00:00",
+   "img": "https://africatopsports.com/wp-content/uploads/2026/12/1797456822807.jpg"
+  },
+  {
+   "t": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+   "l": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+   "s": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup…",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-16T21:36:00+00:00",
+   "img": "https://e1.365dm.com/26/12/1920x1080/skysports-quinten-timber-crystal-palace_7435027.jpg?20261216214650"
+  },
+  {
+   "t": "عودة الغزوزي من الإصابة",
+   "l": "https://www.almountakhab.com/node/13234165",
+   "s": "من بوابة كأس إيطاليا ، عاد الدولي",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-16T21:35:44+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17974569443f.jpg"
+  },
+  {
+   "t": "الكورة مش مع سعفان، برنامج جديد على شاشة MBC مصر كوميدي",
+   "l": "https://www.vetogate.com/5792849",
+   "s": "أعلنت قناة Mbc مصر كوميدي عن اولى برامجها بعنوان “ الكورة مش مع سعفان” من تقديم مصطفى البنا الشهير بسعفان.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T21:34:26+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/0/800x450o/503.webp"
+  },
+  {
+   "t": "Ghana Premier League clubs show interest in Ebony FC winger Eric Adu Gyamfi",
+   "l": "https://ghanasoccernet.com/ghana-premier-league-clubs-show-interest-in-ebony-fc-winger-eric-adu-gyamfi",
+   "s": "Ebony FC winger Eric Adu Gyamfi is attracting interest from several Ghana Premier League clubs following an impressive run of form in the Access Bank Division One League.The talent…",
+   "src": "Ghana Soccer Net",
+   "reg": "africa",
+   "ts": "2026-12-16T21:34:14+00:00",
+   "img": "https://cdn.ghanasoccernet.com/2026/12/HZre7yAWUAAVOkZ-1.jpg"
+  },
+  {
+   "t": "كأس إيطاليا، التشكيل الرسمي لمباراة نابولي وفيورنتينا",
+   "l": "https://www.vetogate.com/5792892",
+   "s": "أعلن ماسيمليانو أليجري المدير الفني لفريق نابولي الإيطالي، تشكيل فريقه لمواجهة ضيفه فيورنيتنا، في اللقاء الذي يجمع الفريقين",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-16T21:33:53+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/599/5/800x450o/212.webp"
+  },
+  {
+   "t": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+   "l": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+   "s": "⚽ Updates from 8pm GMT games as league stage concludes ⚽ Top 100 players in the world | WCL table | Email Niall Plenty of the world’s best players are in action tonight, including…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-16T21:33:26+00:00",
+   "img": "https://i.guim.co.uk/img/media/023704261a33d81b35526889382b0e9208d2602d/370_474_1888_1511/master/1888.jpg?width=140&quality=85&auto=format&fit=max&s=71de5a4557ad5b5ed81ce30ba57b2062"
+  },
+  {
    "t": "النفط يرتفع بأكثر من 3% بدعم من تراجع المخزونات الأمريكية",
    "l": "https://www.koon24.com/29918",
    "s": "ارتفعت أسعار النفط عند التسوية، يوم الأربعاء، بأكثر من 3%، مدعومة بانخفاض مفاجئ في مخزونات الخام الأمريكية ومخاوف بشأن إمدادات السوق، لتقلّص جزءًا من الخسائر التي تكبّدتها الأسعار…",
