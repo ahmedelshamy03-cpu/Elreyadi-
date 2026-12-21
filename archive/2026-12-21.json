@@ -2,6 +2,348 @@
  "date": "2026-12-21",
  "items": [
   {
+   "t": "Leicesterford boss hits back over unpaid salaries claims",
+   "l": "https://www.kickoff.com/psl/motsepe-foundation-championship/lister-makatoane-rubbishes-unpaid-salary-claims-at-leicesterford-city-fc",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-21T17:43:12+00:00",
+   "img": "https://cdn.kickoff.com/News/532416/3/3a47f8bf-56fe-4831-833b-89d5e25bf19e.jpg"
+  },
+  {
+   "t": "سيلتا فورتونا وإلدينسي في بالايدوس 9:30 مساء",
+   "l": "https://kora180.com/news/celta-fortuna-eldense-balaidos-930-dec21",
+   "s": "يستضيف سيلتا فورتونا فريق إلدينسي في التاسعة والنصف مساء الاثنين 21 ديسمبر بتوقيت مصر، على ملعب أبانكا بالايدوس في مدينة فيغو، في ختام الجولة التاسعة عشرة من دوري الدرجة الثانية ال…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:42:46+00:00",
+   "img": "https://kora180.com/assets/news/celta-fortuna-eldense-balaidos-930-dec21.jpg"
+  },
+  {
+   "t": "«كون 24» تهنئ المطربة حسنى شريفي العلوي بعيد ميلادها",
+   "l": "https://www.koon24.com/31704",
+   "s": "احتفلت المطربة حسنى شريفي العلوي، أمس الأحد 20 ديسمبر، بعيد ميلادها، بإطلالة أنيقة تحمل باقة من الورود الحمراء، وسط أجواء مفعمة بالفرح والبهجة. وبهذه المناسبة، يتقدم إبراهيم فرج، م…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:39:48+00:00",
+   "img": "http://media.koon24.com/img/26/12/21/31704_L.webp"
+  },
+  {
+   "t": "أهلي 2009 يتعادل مع بيراميدز بنتيجة 3/3 في بطولة الجمهورية",
+   "l": "https://www.vetogate.com/5796085",
+   "s": "تعادل فريق الناشئين لكرة القدم بالنادي الأهلي مواليد 2009 مع نظيره بيراميدز بنتيجة 3-3، في المباراة التي جمعت الفريقين اليوم الإثنين، على ملعب الأهلي بمدينة نصر، ضمن منافسات الجولة…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:38:57+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/605/5/800x450o/735.webp"
+  },
+  {
+   "t": "الدوري السعودي، الهلال يتقدم على الرياض 3-0 في الشوط الأول",
+   "l": "https://www.vetogate.com/5796091",
+   "s": "تقدم الهلال على مضيفه الرياض بهدفين نظيفين، في الشوط الأول من اللقاء الذي يجمع الفريقين الآن، ضمن مواجهات الجولة التاسعة من الدوري السعودي",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:38:34+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/514/5/800x450o/397.webp"
+  },
+  {
+   "t": "فيفا تحت المجهر.. تحرّك مستقل لمراجعة إدارة الكرة العالمية",
+   "l": "https://www.alaraby.co.uk/sport/%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D8%AA%D8%AD%D8%B1%D9%91%D9%83-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+   "s": "يعتزم التحالف العالمي للنزاهة الرياضية (سيغا) إجراء مراجعة مستقلة للاتحاد الدولي لكرة القدم (فيفا) مطلع العام الجديد، في ظل الجدل الذي أحاط بإدارته",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-21T17:36:25+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2287631883.jpeg?h=a5f2f23a&itok=hRqjpK70"
+  },
+  {
+   "t": "الزمالك يعلن موعد توقيع عقد إنشاء فرع مدينة أسيوط الجديدة",
+   "l": "https://www.filgoal.com/articles/544633/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%B9%D9%82%D8%AF-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%81%D8%B1%D8%B9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:36:00+00:00",
+   "img": "/assets/imgs/types/8.png"
+  },
+  {
+   "t": "إنزاجي: حققنا 43 نقطة رغم الجزائيات المهدرة.. وأخّرنا استبدال بونو",
+   "l": "https://arriyadiyah.com/907641",
+   "s": "تغنّى الإيطالي سيموني إنزاجي، مدرب فريق الهلال الأول لكرة القدم، بالحصيلة النقطية التي حققها «الأزرق» في المباريات الـ 16 الأولى من دوري روشن السعودي، كاشفًا عن منحه اللاعبين إجازة…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-21T17:35:51+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/dc/0c/800_3c3d28f4e8.png"
+  },
+  {
+   "t": "النحل يوقف مباراة في بنين.. أغرب اقتحامات الحيوانات والحشرات للملاعب",
+   "l": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D9%86%D8%AD%D9%84-%D9%8A%D9%88%D9%82%D9%81-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A8%D9%86%D9%8A%D9%86-%D8%A3%D8%BA%D8%B1%D8%A8-%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8",
+   "s": "أدّى اجتياح أسراب من النحل أرض الملعب في مباراة لكرة القدم بدوري الدرجة الأولى في بنين، بين إسبوار سافالو ودجيفا إف سي إلى توقف اللقاء.",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-21T17:35:34+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2310364104.jpeg?h=a5f2f23a&itok=vJTTqscH"
+  },
+  {
+   "t": "غموض يحيط بمستقبل الإدارة.. تحديات مالية تواجه الاتفاق",
+   "l": "https://arriyadiyah.com/907642",
+   "s": "يواجه نادي الاتفاق صعوباتٍ ماليةً قد تحول دون حصوله على شهادة الكفاءة المالية خلال فترة التسجيل الشتوية للمرة الثانية تواليًا، في ظل تعدُّد التزاماته، وصعوبة الوفاء بها ضمن المهل ا…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-21T17:35:06+00:00",
+   "img": ""
+  },
+  {
+   "t": "زروقي أحسن لاعب وسط جزائري في الوقت الراهن",
+   "l": "https://www.echoroukonline.com/%d8%b2%d8%b1%d9%88%d9%82%d9%8a-%d8%a3%d8%ad%d8%b3%d9%86-%d9%84%d8%a7%d8%b9%d8%a8-%d9%88%d8%b3%d8%b7-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%88%d9%82%d8%aa-%d8%a7%d9%84%d8%b1",
+   "s": "الجزائريون يحبون أنيس حاج موسى جدا، ويتحسسون من لاعب الوسط رامز زروقي، اللاعب الخلوق المؤدي تكتيكيا والمستقر في مستواه، اللاعبان الناشطان في الدوري الهولندي تصادما أول أمس في مبارا…",
+   "src": "الشروق الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-21T17:34:04+00:00",
+   "img": "https://www.echoroukonline.com/wp-content/uploads/2024/11/uiuiuiui333.jpg"
+  },
+  {
+   "t": "مباريات الثلاثاء: الترجي 3 عصرا وبلوزداد والقبائل 9 مساء",
+   "l": "https://kora180.com/news/arab-matches-tuesday-dec22",
+   "s": "تشهد ملاعب الكرة العربية غدا الثلاثاء 22 ديسمبر 2026 جولة مزدحمة بالمباريات في عدة دوريات، أبرزها الدوري التونسي والجزائري والدوري السعودي للدرجة الأولى والدوري العماني، في يوم ينت…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:33:31+00:00",
+   "img": "https://kora180.com/assets/news/arab-matches-tuesday-dec22.jpg"
+  },
+  {
+   "t": "مركب ميلود هدفي بوهران.. مجلس الإدارة يجتمع لبحث سبل تطوير التسيير",
+   "l": "https://www.ennaharonline.com/%d9%85%d8%b1%d9%83%d8%a8-%d9%85%d9%8a%d9%84%d9%88%d8%af-%d9%87%d8%af%d9%81%d9%8a-%d8%a8%d9%88%d9%87%d8%b1%d8%a7%d9%86-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%8a%d8%ac/",
+   "s": "عقد مجلس إدارة مؤسسة تسيير المركب الأولمبي “ميلود هدفي” بوهران، اليوم الاثنين، اجتماعًا برئاسة عيسى بوشاقور، رئيس مجلس الإدارة، ممثلًا لوزير الرياضة، خُصّص لبحث عدد من الملفات المت…",
+   "src": "النهار الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-21T17:32:17+00:00",
+   "img": "https://www.ennaharonline.com/wp-content/uploads/2026/12/images-35.jpg"
+  },
+  {
+   "t": "نجوم حول تيفيز في مباراة تكريمية له على ملعب «لا بومبونيرا»",
+   "l": "https://aawsat.com/node/5355359",
+   "s": "ودّع كارلوس تيفيز ملاعب كرة القدم، مساء الأحد على ملعب «لا بومبونيرا» في بوينس آيرس، محاطاً بكثير من النجوم...",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-21T17:31:52+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1920449.jpeg.webp?VersionId=kWueFKUg3BDzUgl.lqRrSFP3iYHw5pVi"
+  },
+  {
+   "t": "بعد صيام 32 مباراة.. كنو يعود لمعانقة الشباك أمام الرياض 06:22 م",
+   "l": "https://www.yallakora.com/ksa-league/3040/news/578950/%d8%a8%d8%b9%d8%af-%d8%b5%d9%8a%d8%a7%d9%85-32-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%83%d9%86%d9%88-%d9%8a%d8%b9%d9%88%d8%af-%d9%84%d9%85%d8%b9%d8%a7%d9%86%d9%82%d8%a9-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%83-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:31:40.805414+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2022/9/6/محمد-كنو2022_9_6_19_52.webp"
+  },
+  {
+   "t": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+   "l": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+   "s": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key committ…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-21T17:30:40+00:00",
+   "img": "https://i.guim.co.uk/img/media/ea397c432e651656d349377dcc1cc3a89ecae8a0/484_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=14eba0b7b125724de0e8f49c3862f31a"
+  },
+  {
+   "t": "أكرد يختار البقاء وجينيزيو يتنفس الصعداء",
+   "l": "https://www.almountakhab.com/node/16234339",
+   "s": "تنفس أولمبيك مارسيليا",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-21T17:29:28+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17978741686y.jpg"
+  },
+  {
+   "t": "كاف يعلن حكم مباراة الزمالك ويانج أفريكانز بدورى الأبطال",
+   "l": "https://www.youm7.com/story/2026/12/21/%D9%83%D8%A7%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D9%83%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D9%8A%D8%A7%D9%86%D8%AC-%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%B2-%D8%A8%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84/7663665",
+   "s": "أعلن الاتحاد الأفريقي لكرة القدم «كاف» تعيين طاقم تحكيم سنغالي لإدارة مباراة الزمالك أمام يانج أفريكانز التنزاني، المقرر إقامتها 9 يناير المقبل..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:59.346193+00:00",
+   "img": "https://img.youm7.com/xlarge/20261219072101211_101.jpg"
+  },
+  {
+   "t": "عبد الناصر محمد ينهي جلسة الاستماع أمام لجنة الانضباط ويؤكد احترامه لمنظومة التحكيم",
+   "l": "https://www.youm7.com/story/2026/12/21/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D9%8A%D9%86%D9%87%D9%8A-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D8%A8%D8%A7%D8%B7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF/7663669",
+   "s": "انتهت اليوم الاثنين جلسة الاستماع التي عقدتها لجنة الانضباط باتحاد الكرة، برئاسة المستشار إيهاب عبد المطلب، مع عبد الناصر محمد مدير الكرة بنادي الزمالك",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:59.346049+00:00",
+   "img": "https://img.youm7.com/xlarge/202507231059235923.jpg"
+  },
+  {
+   "t": "بيراميدز فى الصدارة والأهلي وصيفًا.. ترتيب الدوري قبل انطلاق الجولة 12",
+   "l": "https://www.youm7.com/story/2026/12/21/%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%B5%D9%8A%D9%81%D9%8B%D8%A7-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9/7662923",
+   "s": "تترقب جماهير الكرة المصرية انطلاق منافسات الجولة الثانية عشرة من بطولة الدوري المصري الممتاز، وسط اشتعال المنافسة بين الأندية على مراكز المقدمة،",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:59.345856+00:00",
+   "img": "https://img.youm7.com/xlarge/20261218071508158_77.jpg"
+  },
+  {
+   "t": "7 أخبار رياضية لا تفوتك اليوم",
+   "l": "https://www.youm7.com/story/2026/12/21/7-%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D9%81%D9%88%D8%AA%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85/7663184",
+   "s": "شهدت الرياضة المصرية اليوم الإثنين، العديد من الأخبار المهمة وأبرزها، آخر تطورات حالة الخطيب.. تحسن نسبي ويغادر العناية المركزة اليوم..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:59.345713+00:00",
+   "img": "https://img.youm7.com/xlarge/202610081211271127_300.jpg"
+  },
+  {
+   "t": "كاف يحدد موعد وحكام مباراة الهلال السوداني وبيراميدز فى رواندا",
+   "l": "https://www.youm7.com/story/2026/12/21/%D9%83%D8%A7%D9%81-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D9%88%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%89-%D8%B1%D9%88%D8%A7%D9%86%D8%AF%D8%A7/7663691",
+   "s": "تلقى نادي بيراميدز إخطارًا من الاتحاد الأفريقي لكرة القدم \"كاف\" بشأن تحديد موعد وحكام مباراة الفريق أمام الهلال السوداني..",
+   "src": "اليوم السابع رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:59.345602+00:00",
+   "img": "https://img.youm7.com/xlarge/20261218071508158_77.jpg"
+  },
+  {
+   "t": "50 هدفًا وهز شباك كل منافسيه في إسبانيا.. حصاد مبابي في 2026 06:52 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/578955/50-%d9%87%d8%af%d9%81-%d8%a7-%d9%88%d9%87%d8%b2-%d8%b4%d8%a8%d8%a7%d9%83-%d9%83%d9%84-%d9%85%d9%86%d8%a7%d9%81%d8%b3%d9%8a%d9%87-%d9%81%d9%8a-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d8%ad%d8%b5%d8%a7%d8%af-%d9%85%d8%a8%d8%a7%d8%a8%d9%8a-%d9%81%d9%8a-2026",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:28:40.805459+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/21/gettyimages-2310223270-612x612-easy-resize-com2026_12_21_18_50.webp"
+  },
+  {
+   "t": "بمشاركة قمصان ومعتمد.. استئناف دبلومة حصول المدربين على الرخصة الإفريقية",
+   "l": "https://www.filgoal.com/articles/544632/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%82%D9%85%D8%B5%D8%A7%D9%86-%D9%88%D9%85%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A9-%D8%AD%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:27:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/386405_0.jpg"
+  },
+  {
+   "t": "انسوا دوري الأبطال، تفاصيل جلسة معتمد جمال مع لاعبي الزمالك",
+   "l": "https://www.vetogate.com/5796077",
+   "s": "عقد معتمد جمال، المدير الفني للفريق الأول لكرة القدم بنادي الزمالك، جلسة مع اللاعبين قبل انطلاق مران اليوم الإثنين الذي أقيم على الملعب الفرعي باستاد الدفاع الجوي، استعدادًا لمبارا…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:26:04+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/599/5/800x450o/463.webp"
+  },
+  {
+   "t": "يحتاج 12 مباراة.. ماذا ينتظر كريستنسن لتجنب فسخ عقده مع برشلونة؟ 07:06 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/578957/%d9%8a%d8%ad%d8%aa%d8%a7%d8%ac-12-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d9%86%d8%b3%d9%86-%d9%84%d8%aa%d8%ac%d9%86%d8%a8-%d9%81%d8%b3%d8%ae-%d8%b9%d9%82%d8%af%d9%87-%d9%85%d8%b9-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:25:40.805502+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/21/gettyimages-2307504300-612x612-easy-resize-com2026_12_21_19_4.webp"
+  },
+  {
+   "t": "إنزاغي: خسرت مباراة واحدة فقط من أصل 50 في الدوري السعودي",
+   "l": "https://aawsat.com/node/5355355",
+   "s": "أبدى الإيطالي سيموني إنزاغي، مدرب فريق الهلال، سعادته بالأداء الذي قدمه لاعبوه خلال مواجهة الرياض، التي انتهت بفوز فريقه برباعية نظيفة.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-21T17:25:13+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1920608.jpeg.webp?VersionId=jh3Zot21Pf.B_PFjVx83zNk97FLTnaMo"
+  },
+  {
+   "t": "طلعت يوسف: أتمنى أن يركز معتمد جمال على دوري أبطال أفريقيا",
+   "l": "https://www.vetogate.com/5796075",
+   "s": "قال طلعت يوسف، نجم الكرة المصرية والاتحاد السكندري، إنه يتمنى أن يركز معتمد جمال، المدير الفني للزمالك، على دوري أبطال أفريقيا.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:25:11+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/599/5/800x450o/163.webp"
+  },
+  {
+   "t": "Ollie Watkins confirms Manchester United and Tottenham interest and reveals January transfer stance",
+   "l": "https://talksport.com/football/4781671/man-united-ollie-watkins-al-hilal-transfer/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-21T17:24:11+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/LB-OFF-Ollie-Watkins-mu.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "Manchester United plot ambitious January move for Ollie Watkins as two Premier League clubs monitor situation",
+   "l": "https://talksport.com/football/4781671/man-united-ollie-watkins-al-hilal-transfer/",
+   "s": "",
+   "src": "talkSPORT",
+   "reg": "world",
+   "ts": "2026-12-21T17:24:11+00:00",
+   "img": "https://talksport.com/wp-content/uploads/2026/12/LB-OFF-Ollie-Watkins-mu.jpg?strip=all&amp;quality=100&amp;w=1920&amp;h=1080&amp;crop=1"
+  },
+  {
+   "t": "Mercato : ça avance sérieusement pour Rayan Aït-Nouri !",
+   "l": "https://www.dzfoot.com/verts-deurope/mercato-ca-avance-serieusement-pour-rayan-ait-nouri-303744.html",
+   "s": "En manque de temps de jeu à Manchester City, Rayan Aït-Nouri pourrait profiter du mercato hivernal pour donner un nouveau souffle à sa carrière. La piste italienne prend de plus en…",
+   "src": "DZfoot",
+   "reg": "africa",
+   "ts": "2026-12-21T17:23:52+00:00",
+   "img": "https://www.dzfoot.com/wp-content/uploads/2026/10/ICONSPORT_374539_0039.jpg"
+  },
+  {
+   "t": "سباقات الخيل.. إيقافات.. غرامات وعقوبات انضباطية للخيالين والمدربين",
+   "l": "https://arriyadiyah.com/907640",
+   "s": "أصدرت لجنة السباق والتحكيم في ميدان الملك عبد العزيز للفروسية مجموعة من القرارات الانضباطية بحق عدد من الخيالة والمدربين، على خلفية المخالفات التي شهدها الحفلان الـ39 والـ40 ضمن مو…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-21T17:23:24+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/cd/b6/800_ce6a1f1951.png"
+  },
+  {
+   "t": "محمد صلاح يقود هجوم طرابزون سبور أمام كوجالي بالدوري التركي 06:06 م",
+   "l": "https://www.yallakora.com/turkish-super-lig/3039/news/578946/%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d9%84%d8%a7%d8%ad-%d9%8a%d9%82%d9%88%d8%af-%d9%87%d8%ac%d9%88%d9%85-%d8%b7%d8%b1%d8%a7%d8%a8%d8%b2%d9%88%d9%86-%d8%b3%d8%a8%d9%88%d8%b1-%d8%a3%d9%85%d8%a7%d9%85-%d9%83%d9%88%d8%ac%d8%a7%d9%84%d9%8a-%d8%a8%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:22:40.805542+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/22/image-2026-11-22t203536-4922026_11_22_20_37.webp"
+  },
+  {
+   "t": "تجريبيا.. صغار أخضر اليد يواجهون مصر",
+   "l": "https://arriyadiyah.com/907639",
+   "s": "يخوض المنتخب السعودي لكرة اليد لفئة الأشبال مواجهتين تجريبيتين أمام نظيره المصري، الثلاثاء والأربعاء، ضمن معسكره الخارجي المنظم حاليًا في مصر، والمستمر حتى 26 ديسمبر الجاري، استعدا…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-21T17:21:56+00:00",
+   "img": ""
+  },
+  {
+   "t": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+   "l": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+   "s": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the h…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-21T17:20:40+00:00",
+   "img": "https://i.guim.co.uk/img/media/c1f7e46eda62fde1cac2984eb43ce7bd8f844543/0_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=61fef4c4034ae8adeb4a5d8adda3ac54"
+  },
+  {
+   "t": "تصعيد لاعب جديد في مران الزمالك استعدادًا لمواجهة طلائع الجيش",
+   "l": "https://www.vetogate.com/5796079",
+   "s": "عقد معتمد جمال المدير الفني للفريق الأول لكرة القدم بنادي الزمالك جلسة مع اللاعبين قبل انطلاق مران اليوم الاثنين الذي أقيم على الملعب الفرعي باستاد الدفاع الجوي، استعدادًا لمباراة…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:20:23+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/598/5/800x450o/446.webp"
+  },
+  {
+   "t": "طرابزون سبور 0-0 كوجالي سبور.. محاولات مبكرة من صلاح",
+   "l": "https://www.yallakora.com/turkish-super-lig/3039/news/578956/%d8%b7%d8%b1%d8%a7%d8%a8%d8%b2%d9%88%d9%86-%d8%b3%d8%a8%d9%88%d8%b1-0-0-%d9%83%d9%88%d8%ac%d8%a7%d9%84%d9%8a-%d8%b3%d8%a8%d9%88%d8%b1-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d9%85%d8%a8%d9%83%d8%b1%d8%a9-%d9%85%d9%86-%d8%b5%d9%84%d8%a7%d8%ad",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-21T17:20:05.380421+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/10/15/trabzon2026_10_15_21_37.webp"
+  },
+  {
+   "t": "الدوري السعودي: الهلال يكتسح الرياض وينفرد بالصدارة",
+   "l": "https://aawsat.com/node/5355350",
+   "s": "انفرد الهلال بصدارة الدوري السعودي لكرة القدم للمحترفين بعدما تغلب 4-صفر على مضيفه الرياض اليوم الاثنين في مباراة مؤجلة من الجولة التاسعة.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-21T17:18:28+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1920583.jpeg.webp?VersionId=OXakBjAMW5kV5hmv7D6tmKYvnG1xNvrt"
+  },
+  {
    "t": "Okowa Commends Nigerian Athletes, Coaches At AFN Virtual 2026 Congress",
    "l": "https://www.completesports.com/okowa-commends-nigerian-athletes-coaches-at-afn-virtual-2026-congress/",
    "s": "Athletics Federation of Nigeria (AFN) President, Chief Tonobok Okowa, has hailed 2026 as a rewarding year for Nigerian track and field, applauding the nation’s athletes for making…",
