@@ -2,6 +2,483 @@
  "date": "2026-12-27",
  "items": [
   {
+   "t": "عمراني: “قدمنا أسوأ مباراة منذ إشرافي على أولمبيك أقبو”",
+   "l": "https://www.ennaharonline.com/%d8%b9%d9%85%d8%b1%d8%a7%d9%86%d9%8a-%d9%82%d8%af%d9%85%d9%86%d8%a7-%d8%a3%d8%b3%d9%88%d8%a3-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%85%d9%86%d8%b0-%d8%a5%d8%b4%d8%b1%d8%a7%d9%81%d9%8a-%d8%b9/",
+   "s": "اعتبر مدرب أولمبيك أقبو، عبد القادر عمراني، بأن فريقه قدم أسوأ مبارياته ضد شباب بلوزداد، منذ توليه العارضة الفنية للنادي. وصرّح عمراني، عقب هزيمة أمس السبت بنتيجة (2-1)، أمام شباب…",
+   "src": "النهار الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-27T09:46:19+00:00",
+   "img": "https://www.ennaharonline.com/wp-content/uploads/2026/07/amr.png"
+  },
+  {
+   "t": "لوزان: جزر الكناري تستحق استضافة مباريات مونديال 2030",
+   "l": "https://aawsat.com/node/5357301",
+   "s": "أكد رئيس الاتحاد الإسباني لكرة القدم، رافائيل لوزان، أن جزر الكناري تستحق أن تكون ضمن المناطق المستضيفة لنهائيات كأس العالم 2030.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-27T09:44:27+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1926346.jpeg.webp?VersionId=uq9E_flCH0ltlGUaRD1P5XjSAsb.xqVa"
+  },
+  {
+   "t": "خبر في الجول - أندية دوري المحترفين تعقد اجتماعا لبحث عدة مطالب",
+   "l": "https://www.filgoal.com/articles/544996/%D8%AE%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%AA%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D9%84%D8%A8%D8%AD%D8%AB-%D8%B9%D8%AF%D8%A9-%D9%85%D8%B7%D8%A7%D9%84%D8%A8",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:44:00+00:00",
+   "img": "/assets/imgs/types/3.png"
+  },
+  {
+   "t": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+   "l": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+   "s": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+   "src": "ESPN Soccer",
+   "reg": "world",
+   "ts": "2026-12-27T09:43:35+00:00",
+   "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761573_1296x729_16%2D9.jpg"
+  },
+  {
+   "t": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+   "l": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+   "s": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+   "src": "ESPN Soccer",
+   "reg": "world",
+   "ts": "2026-12-27T09:43:35+00:00",
+   "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763808_1296x729_16%2D9.jpg"
+  },
+  {
+   "t": "رضائي: لن نسمح بتحقيق أهداف واشنطن الرامية إلى تقويض علاقات إيران مع العراق",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=dd400a9b-5bda-4401-8d1d-ca010afd443b",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:40:38.414304+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Other/original/2س21يء12ض11111111111111111يء2.JPG"
+  },
+  {
+   "t": "شوبير عن أزمة السوبر: الأهلي مش خايف من بيراميدز.. الأهلي خايف على نفسه",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=2737d83e-8fcf-4cb4-bf9a-b50c1823beab",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:31:38.414373+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/elkhatib-ahmed-shobeir.jpg"
+  },
+  {
+   "t": "إنبي يواجه البنك الأهلي في صراع تحسين المراكز بالدوري",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=94d4fed1-a56f-4e09-9126-b5aaeaf6d6d4",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:28:38.414393+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/hfhdghdghgh.jpg"
+  },
+  {
+   "t": "بعد الاعتذار: البطولة تقام في الدوحة والأهلي يبني موقفه القانوني",
+   "l": "https://www.ahly.online/97757",
+   "s": "البطولة لم تُلغَ، بحسب ما نشرته الصحف المصرية صباح الأحد: اليوم السابع والنهار والجزيرة نقلت أن اتحاد الكرة لا ينوي إلغاء كأس السوبر المصري، وأن الدوحة ستحتضنها في النافذة من 26 إل…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:22:29+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97757_L.webp"
+  },
+  {
+   "t": "بن شرقي بالأرقام: 11 مساهمة في 18 مباراة وبطاقة كاملة",
+   "l": "https://www.ahly.online/97756",
+   "s": "عبارة «أشرف بن شرقي» هي أعلى عبارة مرتبطة باللاعب على جوجل مصر هذا الأسبوع، وأكثر ما يتفرع منها أسئلة مباشرة: جنسيته، وسنه، وعدد أهدافه مع الأهلي. هذا ملف يجيب عن الأسئلة الثلاثة ب…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:21:22+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97756_L.webp"
+  },
+  {
+   "t": "زيزو: 7 أهداف في 18 مباراة.. فلماذا ما زال محل انتقاد؟",
+   "l": "https://www.ahly.online/97755",
+   "s": "أرقام أحمد سيد زيزو مع الأهلي هذا الموسم تتحدث عن تحسّن، والانتقادات التي يتعرض لها تتحدث عن شيء آخر. الفصل بينهما يبدأ من الأرقام نفسها: 18 مباراة في كل البطولات، 1194 دقيقة مشارك…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:20:14+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97755_L.webp"
+  },
+  {
+   "t": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
+   "l": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-27T09:19:00+00:00",
+   "img": "https://e2.365dm.com/26/12/1920x1080/skysports-ramsey-oxford_7441578.jpg?20261226102857"
+  },
+  {
+   "t": "واقعة سيراميكا: 2-2 ونقطتان وعقوبتان",
+   "l": "https://www.ahly.online/97754",
+   "s": "في ختام الجولة الثانية عشرة من الدوري المصري، خرج الأهلي من مباراة سيراميكا كليوباترا بنقطة واحدة، لكنه خرج منها أيضًا ببطاقتين حمراوين وعقوبتين. المباراة التي أقيمت على استاد المق…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:18:58+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97754_L.webp"
+  },
+  {
+   "t": "Yanga boss on Lorch: 'We have signed the best player in Africa'",
+   "l": "https://www.kickoff.com/psl/sa-players-abroad/young-africans-hails-thembinkosi-lorch-signing",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-27T09:16:46+00:00",
+   "img": "https://cdn.kickoff.com/News/532613/3/72d2dd9b-a8cc-41a4-b22a-98d4aee05354.jpg"
+  },
+  {
+   "t": "موعد مباراة الأهلي والاتحاد السكندري والقناة الناقلة",
+   "l": "https://www.vetogate.com/5799559",
+   "s": "يستعد الأهلي لمواجهة الاتحاد السكندري في الدوري المصري الممتاز بعد تعادله مع سيراميكا كليوباترا.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:16:31+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/606/0/800x450o/961.webp"
+  },
+  {
+   "t": "تقرير لايف ستايل 2026 في مصر: كيف تغيّرت حياة الناس اليومية؟",
+   "l": "https://www.koon24.com/31819",
+   "s": "تقرير لايف ستايل 2026 في مصر: العيش الطويل والصحي والعمل عن بعد تغير مفهوم لايف ستايل في مصر خلال 2026 بشكل واضح. لم يعد الهدف هو الظهور بمظهر مثالي على السوشيال ميديا، بل بناء حيا…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:15:46+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31819_L.webp"
+  },
+  {
+   "t": "شوبير: صفقة عمرو قلاوة للأهلي حُسمت.. والإعلان خلال أيام",
+   "l": "https://www.ahly.online/97752",
+   "s": "أعاد الإعلامي أحمد شوبير ملف انتقال عمرو قلاوة، لاعب وسط سيراميكا كليوباترا، إلى الأهلي، بعدما قال إن النادي أنهى صفقة ضم اللاعب، وإن الإعلان عنها متوقع خلال خمسة أيام. ولم يصدر إع…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:12:28+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97752_L.webp"
+  },
+  {
+   "t": "تقرير تمكين المرأة المصرية 2026",
+   "l": "https://www.koon24.com/31817",
+   "s": "تقرير تمكين المرأة المصرية 2026: من التعلم إلى الريادة والشمول المالي أصبح تمكين المرأة المصرية في 2026 ملفا اقتصاديا بامتياز، وليس مجرد ملف اجتماعي. القمة والتشريعات والتمويلات كل…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:11:17+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31817_L.webp"
+  },
+  {
+   "t": "مواعيد مباريات اليوم.. بيراميدز ضد الزمالك.. يونايتد أمام نوتنجهام.. وأرسنال يواجه كريستال بالاس 10:05 ص",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/579759/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a8%d9%8a%d8%b1%d8%a7%d9%85%d9%8a%d8%af%d8%b2-%d8%b6%d8%af-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af-%d8%a3%d9%85%d8%a7%d9%85-%d9%86%d9%88%d8%aa%d9%86%d8%ac%d9%87%d8%a7%d9%85-%d9%88%d8%a3%d8%b1%d8%b3%d9%86%d8%a7%d9%84-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84-%d8%a8%d8%a7%d9%84%d8%a7%d8%b3",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:10:37.775072+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/4/23/الزمالك-وبيراميدز2026_4_23_21_14.webp"
+  },
+  {
+   "t": "تقرير الصحة في مصر 2026: التأمين الشامل والكشف المبكر ومواجهة السمنة والسكري",
+   "l": "https://www.koon24.com/31816",
+   "s": "تقرير الصحة في مصر 2026: التأمين الشامل والكشف المبكر ومواجهة السمنة والسكري وضعت مصر الصحة في 2026 على رأس أولوياتها، بين التوسع في التأمين الصحي الشامل، والكشف المبكر عن الأمراض…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:10:23+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31816_L.webp"
+  },
+  {
+   "t": "تقرير الأهلي 2026: جدول المباريات والميركاتو وصراع الدوري والكونفدرالية",
+   "l": "https://www.ahly.online/97751",
+   "s": "تقرير الأهلي 2026: جدول المباريات والميركاتو وصراع الدوري والكونفدرالية يعيش الأهلي في ديسمبر 2026 واحدا من أكثر شهور الموسم ازدحاما، بين ضغط الدوري المصري وطموح الكونفدرالية الإفر…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:09:13+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97751_L.webp"
+  },
+  {
+   "t": "44 ميدالية للجزائر في بطولة شمال إفريقيا لرفع الأثقال",
+   "l": "https://www.ennaharonline.com/44-%d9%85%d9%8a%d8%af%d8%a7%d9%84%d9%8a%d8%a9-%d9%84%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%81%d9%8a-%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%b4%d9%85%d8%a7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7/",
+   "s": "اختتم المنتخب الوطني لرفع الأثقال مشاركته في بطولة شمال إفريقيا لفئتي أقل من 14 و17 سنة، التي أقيمت بطرابلس الليبية ما بين الـ23 والـ27 ديسمبر الجاري، برصيد 44 ميدالية. ونجحت النخب…",
+   "src": "النهار الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-27T09:07:39+00:00",
+   "img": "https://www.ennaharonline.com/wp-content/uploads/2026/12/980890950_1176467242078229_9211338926538420741_n.jpg"
+  },
+  {
+   "t": "الأهلي يعلن.. رفض إعارة إمام عاشور إلى التعاون.. وإغلاق الملف نهائيًا 11:09 م",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/579732/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%8a%d8%b9%d9%84%d9%86-%d8%b1%d9%81%d8%b6-%d8%a5%d8%b9%d8%a7%d8%b1%d8%a9-%d8%a5%d9%85%d8%a7%d9%85-%d8%b9%d8%a7%d8%b4%d9%88%d8%b1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d9%88%d8%a5%d8%ba%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%85%d9%84%d9%81-%d9%86%d9%87%d8%a7%d8%a6%d9%8a-%d8%a7",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:07:37.775112+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/2/352026_11_2_0_13.webp"
+  },
+  {
+   "t": "رامز جلال يبدأ تصوير مقالب رمضان 2027 في السعودية.. وخماسي الأهلي في قائمة الضيوف",
+   "l": "https://www.koon24.com/31815",
+   "s": "بدأ الفنان رامز جلال تصوير موسم جديد من برنامج المقالب الذي يقدمه في رمضان، والمقرر عرضه في موسم رمضان 2027، في المملكة العربية السعودية، بحسب ما ذكرته «القاهرة 24» نقلًا عن مصادره…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:07:21+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31815_L.webp"
+  },
+  {
+   "t": "تقرير التعليم في مصر 2026: البكالوريا المصرية و126 جامعة واستثمارات 84 مليار جنيه",
+   "l": "https://www.koon24.com/31814",
+   "s": "تقرير التعليم في مصر 2026: البكالوريا المصرية و126 جامعة واستثمارات 84 مليار جنيه شهد التعليم في مصر في 2026 تحولا كبيرا، مع بدء تطبيق نظام البكالوريا المصرية، وزيادة الاستثمارات ف…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:07:13+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31814_L.webp"
+  },
+  {
+   "t": "موعد والقناة الناقلة لمباراة بيراميدز ضد الزمالك",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/579758/%d9%85%d9%88%d8%b9%d8%af-%d9%88%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d9%82%d9%84%d8%a9-%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a8%d9%8a%d8%b1%d8%a7%d9%85%d9%8a%d8%af%d8%b2-%d8%b6%d8%af-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:05:44.167039+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/25/الزمالك-وبيراميدز2026_12_25_21_58.webp"
+  },
+  {
+   "t": "PSG ready to send opening offer for Yildiz as Juventus set asking price",
+   "l": "https://football-italia.net/psg-opening-offer-yildiz-juventus-ask-price/",
+   "s": "Multiple sources claim that PSG have opened informal talks with Juventus over Kenan Yildiz, and...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-27T09:04:40+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/08/Kenan-Yildiz-control.jpg"
+  },
+  {
+   "t": "مدرب الاتحاد السكندري ليلا كورة: سنلعب مباراة الأهلي بحالة معنوية عالية 01:29 ص",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/579753/%d9%85%d8%af%d8%b1%d8%a8-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d9%83%d9%86%d8%af%d8%b1%d9%8a-%d9%84%d9%8a%d9%84%d8%a7-%d9%83%d9%88%d8%b1%d8%a9-%d8%b3%d9%86%d9%84%d8%b9%d8%a8-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d8%a8%d8%ad%d8%a7%d9%84%d8%a9-%d9%85%d8%b9%d9%86%d9%88%d9%8a%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:04:37.775154+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/27/1-easy-resize-com-2-2026_12_27_1_21.webp"
+  },
+  {
+   "t": "صباحك أوروبي.. بايرن يستهدف راشفورد.. غضب إيراولا.. ومصير أرنولد",
+   "l": "https://www.yallakora.com/epl/3033/news/579757/%d8%b5%d8%a8%d8%a7%d8%ad%d9%83-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d8%a8%d8%a7%d9%8a%d8%b1%d9%86-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b1%d8%a7%d8%b4%d9%81%d9%88%d8%b1%d8%af-%d8%ba%d8%b6%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%88%d9%84%d8%a7-%d9%88%d9%85%d8%b5%d9%8a%d8%b1-%d8%a3%d8%b1%d9%86%d9%88%d9%84%d8%af",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T09:02:44.167072+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/8/12/vhat2026_8_12_10_49.webp"
+  },
+  {
+   "t": "تقارير قطرية: الدوحة تستضيف السوبر المصري حتى بعد اعتذار الأهلي",
+   "l": "https://www.yallakora.com/egyptian-super-cup/3067/news/579742/%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d8%ad%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d8%b3%d9%88%d8%a8%d8%b1-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d8%ad%d8%aa%d9%89-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b9%d8%aa%d8%b0%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:59:44.167105+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2025/11/9/579009636-1423942955763139-5109643120065595619-n2025_11_9_15_29.webp"
+  },
+  {
+   "t": "البطولة الشتوية للسباحة.. صيود ومجاهد يتألقان ويحطمان الأرقام",
+   "l": "https://www.ennaharonline.com/%d8%a7%d9%84%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%b4%d8%aa%d9%88%d9%8a%d8%a9-%d9%84%d9%84%d8%b3%d8%a8%d8%a7%d8%ad%d8%a9-%d8%b5%d9%8a%d9%88%d8%af-%d9%88%d9%85%d8%ac%d8%a7%d9%87%d8%af-%d9%8a/",
+   "s": "شهدت البطولة الوطنية الشتوية للسباحة، الجارية بوهران في الفترة ما بين الـ26 والـ30 ديسمبر الجاري، تألق الثنائي جواد صيود ونسرين مجاهد. ونجح صيود، في تحسين رقمين شخصيين في يوم واحد.…",
+   "src": "النهار الجزائرية",
+   "reg": "africa",
+   "ts": "2026-12-27T08:55:13+00:00",
+   "img": "https://www.ennaharonline.com/wp-content/uploads/2026/12/984500276_2229663227624577_7104070512803314567_n.jpg"
+  },
+  {
+   "t": "PSL club boss: We will only sell if Man United sell",
+   "l": "https://www.kickoff.com/psl/motsepe-foundation-championship/lister-makatoane-leicesterford-city-is-not-for-sale",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-27T08:53:57+00:00",
+   "img": "https://cdn.kickoff.com/News/532420/3/d4cb8646-e2b0-4716-9651-55b4f3e53bbc.jpg"
+  },
+  {
+   "t": "CAF Hails Aluko After Becoming First African Manager In EPL",
+   "l": "https://www.completesports.com/caf-hails-aluko-after-becoming-first-african-manager-in-epl/",
+   "s": "The Confederation of African Football (CAF) has hailed former Nigeria international Sone Aluko after he became the first African manager to take charge of a Premier League match, c…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-27T08:53:49+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/IMG_1300.jpeg"
+  },
+  {
+   "t": "تشيلسي يبحث عن استعادة الانتصارات أمام كوفنتري سيتي بالدوري الإنجليزي",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=21a4a6f5-8122-4cce-b4fc-6cac7c52da67",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:53:44.568070+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/sdfqwef23adwsqdwsaxz.jpg"
+  },
+  {
+   "t": "Done Deal: Senong Renews FC Platinum Contract!",
+   "l": "https://www.soccerladuma.co.za/psl/sa-players-abroad/thabo-senong-contract-extension",
+   "s": "South African coach Thabo Senong will stay on as head coach of Zimbabwean club FC Platinum after signing a new deal.",
+   "src": "Soccer Laduma",
+   "reg": "africa",
+   "ts": "2026-12-27T08:51:23+00:00",
+   "img": "https://cdn.soccerladuma.co.za/News/532597/3/aa6471e8-216d-4b3d-b9a1-fedc58a3bc1b.jpg"
+  },
+  {
+   "t": "النصر يستهدف حسم التأهل أمام الوصل في دوري أبطال آسيا للنخبة",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=23ff5270-ca1e-45c2-8f55-15772cdeaf12",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:50:44.568090+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/مخهسعني.jpg"
+  },
+  {
+   "t": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
+   "l": "https://football-italia.net/maresca-donnarumma-rest-latest-howler/",
+   "s": "Manchester City coach Enzo Maresca admits Gianluigi Donnarumma might need ‘rest’ after making another mistake...",
+   "src": "Football Italia",
+   "reg": "world",
+   "ts": "2026-12-27T08:49:56+00:00",
+   "img": "https://icdn.football-italia.net/wp-content/uploads/2026/12/newcastle-united-v-manchester-city-premier-league-2026-27-1.jpg"
+  },
+  {
+   "t": "مانشستر يونايتد يسعى للهروب من قاع الدوري أمام نوتنجهام فورست",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=27122026&id=630a70bb-d431-40fa-9a39-41925bac1073",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:47:44.568109+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/نتاسلينسي.jpg"
+  },
+  {
+   "t": "الأهلي السعودي: بوسيتش يبقى لنيوم وبوندارينكو ضحية يناير",
+   "l": "https://www.ahly.online/97750",
+   "s": "الأهلي السعودي بوسيتش لن يرحل الآن، بعدما قررت إدارة النادي تأجيل حسم مصير المدرب الهولندي مارينو بوسيتش لحين تولي الإنجليزي لورانس ستيوارت مهام المدير الرياضي، مع تصاعد المطالبات…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:46:54+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97750_L.webp"
+  },
+  {
+   "t": "Former All Black Akira Ioane, ex-Bulls player punished after Japan brawl",
+   "l": "https://www.kickoff.com/rugby/international-news/akira-ioane-and-ex-bulls-player-punished-after-japan-incident",
+   "s": "Akira Ioane and former Bulls player Ryno Pieterse receive 20-day suspensions after a Japan brawl, while coach Ross Filipo is handed a seven-day ban.",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-27T08:45:31+00:00",
+   "img": "https://cdn.kickoff.com/News/532615/3/d93caa9a-8fea-4cf2-99d3-31db189fe521.png"
+  },
+  {
+   "t": "مصر تستقبل 19 مليون سائح في 11 شهرًا.. وتستهدف 20 مليونًا بنهاية 2026",
+   "l": "https://www.koon24.com/31812",
+   "s": "استقبلت مصر نحو 19 مليون سائح حتى نهاية نوفمبر 2026، مع توقعات ببلوغ 20 مليون سائح بنهاية العام الحالي، بحسب ما أعلنه أحمد يوسف، الرئيس التنفيذي لهيئة تنشيط السياحة، في تصريحات لإذ…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:45:28+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31812_L.webp"
+  },
+  {
+   "t": "Chohan to have surgery on facial fracture after team-mate collision",
+   "l": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+   "s": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisba…",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-27T08:45:11+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7206/live/07121b90-012d-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "t": "ماريسكا: لا يمكننا الاستمرار في استقابل الأهداف السخيفة.. وأفكر بإراحة دوناروما",
+   "l": "https://www.filgoal.com/articles/544995/%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%84%D8%A7-%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%B3%D8%AE%D9%8A%D9%81%D8%A9-%D9%88%D8%A3%D9%81%D9%83%D8%B1-%D8%A8%D8%A5%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:45:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/383519_0.jpg"
+  },
+  {
+   "t": "الكاف يحتفي بألوكو.. أول مدرب أفريقي يقود فريقا في الدوري الإنجليزي",
+   "l": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d9%83%d8%a7%d9%81-%d9%8a%d8%ad%d8%aa%d9%81%d9%8a-%d8%a8%d8%a3%d9%84%d9%88%d9%83%d9%88-%d8%a3%d9%88%d9%84-%d9%85%d8%af%d8%b1%d8%a8-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a?traffic_source=rss",
+   "s": "أصبح النيجيري سوني ألوكو أول مدرب أفريقي في تاريخ الدوري الإنجليزي الممتاز، ويبدأ مهمته المؤقتة مع إيبسويتش بتعادل سلبي أمام برينتفورد.",
+   "src": "الجزيرة نت - رياضة",
+   "reg": "arab",
+   "ts": "2026-12-27T08:44:33+00:00",
+   "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/getty_6b30f8c920-1798371529.jpg?resize=1920%2C1440"
+  },
+  {
+   "t": "الاتحاد للطيران تعلق رحلات الرياض والدمام حتى 20 يناير.. وجدة تعمل طبيعيًا",
+   "l": "https://www.koon24.com/31811",
+   "s": "الاتحاد للطيران بوينج 787 دريملاينر بعد الإقلاع —",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:44:23+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31811_L.webp"
+  },
+  {
+   "t": "تأشيرة السياحة السعودية 90 يومًا بدلًا من 30 والرسوم 300 ريال",
+   "l": "https://www.koon24.com/31810",
+   "s": "تأشيرة السياحة السعودية أصبحت تتيح إقامة تصل إلى 90 يوما لحامل تأشيرة الدخول لمرة واحدة، بدلا من 30 يوما فقط، بعد نشر لائحة تأشيرة الزيارة لغرض السياحة في الجريدة الرسمية أم القرى…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:43:23+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31810_L.webp"
+  },
+  {
+   "t": "تجديد بن شرقي الأهلي: الخلاف الوحيد مدة العقد وليس الراتب",
+   "l": "https://www.ahly.online/97748",
+   "s": "تجديد بن شرقي الأهلي دخل مرحلة الجلسة الحاسمة، بعدما تستعد إدارة النادي لعقد اجتماع خاص مع وكيل أعمال الجناح المغربي أشرف بن شرقي لحسم ملف التجديد، وسط تقارير متباينة حول مدة العقد…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:42:14+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97748_L.webp"
+  },
+  {
+   "t": "الغرافة والأهلي القطري وجهًا لوجه في ختام المرحلة الأولى لكأس QSL",
+   "l": "https://www.ahly.online/97749",
+   "s": "الصورة: الموقع الرسمي للنادي الأهلي القطري يلتقي الغرافة مع الأهلي القطري مساء اليوم الأحد 27 ديسمبر 2026، في الجولة الرابعة والأخيرة من المرحلة الأولى لبطولة كأس QSL، على ملعب الغ…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:42:06+00:00",
+   "img": "http://media.ahly.online/img/26/12/27/97749_L.webp"
+  },
+  {
+   "t": "محمد عبد المنعم: كنت سأستمر مع الأهلي في هذه الحالة.. ورحلت من الباب الكبير 01:04 ص",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/579752/%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d9%86%d8%b9%d9%85-%d9%83%d9%86%d8%aa-%d8%b3%d8%a3%d8%b3%d8%aa%d9%85%d8%b1-%d9%85%d8%b9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%81%d9%8a-%d9%87%d8%b0%d9%87-%d8%a7%d9%84%d8%ad%d8%a7%d9%84%d8%a9-%d9%88%d8%b1%d8%ad%d9%84%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:41:44.167322+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/9/12026_11_9_14_47.webp"
+  },
+  {
+   "t": "اقتصاد الشارع.. ماذا يشغل المواطن قبل نهاية العام؟",
+   "l": "https://www.koon24.com/31809",
+   "s": "يظل ملف الأسعار في صدارة اهتمامات المواطنين مع اقتراب نهاية العام، خاصة أسعار السلع الغذائية الأساسية والدواجن والبيض واللحوم، وسط متابعة يومية لحركة الأسواق والمبادرات الحكومية لض…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:41:10+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31809_L.webp"
+  },
+  {
+   "t": "الحكومة تطلق الخطة التنفيذية الثانية للاستراتيجية الوطنية للسكان والتنمية",
+   "l": "https://www.koon24.com/31808",
+   "s": "تطلق وزارة الصحة والسكان في العاشرة صباح اليوم، بأحد فنادق القاهرة، الخطة التنفيذية الثانية للاستراتيجية الوطنية والخطة العاجلة للسكان والتنمية، تحت شعار من حاضر إلى مستقبل سكاني أ…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:40:18+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31808_L.webp"
+  },
+  {
+   "t": "فنادق مصر تقترب من 90% إشغال مع احتفالات رأس السنة",
+   "l": "https://www.koon24.com/31807",
+   "s": "يقترب إشغال فنادق مصر من 90 في المئة مع اقتراب احتفالات رأس السنة، في مؤشر قوي على تعافي القطاع السياحي وعودة الثقة في المقصد المصري. الرقم لا يقيس الغرف الممتلئة فقط، بل يقيس قدرة…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:39:19+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31807_L.webp"
+  },
+  {
+   "t": "صحة الشتاء.. قشرة الشعر وجفاف البشرة: ما تفعله وما تتجنبه",
+   "l": "https://www.koon24.com/31806",
+   "s": "مع انخفاض درجات الحرارة وزيادة برودة الطقس، تزداد شكاوى كثير من الناس من قشرة الشعر في الشتاء، وجفاف البشرة وهيشان الشعر، نتيجة الهواء البارد والاستحمام بالماء الساخن وقلة الترطيب.…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-27T08:38:19+00:00",
+   "img": "http://media.koon24.com/img/26/12/27/31806_L.webp"
+  },
+  {
    "t": "مواعيد مباريات الأحد 27 ديسمبر.. بيراميدز ضد الزمالك والدوري الإنجليزي",
    "l": "https://www.filgoal.com/articles/544994/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
    "s": "",
