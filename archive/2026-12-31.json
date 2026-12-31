@@ -2,6 +2,177 @@
  "date": "2026-12-31",
  "items": [
   {
+   "t": "كما كشف في الجول - الجونة يعلن تعيين عبد المقصود كمدرب للفريق",
+   "l": "https://www.filgoal.com/articles/545340/%D9%83%D9%85%D8%A7-%D9%83%D8%B4%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%82%D8%B5%D9%88%D8%AF-%D9%83%D9%85%D8%AF%D8%B1%D8%A8-%D9%84%D9%84%D9%81%D8%B1%D9%8A%D9%82",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-31T18:03:00+00:00",
+   "img": "/assets/imgs/types/8.png"
+  },
+  {
+   "t": "Frosinone : Ghedjemis révèle ce qui l’a convaincu de rester",
+   "l": "https://www.dzfoot.com/verts-deurope/frosinone-ghedjemis-revele-ce-qui-la-convaincu-de-rester-304019.html",
+   "s": "Farès Ghedjemis a vécu une période particulièrement mouvementée avant de changer de dimension en Italie. L'international algérien est revenu sur un épisode marquant de son parcours…",
+   "src": "DZfoot",
+   "reg": "africa",
+   "ts": "2026-12-31T18:00:42+00:00",
+   "img": "https://www.dzfoot.com/wp-content/uploads/2026/12/Ghedjemis-.jpg"
+  },
+  {
+   "t": "Five great Premier League free transfers, from Gullit to Okocha",
+   "l": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+   "s": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-31T18:00:02+00:00",
+   "img": "https://i.guim.co.uk/img/media/59b016898418546565c0234a36401adc3c182c75/31_71_1940_1552/master/1940.jpg?width=140&quality=85&auto=format&fit=max&s=e8f70cb95de63c9a1971b0d1755cf82b"
+  },
+  {
+   "t": "OpenAI تطلق Skydive تحكما صوتيا لماك وتوليد صوت في ChatGPT",
+   "l": "https://www.koon24.com/32275",
+   "s": "OpenAI تطلق Skydive تحكما صوتيا لأجهزة ماك، مع إتاحة توليد الصوت في ChatGPT وCodex لكل الخطط المدفوعة، في حزمة تحديثات جديدة ظهرت في 31 ديسمبر 2026. وتتيح الأداة الجديدة التحكم في…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:59:54+00:00",
+   "img": "http://media.koon24.com/img/26/12/31/32275_L.webp"
+  },
+  {
+   "t": "الأمريكتان في 2027: أمريكا ثابتة وكأس عالم للسيدات في البرازيل",
+   "l": "https://www.koon24.com/32274",
+   "s": "الأمريكتان في 2027 قارتان بسرعتين. صندوق النقد الدولي يتوقع نمو الاقتصاد الأمريكي 2.3 في المئة في 2026 و2.3 في المئة في 2027، وتراجع تضخمه من 3.6 إلى 2.8 في المئة. وفي المقابل تنمو…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:56:23+00:00",
+   "img": "http://media.koon24.com/img/26/12/31/32274_L.webp"
+  },
+  {
+   "t": "خريطة مواجهات ربع نهائي كأس مصر بعد خروج الزمالك وتأهل بيراميدز",
+   "l": "https://www.vetogate.com/5802839",
+   "s": "تعرف على مواجهات ربع نهائي كأس مصر 2026-2027 بعد خروج الزمالك، وجدول مباريات دور الثمانية، وموعد مباراة الأهلي وبتروجيت غدًا والفائز المنتظر لمواجهة المقاولون العرب.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:55:54+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/600/6/800x450o/84.webp"
+  },
+  {
+   "t": "مواعيد الأهلي في كأس العاصمة: إنبي 12 يناير والجونة 20 يناير",
+   "l": "https://www.ahly.online/97853",
+   "s": "قررت رابطة الأندية المصرية المحترفة تعديل مواعيد الجولتين الرابعة والخامسة من دور المجموعات في كأس عاصمة مصر، بحسب بيان لجنة المسابقات الصادر في 30 ديسمبر، وهو التعديل الذي يخص الأ…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:53:24+00:00",
+   "img": "http://media.ahly.online/img/26/12/31/97853_L.webp"
+  },
+  {
+   "t": "قائمة الأهلي لمواجهة بتروجت في كأس مصر الجمعة في الخامسة مساء",
+   "l": "https://www.ahly.online/97854",
+   "s": "أعلن الأهلي قائمته لمواجهة بتروجت (منتخب السويس) في دور الستة عشر لكأس مصر، غدا الجمعة في الخامسة مساء على استاد السلام، بعد المران الختامي ودخول الفريق معسكرا مغلقا. وجاءت القائمة…",
+   "src": "أهلي أونلاين",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:53:22+00:00",
+   "img": "http://media.ahly.online/img/26/12/31/97854_L.webp"
+  },
+  {
+   "t": "ثلاثية ترسخ تفوق الحزم على الخلود",
+   "l": "https://arriyadiyah.com/908273",
+   "s": "رسَّخ فريق الحزم الأول لكرة القدم هيمنته على سجل مواجهاته أمام الخلود في دوري روشن السعودي بالتغلُّب عليه 3ـ1 على ملعب النادي في الرس، مساء الخميس، لحساب الجولة الـ 17. وافتتح الهو…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T17:53:05+00:00",
+   "img": ""
+  },
+  {
+   "t": "في الرمق الأخير.. ضمك يقلبها على الجبلين",
+   "l": "https://arriyadiyah.com/908272",
+   "s": "قلبَ فريق ضمك الأول لكرة القدم تأخره بهدفٍ إلى انتصارٍ مثيرٍ بـ 2ـ1 على ضيفه الجبلين في المواجهة التي جمعتهما، الخميس، على ملعب مدينة الأمير سلطان بن عبد العزيز الرياضية في أبها ضم…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T17:51:54+00:00",
+   "img": ""
+  },
+  {
+   "t": "لماذا يترقب أندرلخت ولوهافر تعثر مفاوضات أنس زروري؟",
+   "l": "https://www.almountakhab.com/node/16234691",
+   "s": "يتصدر الجناح الدولي المغربي أنس زروري مشهد الترقب في سوق الانتقالات الشتوية المقبلة، بعدما تحولت مستوياته في البطولة الأمريكية إلى محور صراع كروي يمتد عبر ضفتي الأطلسي.",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-31T17:51:31+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17987394916j.jpg"
+  },
+  {
+   "t": "لماذا يترقب أندرلخت ولوهافر تعثر مفاوضات أنس الزروري؟",
+   "l": "https://www.almountakhab.com/node/16234691",
+   "s": "يتصدر الجناح الدولي المغربي أنس الزروري مشهد الترقب في سوق الانتقالات الشتوية المقبلة، بعدما تحولت مستوياته في الدوري الأمريكي إلى محور صراع كروي يمتد عبر ضفتي الأطلسي.",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-31T17:51:31+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17987394916j.jpg"
+  },
+  {
+   "t": "كورتوا يتعرض لإصابة في الكاحل خلال تدريبات الريال",
+   "l": "https://aawsat.com/node/5359006",
+   "s": "قال ريال مدريد، الخميس، إن حارس مرماه تيبو كورتوا تعرض لإصابة في الكاحل خلال التدريبات.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-31T17:51:28+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1931963.jpeg.webp?VersionId=tuA_jXyyEJlUp1XAHKLCHxjmVSmlZmpb"
+  },
+  {
+   "t": "غرامة على عدي الدباغ وجمهور الزمالك، عقوبات الجولة الـ13 من الدوري الممتاز",
+   "l": "https://www.vetogate.com/5802834",
+   "s": "أصدرت رابطة الأندية المصرية المحترفة عقوبات الجولة الثالثة عشرة من المرحلة الأولى لدوري ORA؛ وذلك طبقًا للائحة المسابقات ولائحة المخالفات والعقوبات ونظام ضبط الجودة لموسم 2026-2027…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:49:04+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/602/3/800x450o/691.webp"
+  },
+  {
+   "t": "\"لدينا مدرب متخصص للكرات الثابتة\".. الخشاب يكشف لـ في الجول كواليس هدفه في الزمالك",
+   "l": "https://www.filgoal.com/articles/545339/%D9%84%D8%AF%D9%8A%D9%86%D8%A7-%D9%85%D8%AF%D8%B1%D8%A8-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D9%84%D9%84%D9%83%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D8%A8%D8%AA%D8%A9-%D8%A7%D9%84%D8%AE%D8%B4%D8%A7%D8%A8-%D9%8A%D9%83%D8%B4%D9%81-%D9%84%D9%80-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D9%87%D8%AF%D9%81%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:49:00+00:00",
+   "img": "/assets/imgs/types/3.png"
+  },
+  {
+   "t": "كأس مصر: الزمالك يودّع مبكرا وبيراميدز يتأهل بصعوبة",
+   "l": "https://www.mosaiquefm.net/ar/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/1542191/%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%88%D8%AF-%D8%B9-%D9%85%D8%A8%D9%83%D8%B1%D8%A7-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%AA%D8%A3%D9%87%D9%84-%D8%A8%D8%B5%D8%B9%D9%88%D8%A8%D8%A9",
+   "s": "كأس مصر: الزمالك يودّع مبكرا وبيراميدز يتأهل بصعوبة",
+   "src": "موزاييك تونس",
+   "reg": "africa",
+   "ts": "2026-12-31T17:48:00+00:00",
+   "img": "https://content.mosaiquefm.net/uploads/content/large/1798739477.webp"
+  },
+  {
+   "t": "كأس مصر، بيراميدز بعشرة لاعبين يفوز على البنك الأهلي ويتأهل لربع النهائي",
+   "l": "https://www.vetogate.com/5802822",
+   "s": "فاز فريق بيراميدز على نظيره البنك الأهلي بنتيجة 1-0، في المباراة التي جمعتهما على استاد الدفاع الجوي، ضمن منافسات دور الـ16 من بطولة كأس مصر.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:47:46+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/606/6/800x450o/339.webp"
+  },
+  {
+   "t": "هواتف الذكاء الاصطناعي 52% في 2027 وسامسونج وآبل تبحثان",
+   "l": "https://www.koon24.com/32273",
+   "s": "تتوقع شركة كاونتربوينت للأبحاث، في تقديراتها الصادرة اليوم الخميس 31 ديسمبر، أن تصل هواتف الذكاء الاصطناعي إلى 52 في المئة من إجمالي شحنات الهواتف الذكية العالمية في 2027، مقابل 36…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-31T17:45:27+00:00",
+   "img": "http://media.koon24.com/img/26/12/31/32273_L.webp"
+  },
+  {
+   "t": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+   "l": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+   "s": "Forward cut ties with United in September Madrid confirm 16-year-old joining their academy Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed…",
+   "src": "The Guardian Football",
+   "reg": "world",
+   "ts": "2026-12-31T17:43:10+00:00",
+   "img": "https://i.guim.co.uk/img/media/adc6c12e02489d269f7154dd89cc70808dac1f08/529_331_3649_2918/master/3649.jpg?width=140&quality=85&auto=format&fit=max&s=7e332a010b175a2db793b8cb6e1cf3f2"
+  },
+  {
    "t": "الشريعي لـ في الجول: لن نرصد مكافآت بعد إقصاء الزمالك.. وسنستأنف على عقوبة كهربا",
    "l": "https://www.filgoal.com/articles/545338/%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A-%D9%84%D9%80-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%84%D9%86-%D9%86%D8%B1%D8%B5%D8%AF-%D9%85%D9%83%D8%A7%D9%81%D8%A2%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A5%D9%82%D8%B5%D8%A7%D8%A1-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%B3%D9%86%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%B9%D9%84%D9%89-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7",
    "s": "",
