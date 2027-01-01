@@ -2,6 +2,447 @@
  "date": "2026-12-31",
  "items": [
   {
+   "t": "Everton to open talks with Espanyol striker Fernandez",
+   "l": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+   "s": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-31T20:03:49+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "t": "هل حان وقت الرحيل؟ منصف بقرار خارج حسابات الأهلي للمباراة السادسة على التوالي",
+   "l": "https://www.vetogate.com/5802911",
+   "s": "يواصل منصف بقرار، لاعب الفريق الأول لكرة القدم بالنادي الأهلي، الغياب عن قائمة الفريق للمباراة السادسة على التوالي، بعدما خرج من حسابات الجهاز الفني بقيادة سامي قمصان خلال المواجها…",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T20:03:49+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/597/6/800x450o/789.webp"
+  },
+  {
+   "t": "مدرب التعاون: تغييرات الشوط الثاني صنعت الفارق",
+   "l": "https://aawsat.com/node/5359023",
+   "s": "أبدى الصربي فوك رازوفيتش، مدرب التعاون، رضاه عن نتيجة التعادل أمام الاتحاد 2 - 2، ضمن منافسات الدوري السعودي للمحترفين.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-31T20:03:07+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1932008.jpeg.webp?VersionId=dPiBGcdKYDcVOIVTqVVzMNDykoac0AFb"
+  },
+  {
+   "t": "«ديربيات» الدور الأول.. سيطرة زرقاء",
+   "l": "https://arriyadiyah.com/908302",
+   "s": "يتجدد الموعد بين فريق النصر الأول لكرة القدم وغريمه التقليدي للمرة الـ19 في تاريخ مبارياتهما بالدور الأول من دوري المحترفين عندما يلتقيان، الجمعة، على ملعب «الأول بارك» في قمة الجو…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T20:01:56+00:00",
+   "img": ""
+  },
+  {
+   "t": "بوبوفيتش أول أجنبي يقود أولسان",
+   "l": "https://arriyadiyah.com/908301",
+   "s": "أعلن أولسان هيونداي، المنافس في الدوري الكوري الجنوبي لكرة القدم، الخميس، تعيين توني بوبوفيتش، مدرب أستراليا السابق، مدربًا للفريق. وقاد بوبوفيتش المنتخب الأسترالي للأدوار الإقصائي…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T20:01:43+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/9c/f1/800_9cdbc43942.png"
+  },
+  {
+   "t": "4 أندية في \"الليغ 1\" تترقب إلياس بن صغير",
+   "l": "https://www.almountakhab.com/node/16234696",
+   "s": "دخل الدولي المغربي إلياس بن صغير (21 عاما) دائرة اهتمام 4 أندية في البطولة الفرنسية قبيل نافذة الانتقالات الشتوية، وفق ما أوردته مجلة \"سبورت بيلد\" الألمانية، حيث يبرز كل من ستاد ري…",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-31T20:01:26+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17987472866i.jpg"
+  },
+  {
+   "t": "الخليفي يحدد أهداف باريس سان جيرمان في 2027: سنواصل تجاوز الحدود",
+   "l": "https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%81%D9%8A-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%81%D9%8A-2027-%D8%B3%D9%86%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF",
+   "s": "وجه رئيس نادي باريس سان جيرمان الفرنسي، القطري ناصر الخليفي، رسالة إلى جماهير نادي العاصمة الفرنسية بمناسبة العام الجديد",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-31T19:59:33+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2218011337.jpeg?h=a5f2f23a&itok=BZnVyXcG"
+  },
+  {
+   "t": "رأس السنة في السعودية 2027: العلا من 900 إلى 2500 ريال للفرد",
+   "l": "https://www.koon24.com/32277",
+   "s": "السعودية تستقبل 2027 باحتفالات موزعة بين الصحراء والمدينة. حفلات العلا نفدت تذاكرها بأسعار بين 900 و1500 ريال، وعشاء «إنترستلر العلا» في مرايا بـ2500 ريال للفرد، بينما تنتظر الرياض…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:59:05+00:00",
+   "img": "http://media.koon24.com/img/26/12/31/32277_L.webp"
+  },
+  {
+   "t": "الأهلي يختتم استعداداته لمباراة بتروجت في كأس مصر",
+   "l": "https://www.vetogate.com/5802909",
+   "s": "اختتم الفريق الأول لكرة القدم بالنادي استعداداته لمباراة منتخب السويس بتروجت، التي من المقرر أن تجمع الفريقين غدًا الجمعة، ضمن منافسات دور الستة عشر من بطولة كأس مصر.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:58:23+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/606/5/800x450o/224.webp"
+  },
+  {
+   "t": "اعتراض حازم واستقالات مرتقبة.. يلا كورة يكشف كواليس عودة بدر حامد لقطاعات الكرة بالزمالك",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/580475/%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-%d8%ad%d8%a7%d8%b2%d9%85-%d9%88%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%b1%d8%aa%d9%82%d8%a8%d8%a9-%d9%8a%d9%84%d8%a7-%d9%83%d9%88%d8%b1%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d8%af%d8%b1-%d8%ad%d8%a7%d9%85%d8%af-%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%83%d8%b1%d8%a9-%d8%a8%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:55:35.698809+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/3/24/11112026_3_24_23_33.webp"
+  },
+  {
+   "t": "الخريطيات يواجه الوعب في الدور التمهيدي لكأس الأمير",
+   "l": "https://staddoha.com/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a%d8%a9/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85/%d8%a7%d9%84%d8%ae%d8%b1%d9%8a%d8%b7%d9%8a%d8%a7%d8%aa-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d8%a7%d9%84%d9%88%d8%b9%d8%a8-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%aa%d9%85%d9%87%d9%8a/",
+   "s": "عبدالعزيز أبوحمر يلتقي الخريطيات والوعب في لقاء هو الأول من نوعه يجمع الفريقين مساء الجمعة باستاد 974 المونديالي في منافسات الدور التمهيدي لبطولة كأس الأمير 2026/ 2027. وهذا هو الل…",
+   "src": "استاد الدوحة",
+   "reg": "arab",
+   "ts": "2026-12-31T19:55:10+00:00",
+   "img": ""
+  },
+  {
+   "t": "رازوفيتش بعد التعادل: مستقبل التعاون رائع",
+   "l": "https://arriyadiyah.com/908300",
+   "s": "عبَّر الصربي فوك رازوفيتش، مدرب فريق التعاون الأول لكرة القدم، عن تفاؤله بمستقبل «السكري» عقب التعادل 2ـ2 مع الاتحاد، الخميس، في جدة، ضمن الجولة الـ 17 من دوري روشن السعودي. وقال ا…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:54:17+00:00",
+   "img": ""
+  },
+  {
+   "t": "الدوري السعودي: التعاون يحبط فرحة الاتحاد",
+   "l": "https://aawsat.com/node/5359020",
+   "s": "أحبط التعاون فرحة الاتحاد بالتقدم في النتيجة عندما تعادل معه مرتين، في اللقاء الذي جمعهما على ملعب الأمير عبد الله الفيصل بجدة.",
+   "src": "الشرق الأوسط",
+   "reg": "arab",
+   "ts": "2026-12-31T19:49:41+00:00",
+   "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1932005.jpeg.webp?VersionId=mjXavTNFai0s1Bk0uXTGgrDxBU2CsGf2"
+  },
+  {
+   "t": "بفرمان من أوناي إيمري، أستون فيلا يتحرك لضم نجم منتخب المغرب",
+   "l": "https://www.vetogate.com/5802903",
+   "s": "يتردد بقوة داخل أروقة نادي أستون فيلا الإنجليزي، في ظل رغبة الفيلانز في تدعيم خطوطه الهجومية بعناصر جديدة.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:49:38+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/575/4/800x450o/611.webp"
+  },
+  {
+   "t": "بضيافة النصر.. 9 انتصارات تروي التفوّق الهلالي",
+   "l": "https://arriyadiyah.com/908299",
+   "s": "يستضيف فريق النصر الأول لكرة القدم خصمَه الهلال، الجمعة، على ملعب الأول بارك، ضمن منافسات الجولة الـ 17 من دوري روشن السعودي. ويتفوَّق الهلال على جاره وغريمه النصر في «ديربي» الريا…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:49:33+00:00",
+   "img": ""
+  },
+  {
+   "t": "انطلاق معسكر منتخب مصر 2010 بمركز المنتخبات الوطنية استعدادًا لأمم أفريقيا",
+   "l": "https://www.vetogate.com/5802905",
+   "s": "انطلق اليوم، معسكر منتخبنا الوطني، مواليد 2010، بمركز المنتخبات الوطنية، في بداية مرحلة الإعداد لخوض منافسات بطولة كأس الأمم الأفريقية للناشئين 2027.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:49:13+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/606/6/800x450o/436.webp"
+  },
+  {
+   "t": "Black football pioneer Stacey dies aged 82",
+   "l": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+   "s": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-31T19:48:17+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
+  },
+  {
+   "t": "3 مسميات و8 ديربيات.. النصر يتفوق في «الأول بارك»",
+   "l": "https://arriyadiyah.com/908298",
+   "s": "تعكس لغة الأرقام تكافؤًا ملحوظًا في مواجهات ديربي الرياض بين فريق النصر الأول لكرة القدم ومنافسه التقليدي الهلال على ملعب «الأول بارك»، معقل «الأصفر»، ضمن بطولة دوري المحترفين. وال…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:47:27+00:00",
+   "img": ""
+  },
+  {
+   "t": "طارق مجدي حكمًا لمباراة الأهلي وبتروجت في كأس مصر",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=31122026&id=861bd3b7-587b-429b-9f41-fa6bab6e12aa",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:46:35.930616+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/طارق مجدي.jpg"
+  },
+  {
+   "t": "ديربيات يناير.. محطات فاصلة والأفضلية زرقاء",
+   "l": "https://arriyadiyah.com/908296",
+   "s": "يعود ديربي الرياض بين فريق النصر الأول لكرة القدم ومنافسه التقليدي الهلال إلى شهر يناير، للمرة الرابعة في تاريخ دوري المحترفين، الذي انطلق صيف 2008. ويلتقي الفريقان في أول أيام الع…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:44:20+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/64/59/800_a4ef51a282.png"
+  },
+  {
+   "t": "الريال يضم موهبة يونايتد",
+   "l": "https://arriyadiyah.com/908294",
+   "s": "أعلن نادي ريال مدريد الإسباني، الخميس، انضمام الموهبة الإنجليزية الصاعدة جي جي جابرييل إلى أكاديميته، بعد رحيله عن مانشستر يونايتد. وسبق للاعب، صاحب الـ16 عامًا، والذي يُتوقع أن يص…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:43:57+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/6e/2a/800_0859058c37.png"
+  },
+  {
+   "t": "عمر فايد يحسم موقفه من الانتقال إلى الأهلي أو بيراميدز",
+   "l": "https://www.shorouknews.com/news/view.aspx?cdate=31122026&id=2d5d5c28-6c71-4679-8f1d-481cf8f4d17b",
+   "s": "",
+   "src": "الشروق رياضة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:43:35.930640+00:00",
+   "img": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/348528_0.jpg"
+  },
+  {
+   "t": "سامي قمصان يعلن قائمة الأهلي لمواجهة بتروجت في كأس مصر",
+   "l": "https://www.vetogate.com/5802901",
+   "s": "أعلن الجهاز الفني للفريق الأول لكرة القدم بالنادي الأهلي قائمة الفريق أمام بتروجت المقرر لها غدًا في دور الـ 16 ببطولة كأس مصر.",
+   "src": "فيتو",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:43:06+00:00",
+   "img": "https://www.vetogate.com//cdn.vetogate.com/UploadCache/libfiles/603/0/800x450o/727.webp"
+  },
+  {
+   "t": "الزمالك يقرر عودة بدر حامد لرئاسة قطاعات الكرة",
+   "l": "https://www.filgoal.com/articles/545348/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%82%D8%B1%D8%B1-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A8%D8%AF%D8%B1-%D8%AD%D8%A7%D9%85%D8%AF-%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D8%A9",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:43:00+00:00",
+   "img": "/assets/imgs/types/8.png"
+  },
+  {
+   "t": "كأس مصر - طارق مجدي يدير مباراة الأهلي ومنتخب السويس بتروجت",
+   "l": "https://www.filgoal.com/articles/545347/%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1-%D8%B7%D8%A7%D8%B1%D9%82-%D9%85%D8%AC%D8%AF%D9%8A-%D9%8A%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D8%AA",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:42:00+00:00",
+   "img": "https://media.filgoal.com/news/verylarge/385851_0.jpg"
+  },
+  {
+   "t": "كرّر سيناريو 2020 و2021.. التعاون يفرض التعادل على ملعب الاتحاد",
+   "l": "https://arriyadiyah.com/908292",
+   "s": "فرض فريق التعاون الأول لكرة القدم التعادل على الاتحاد في جدة للمرة الثالثة ضمن دوري المحترفين، مُكرِّرًا ما فعله خلال عامَي 2020 و2021، لكن بسيناريو أكثر إثارةً. وانتهى لقاء الفريق…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:40:22+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/df/69/800_93871de2d4.png"
+  },
+  {
+   "t": "رادوي: العرضيات قوة النصراويين",
+   "l": "https://arriyadiyah.com/908291",
+   "s": "ترك الروماني ميريل رادوي بصمة لافتة خلال تجربته مع فريق الهلال الأول لكرة القدم بين عامي 2009 و2011، بعدما كان أحد أبرز المحترفين الذين ارتدوا قميص الأزرق. أسهم رادوي في تحقيق الهل…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:39:57+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/bc/c7/800_b893b5270c.png"
+  },
+  {
+   "t": "الشويع: الانضباط سلاح النصر في الديربي",
+   "l": "https://arriyadiyah.com/908289",
+   "s": "يُعد إبراهيم الشويع أحد المدافعين الذين تركوا بصمة في تاريخ نادي النصر خلال تسعينيات القرن الماضي وبداية الألفية الجديدة، بعدما ارتدى قميص العالمي نحو عشرة أعوام، وقدَّم مستويات مم…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:37:49+00:00",
+   "img": ""
+  },
+  {
+   "t": "إندريك يخضع لجراحة في القدم اليسرى",
+   "l": "https://arriyadiyah.com/908286",
+   "s": "أعلن نادي ريال مدريد الإسباني، الخميس، أن البرازيلي إندريك، مهاجم الفريق الأول لكرة القدم، تعرَّض لكسرٍ في قاعدة عظمة مشط القدم الأولى في قدمه اليسرى، ‌وسيخضع لعمليةٍ ‌جراحيةٍ خلال…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:32:40+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/35/24/800_2b53f7815a.png"
+  },
+  {
+   "t": "الهلال: إنزاجي يصل ويقود «الديربي»",
+   "l": "https://arriyadiyah.com/908288",
+   "s": "تنتظر إدارة نادي الهلال وصول الإيطالي سيموني إنزاجي، مدرب الفريق الأول لكرة القدم، إلى الرياض، في ساعةٍ متأخرةٍ من مساء الخميس، تمهيدًا لقيادة «الأزرق» فنيًّا أمام النصر، الجمعة، و…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:32:10+00:00",
+   "img": "https://arriyadiyah.com/media/thumb/d0/84/800_51bb179af3.jpg"
+  },
+  {
+   "t": "خبر في الجول - سيراميكا يستهدف ضم أحمد عادل من زد في يناير",
+   "l": "https://www.filgoal.com/articles/545346/%D8%AE%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B6%D9%85-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D9%86-%D8%B2%D8%AF-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
+   "s": "",
+   "src": "في الجول",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:32:00+00:00",
+   "img": "/assets/imgs/types/3.png"
+  },
+  {
+   "t": "أستون فيلا يجدد اهتمامه بعبد الصمد الزلزولي",
+   "l": "https://www.almountakhab.com/node/16234695",
+   "s": "عاد نادي أستون فيلا الإنجليزي إلى واجهة المتابعة لضم الدولي المغربي عبد الصمد الزلزولي (25 عاما)، جناح ريال بيتيس، في إطار بحثه عن تعزيزات هجومية لبقية الموسم، وفق ما أوردته صحيفة…",
+   "src": "المنتخب المغربي",
+   "reg": "africa",
+   "ts": "2026-12-31T19:27:26+00:00",
+   "img": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17987452466h.webp"
+  },
+  {
+   "t": "إنبي يطيح بالزمالك من ثمن نهائي كأس مصر بهدف نظيف",
+   "l": "https://kora180.com/news/enby-ytyh-balzmalk-mn-thmn-nhay-kas-msr-bhdf-nzyf",
+   "s": "الزمالك يودع كأس مصر من دور الـ16 بعد خسارته 0-1 من الشرقية إنبي بهدف في الدقيقة 67، ليحجز إنبي بطاقة ربع النهائي في ختام مباريات الخميس. كاملا هنا خسر الزمالك أمام الشرقية إنبي به…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:25:53+00:00",
+   "img": "https://kora180.com/assets/brand/og.png"
+  },
+  {
+   "t": "بيراميدز يبلغ ربع نهائي كأس مصر بهدف في الوقت الإضافي أمام البنك الأهلي",
+   "l": "https://kora180.com/news/byramydz-yblgh-rba-nhay-kas-msr-bhdf-fy-alwkt-aledafy-amam-albnk-alahly",
+   "s": "بيراميدز يبلغ ربع نهائي كأس مصر بعد فوز 1-0 على البنك الأهلي بهدف في الوقت الإضافي، بعدما انتهى الوقت الأصلي بالتعادل السلبي في دور الـ16. كاملا هنا انتهى الوقت الأصلي من مباراة بي…",
+   "src": "كرة 180",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:24:06+00:00",
+   "img": "https://kora180.com/assets/brand/og.png"
+  },
+  {
+   "t": "How Managerial Change Derailed My Season Plans –Fulham Striker",
+   "l": "https://www.completesports.com/how-managerial-change-derailed-my-season-plans-fulham-striker/",
+   "s": "Fulham striker Rodrigo Muniz has candidly admitted that some of the decisions made at Craven Cottage this season have not worked in his favour. Speaking to ESPN Brazil, the forward…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-31T19:23:36+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/imagestttt.jpg"
+  },
+  {
+   "t": "رجل الكلاسيكو يعود.. لونين أمام فرصة جديدة لتعويض كورتوا في ريال مدريد 07:33 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/580460/%d8%b1%d8%ac%d9%84-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83%d9%88-%d9%8a%d8%b9%d9%88%d8%af-%d9%84%d9%88%d9%86%d9%8a%d9%86-%d8%a3%d9%85%d8%a7%d9%85-%d9%81%d8%b1%d8%b5%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b9%d9%88%d9%8a%d8%b6-%d9%83%d9%88%d8%b1%d8%aa%d9%88%d8%a7-%d9%81%d9%8a-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:22:35.699285+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2024/4/1/capture2024_4_1_20_14.webp"
+  },
+  {
+   "t": "رأس السنة في مصر 2027: سهرات من 5500 إلى 9000 جنيه للفرد",
+   "l": "https://www.koon24.com/32276",
+   "s": "مصر تستقبل 2027 على ضفاف النيل بسهرات مدفوعة بالكامل. أسعار الفنادق في القاهرة تبدأ من 5500 جنيه للفرد على البوفيه وتصل إلى 9000 جنيه للسهرة الكاملة، بينما تجاوز الإشغال في الأقصر…",
+   "src": "كون 24",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:21:53+00:00",
+   "img": "http://media.koon24.com/img/26/12/31/32276_L.webp"
+  },
+  {
+   "t": "عبد الرزاق حمد الله.. من أحياء المغرب إلى هدّاف الدوري السعودي",
+   "l": "https://www.alaraby.co.uk/sport/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%B2%D8%A7%D9%82-%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%85%D9%86-%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A5%D9%84%D9%89-%D9%87%D8%AF%D9%91%D8%A7%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+   "s": "تمكن مهاجم نادي التعاون، المغربي عبد الرزاق حمد الله (35 عاماً)، من كسر رقم قياسي في منافسات الدوري السعودي، بعدما نصّب نفسه الهدّاف التاريخي للمسابقة.",
+   "src": "العربي الجديد",
+   "reg": "arab",
+   "ts": "2026-12-31T19:21:35+00:00",
+   "img": "https://www.alaraby.co.uk/sites/default/files/styles/meduim_16_9/public/2026-12/GettyImages-2031113663.jpg?h=4c3b244c&itok=jtnZQpLM"
+  },
+  {
+   "t": "عام الألقاب.. نجوم ريال مدريد يرفعون سقف طموحاتهم في 2027 06:41 م",
+   "l": "https://www.yallakora.com/la-liga/3034/news/580450/%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%84%d9%82%d8%a7%d8%a8-%d9%86%d8%ac%d9%88%d9%85-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d9%8a%d8%b1%d9%81%d8%b9%d9%88%d9%86-%d8%b3%d9%82%d9%81-%d8%b7%d9%85%d9%88%d8%ad%d8%a7%d8%aa%d9%87%d9%85-%d9%81%d9%8a-2027",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:19:35.699342+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/13/image-2026-12-13t233959-4282026_12_13_23_40.webp"
+  },
+  {
+   "t": "Kadodia breaks silence on Durban City's hunt for Tinkler's replacement",
+   "l": "https://www.kickoff.com/psl/durban-city/kadodia-speaks-on-finding-a-replacement-for-eric-tinkler",
+   "s": "",
+   "src": "Kick Off",
+   "reg": "africa",
+   "ts": "2026-12-31T19:16:55+00:00",
+   "img": "https://cdn.kickoff.com/News/532811/3/6b8298e3-a6b3-4489-b742-2cfc392aa826.jpg"
+  },
+  {
+   "t": "Euromatch NPFL: Kano Pillars Sanctioned For Security Breach",
+   "l": "https://www.completesports.com/euromatch-npfl-kano-pillars-sanctioned-for-security-breach/",
+   "s": "Kano Pillars have been sanctioned by the Nigeria Premier Football League, NPFL, for breaching its framework and rules during their Matchday 19 encounter against Rivers United. The…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-31T19:16:49+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/Ha4ie12XUAEhubp.jpg"
+  },
+  {
+   "t": "أكبر مفاجآت الكأس.. الشرقية إنبي يقصي الزمالك بهدف الخشاب",
+   "l": "https://www.yallakora.com/egypt-cup/3066/news/580429/%d8%a3%d9%83%d8%a8%d8%b1-%d9%85%d9%81%d8%a7%d8%ac%d8%a2%d8%aa-%d8%a7%d9%84%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%b4%d8%b1%d9%82%d9%8a%d8%a9-%d8%a5%d9%86%d8%a8%d9%8a-%d9%8a%d9%82%d8%b5%d9%8a-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d8%a8%d9%87%d8%af%d9%81-%d8%a7%d9%84%d8%ae%d8%b4%d8%a7%d8%a8",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:16:07.783668+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/31/892026_12_31_16_40.webp"
+  },
+  {
+   "t": "Endrick Set To Be Out For Months After Fracturing Left Foot",
+   "l": "https://www.completesports.com/endrick-set-to-be-out-for-months-after-fracturing-left-foot/",
+   "s": "Real Madrid forward Endrick is set for a lengthy spell on the sidelines after fracturing his left foot in training. The Brazilian suffered the injury during Wednesday’s session at…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-31T19:14:53+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/IMG_1256.jpeg"
+  },
+  {
+   "t": "\"الكونفدرالية ولقبا كأس مصر\".. الزمالك يختتم 2026 بخسارة بطولة جديدة",
+   "l": "https://www.yallakora.com/egyptian-league/3031/news/580448/-%d8%a7%d9%84%d9%83%d9%88%d9%86%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d9%88%d9%84%d9%82%d8%a8%d8%a7-%d9%83%d8%a3%d8%b3-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d9%8a%d8%ae%d8%aa%d8%aa%d9%85-2026-%d8%a8%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9",
+   "s": "",
+   "src": "يلا كورة",
+   "reg": "egypt",
+   "ts": "2026-12-31T19:13:07.783708+00:00",
+   "img": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/28/932917954-1511320190893163-5471819250683704015-n-easy-resize-com2026_11_28_19_6.webp"
+  },
+  {
+   "t": "Razak Simpson ready to start for Medeama SC against Hearts of Oak",
+   "l": "https://ghanasoccernet.com/razak-simpson-ready-to-start-for-medeama-sc-against-hearts-of-oak",
+   "s": "Highly rated defender Razak Simpson has indicated that he is ready to start for Medeama SC in their next Ghana Premier League encounter against Hearts of Oak.The former Nations FC…",
+   "src": "Ghana Soccer Net",
+   "reg": "africa",
+   "ts": "2026-12-31T19:10:59+00:00",
+   "img": "https://cdn.ghanasoccernet.com/2026/12/Razak-Simpson-1.jpg"
+  },
+  {
+   "t": "The men's footballers who could be on the move in January",
+   "l": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-31T19:07:30+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
+  },
+  {
+   "t": "Sidelined stars and wildcards - the players who could move in January",
+   "l": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "src": "BBC Sport",
+   "reg": "world",
+   "ts": "2026-12-31T19:07:30+00:00",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
+  },
+  {
+   "t": "الأهلي يخسر ميندي.. وبوسيتش يضم بوندارينكو",
+   "l": "https://arriyadiyah.com/908284",
+   "s": "تخلَّف السنغالي إدوارد ميندي، حارس مرمى فريق الأهلي الأول لكرة القدم، عن رحلة السفر مع زملائه إلى تبوك، الخميس، عشية مواجهة نيوم ضمن منافسات الجولة الـ 17 من دوري روشن السعودي، حسب…",
+   "src": "الرياضية السعودية",
+   "reg": "arab",
+   "ts": "2026-12-31T19:07:01+00:00",
+   "img": ""
+  },
+  {
+   "t": "Roddick Tips Andreeva To Win Five Or Six Grand Slams",
+   "l": "https://www.completesports.com/roddick-tips-andreeva-to-win-five-or-six-grand-slams/",
+   "s": "Former world No. 1 Andy Roddick has expressed uncertainty over whether Mirra Andreeva will lift a Grand Slam trophy in 2027, though he firmly backs the young Russian to win multipl…",
+   "src": "Complete Sports",
+   "reg": "africa",
+   "ts": "2026-12-31T19:05:27+00:00",
+   "img": "https://www.completesports.com/wp-content/uploads/2026/12/RODD.webp"
+  },
+  {
    "t": "سعيود هدّافا و ممرّرا حاسما في الدوري السعودي",
    "l": "https://www.ennaharonline.com/%d8%b3%d8%b9%d9%8a%d9%88%d8%af-%d9%87%d8%af%d9%91%d8%a7%d9%81%d8%a7-%d9%88-%d9%85%d9%85%d8%b1%d9%91%d8%b1%d8%a7-%d8%ad%d8%a7%d8%b3%d9%85%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7/",
    "s": "قاد الدولي الجزائري أمير سعيود فريقه الحزم لتحقيق فوز مهم على حساب الخلود بنتيجة 3-1، في المواجهة التي جمعت الفريقين ضمن منافسات الجولة السابعة عشرة من الدوري السعودي للمحترفين «دو…",
@@ -990,6 +1431,15 @@
    "reg": "world",
    "ts": "2026-12-31T17:00:00+00:00",
    "img": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
+  },
+  {
+   "t": "Transfer Centre LIVE! English window is now open",
+   "l": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "s": "",
+   "src": "Sky Sports",
+   "reg": "world",
+   "ts": "2026-12-31T17:00:00+00:00",
+   "img": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536"
   },
   {
    "t": "Les buteurs camerounais des 5 championnats majeurs en Europe pour la saison 2026-2027",
